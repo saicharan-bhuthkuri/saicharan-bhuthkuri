@@ -228,7 +228,102 @@
 
 <!-- AUTO-UPDATED PUBLIC & PRIVATE REPO TABLES -->
 <!-- REPO_LIST:START -->
-_Syncing repositories..._
+<details open>
+  <summary><b>🌐 Public Repositories (56)</b></summary>
+  <br />
+
+| Repository | Description | Language | Stars | Last Active |
+| :--- | :--- | :---: | :---: | :---: |
+| [**MutationHunter**](https://github.com/saicharan-bhuthkuri/MutationHunter) | — | `Python` | ⭐ 0 | Oct 29, 2026 |
+| [**tcek-website**](https://github.com/saicharan-bhuthkuri/tcek-website) | — | `PHP` | ⭐ 0 | Oct 27, 2026 |
+| [**chx-art**](https://github.com/saicharan-bhuthkuri/chx-art) | CHX.ARTS — High-Performance Editorial Art Portfolio | `TypeScript` | ⭐ 0 | Oct 23, 2026 |
+| [**cheery-v1**](https://github.com/saicharan-bhuthkuri/cheery-v1) | — | `PHP` | ⭐ 0 | Oct 18, 2026 |
+| [**quiz**](https://github.com/saicharan-bhuthkuri/quiz) | — | `TypeScript` | ⭐ 1 | Oct 05, 2026 |
+| [**dr-ashok-portfolio**](https://github.com/saicharan-bhuthkuri/dr-ashok-portfolio) | — | `TypeScript` | ⭐ 1 | Sep 29, 2026 |
+| [**debugging_cour**](https://github.com/saicharan-bhuthkuri/debugging_cour) | — | `Svelte` | ⭐ 1 | Sep 28, 2026 |
+| [**ece-quest-pro**](https://github.com/saicharan-bhuthkuri/ece-quest-pro) | — | `JavaScript` | ⭐ 0 | Sep 20, 2026 |
+| [**gods-eye-view**](https://github.com/saicharan-bhuthkuri/gods-eye-view) | A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. | `Markdown` | ⭐ 1 | Sep 17, 2026 |
+| [**r25-java-programming-lab**](https://github.com/saicharan-bhuthkuri/r25-java-programming-lab) | — | `Typst` | ⭐ 0 | Sep 05, 2026 |
+| [**kaam-mitra**](https://github.com/saicharan-bhuthkuri/kaam-mitra) | — | `TypeScript` | ⭐ 1 | Aug 19, 2026 |
+| [**public-apis**](https://github.com/saicharan-bhuthkuri/public-apis) | A collective list of free APIs | `Markdown` | ⭐ 0 | Aug 16, 2026 |
+| [**wallsflow-Themes**](https://github.com/saicharan-bhuthkuri/wallsflow-Themes) | — | `Markdown` | ⭐ 0 | Aug 10, 2026 |
+| [**pincode-api**](https://github.com/saicharan-bhuthkuri/pincode-api) | — | `TypeScript` | ⭐ 0 | Jul 31, 2026 |
+| [**pincode-api-test-html**](https://github.com/saicharan-bhuthkuri/pincode-api-test-html) | — | `HTML` | ⭐ 0 | Jul 31, 2026 |
+| [**ebook-by-charan**](https://github.com/saicharan-bhuthkuri/ebook-by-charan) | Packages for Typst. | `Markdown` | ⭐ 1 | Jul 29, 2026 |
+| [**tcek.in-php**](https://github.com/saicharan-bhuthkuri/tcek.in-php) | — | `PHP` | ⭐ 1 | Jul 01, 2026 |
+| [**portfolio-v.2**](https://github.com/saicharan-bhuthkuri/portfolio-v.2) | — | `CSS` | ⭐ 1 | Jun 29, 2026 |
+| [**dma2**](https://github.com/saicharan-bhuthkuri/dma2) | — | `Svelte` | ⭐ 0 | Apr 12, 2026 |
+| [**dma_rag**](https://github.com/saicharan-bhuthkuri/dma_rag) | — | `Svelte` | ⭐ 0 | Apr 12, 2026 |
+| [**pdpl-road-risk**](https://github.com/saicharan-bhuthkuri/pdpl-road-risk) | — | `Python` | ⭐ 0 | Mar 28, 2026 |
+| [**SafeRoute_Peddapalli**](https://github.com/saicharan-bhuthkuri/SafeRoute_Peddapalli) | — | `Svelte` | ⭐ 0 | Mar 28, 2026 |
+| [**safe-road-ai**](https://github.com/saicharan-bhuthkuri/safe-road-ai) | — | `Markdown` | ⭐ 0 | Mar 24, 2026 |
+| [**CODING-YANTRA**](https://github.com/saicharan-bhuthkuri/CODING-YANTRA) | — | `PHP` | ⭐ 0 | Feb 03, 2026 |
+| [**research**](https://github.com/saicharan-bhuthkuri/research) | — | `Python` | ⭐ 0 | Jan 29, 2026 |
+| [**research-py**](https://github.com/saicharan-bhuthkuri/research-py) | — | `Markdown` | ⭐ 0 | Jan 29, 2026 |
+| [**tcek.in**](https://github.com/saicharan-bhuthkuri/tcek.in) | — | `HTML` | ⭐ 0 | Jan 25, 2026 |
+| [**sricharan-portfolio**](https://github.com/saicharan-bhuthkuri/sricharan-portfolio) | — | `HTML` | ⭐ 0 | Jan 20, 2026 |
+| [**VeritasAI**](https://github.com/saicharan-bhuthkuri/VeritasAI) | — | `TypeScript` | ⭐ 0 | Jan 13, 2026 |
+| [**miraiarxr**](https://github.com/saicharan-bhuthkuri/miraiarxr) | Explore heritage sites through AR smart glasses offering immersive 3D reconstructions and AI-powered multilingual storytelling. This hands-free device provides real-time historical insights, gesture and voice controls, and offline functionality, making cultural heritage accessible, engaging, and interactive for every visitor | `HTML` | ⭐ 0 | Dec 27, 2025 |
+| [**saivortex**](https://github.com/saicharan-bhuthkuri/saivortex) | — | `CSS` | ⭐ 0 | Dec 10, 2025 |
+| [**smart-_attendance**](https://github.com/saicharan-bhuthkuri/smart-_attendance) | — | `CSS` | ⭐ 0 | Sep 17, 2025 |
+| [**try**](https://github.com/saicharan-bhuthkuri/try) | — | `Markdown` | ⭐ 0 | Aug 07, 2025 |
+| [**75attendance**](https://github.com/saicharan-bhuthkuri/75attendance) | — | `Markdown` | ⭐ 0 | Apr 30, 2025 |
+| [**portfolio**](https://github.com/saicharan-bhuthkuri/portfolio) | — | `CSS` | ⭐ 0 | Apr 18, 2025 |
+| [**Movie-Recommendation-System**](https://github.com/saicharan-bhuthkuri/Movie-Recommendation-System) | — | `HTML` | ⭐ 0 | Apr 05, 2025 |
+| [**calculator**](https://github.com/saicharan-bhuthkuri/calculator) | — | `HTML` | ⭐ 0 | Apr 05, 2025 |
+| [**Headphones-landing-page**](https://github.com/saicharan-bhuthkuri/Headphones-landing-page) | — | `CSS` | ⭐ 0 | Apr 05, 2025 |
+| [**tic-tac-toe**](https://github.com/saicharan-bhuthkuri/tic-tac-toe) | — | `HTML` | ⭐ 0 | Apr 05, 2025 |
+| [**Yojana-Sarthi**](https://github.com/saicharan-bhuthkuri/Yojana-Sarthi) | — | `HTML` | ⭐ 0 | Mar 22, 2025 |
+| [**Animation-login-page**](https://github.com/saicharan-bhuthkuri/Animation-login-page) | — | `CSS` | ⭐ 0 | Mar 21, 2025 |
+| [**Radial-Menu**](https://github.com/saicharan-bhuthkuri/Radial-Menu) | Glowing animated-Radial-Menu | `HTML` | ⭐ 0 | Mar 14, 2025 |
+| [**login-page**](https://github.com/saicharan-bhuthkuri/login-page) | getstarted page fo sign-up and sign-in | `CSS` | ⭐ 0 | Mar 11, 2025 |
+| [**animated-flower**](https://github.com/saicharan-bhuthkuri/animated-flower) | — | `CSS` | ⭐ 0 | Mar 11, 2025 |
+| [**To-Do-List**](https://github.com/saicharan-bhuthkuri/To-Do-List) | — | `CSS` | ⭐ 0 | Mar 11, 2025 |
+| [**Glassmorphic_Registration_Form**](https://github.com/saicharan-bhuthkuri/Glassmorphic_Registration_Form) | — | `HTML` | ⭐ 0 | Mar 11, 2025 |
+| [**website-SaiElite**](https://github.com/saicharan-bhuthkuri/website-SaiElite) | — | `HTML` | ⭐ 0 | Mar 11, 2025 |
+| [**Wishes**](https://github.com/saicharan-bhuthkuri/Wishes) | — | `HTML` | ⭐ 0 | Mar 11, 2025 |
+| [**SaiOrganix**](https://github.com/saicharan-bhuthkuri/SaiOrganix) | — | `HTML` | ⭐ 0 | Mar 11, 2025 |
+| [**Repository**](https://github.com/saicharan-bhuthkuri/Repository) | — | `Shell` | ⭐ 0 | Feb 17, 2025 |
+| [**termux-setup**](https://github.com/saicharan-bhuthkuri/termux-setup) | — | `Lua` | ⭐ 0 | Jan 28, 2025 |
+| [**miaow-trinity**](https://github.com/saicharan-bhuthkuri/miaow-trinity) | An AI tool designed to detect and block harmful content, such as illicit drug references or offensive hashtags, could automatically scan platforms, flag inappropriate material, and remove it swiftly—ensuring a cleaner, safer digital space for all users. | `CSS` | ⭐ 0 | Oct 06, 2024 |
+| [**python-lab**](https://github.com/saicharan-bhuthkuri/python-lab) | R22 regulations python lab programs | `Python` | ⭐ 0 | Aug 06, 2024 |
+| [**friendshipday**](https://github.com/saicharan-bhuthkuri/friendshipday) | — | `HTML` | ⭐ 0 | Aug 04, 2024 |
+| [**pps-lab**](https://github.com/saicharan-bhuthkuri/pps-lab) | R22 pps lab programs | `C` | ⭐ 0 | Jul 31, 2024 |
+| [**impress**](https://github.com/saicharan-bhuthkuri/impress) | — | `JavaScript` | ⭐ 0 | Jul 28, 2024 |
+
+</details>
+
+<br />
+
+<details>
+  <summary><b>🔐 Private Repositories (21)</b></summary>
+  <br />
+
+| Repository | Description | Language | Stars | Last Active |
+| :--- | :--- | :---: | :---: | :---: |
+| 🔒 **trinity-hack** | https://trinity-hack.web.app | `TypeScript` | ⭐ 0 | Dec 13, 2026 |
+| 🔒 **cadence** | Private project | `TypeScript` | ⭐ 0 | Dec 05, 2026 |
+| 🔒 **Google-Calendar-MCP-Server** | Private project | `TypeScript` | ⭐ 0 | Dec 02, 2026 |
+| 🔒 **Brain_Storm** | Private project | `Python` | ⭐ 1 | Dec 02, 2026 |
+| 🔒 **rd** | Private project | `TypeScript` | ⭐ 1 | Nov 11, 2026 |
+| 🔒 **scrapling** | Private project | `Python` | ⭐ 1 | Sep 28, 2026 |
+| 🔒 **sent-offer-cer** | Private project | `JavaScript` | ⭐ 0 | Aug 06, 2026 |
+| 🔒 **New-folder** | Private project | `Code` | ⭐ 0 | Aug 06, 2026 |
+| 🔒 **portal** | Private project | `HTML` | ⭐ 0 | Aug 05, 2026 |
+| 🔒 **send_offers.py** | Private project | `TypeScript` | ⭐ 0 | Aug 02, 2026 |
+| 🔒 **KaamMitra** | Private project | `TypeScript` | ⭐ 0 | Jul 27, 2026 |
+| 🔒 **vortex** | Private project | `TypeScript` | ⭐ 0 | Jul 21, 2026 |
+| 🔒 **charan.sketches** | Private project | `TypeScript` | ⭐ 1 | Jul 07, 2026 |
+| 🔒 **inkspire-charan** | Private project | `TypeScript` | ⭐ 1 | Jun 30, 2026 |
+| 🔒 **sitesync** | Private project | `TypeScript` | ⭐ 0 | Jun 16, 2026 |
+| 🔒 **JNTUH-Result-Incident-Story** | Private project | `Python` | ⭐ 0 | Jun 09, 2026 |
+| 🔒 **HeartSync** | Private project | `TypeScript` | ⭐ 0 | Jun 08, 2026 |
+| 🔒 **DMA** | Private project | `Svelte` | ⭐ 0 | Mar 18, 2026 |
+| 🔒 **HealthTrackIoT** | Private project | `Svelte` | ⭐ 0 | Mar 05, 2026 |
+| 🔒 **trinity-exam-branch-main** | Private project | `HTML` | ⭐ 0 | Jan 02, 2026 |
+| 🔒 **Termux** | Termux  | `Code` | ⭐ 0 | Apr 23, 2025 |
+
+</details>
 <!-- REPO_LIST:END -->
 
 <br />
