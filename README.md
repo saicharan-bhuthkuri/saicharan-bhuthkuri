@@ -111,17 +111,25 @@
 
 <!-- TECH_STACK:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript%20%2817%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML%20%2816%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS%20%2810%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
-  <img src="https://img.shields.io/badge/Python%20%287%29-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML%20%2854%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS%20%2849%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript%20%2843%29-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript%20%2825%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python%20%2815%29-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Batchfile%20%288%29-0F172A?style=for-the-badge&logo=batchfile&logoColor=38BDF8" alt="Batchfile" />
   <img src="https://img.shields.io/badge/Svelte%20%286%29-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
-  <img src="https://img.shields.io/badge/PHP%20%284%29-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/JavaScript%20%283%29-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Typst%20%281%29-0F172A?style=for-the-badge&logo=typst&logoColor=239DAD" alt="Typst" />
-  <img src="https://img.shields.io/badge/Shell%20%281%29-0F172A?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Shell" />
+  <img src="https://img.shields.io/badge/PHP%20%285%29-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/PowerShell%20%285%29-0F172A?style=for-the-badge&logo=powershell&logoColor=38BDF8" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Shell%20%284%29-0F172A?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Shell" />
+  <img src="https://img.shields.io/badge/Java%20%283%29-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/Dockerfile%20%283%29-0F172A?style=for-the-badge&logo=dockerfile&logoColor=38BDF8" alt="Dockerfile" />
+  <img src="https://img.shields.io/badge/C%20%282%29-0F172A?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
+  <img src="https://img.shields.io/badge/SCSS%20%282%29-0F172A?style=for-the-badge&logo=scss&logoColor=38BDF8" alt="SCSS" />
+  <img src="https://img.shields.io/badge/Hack%20%282%29-0F172A?style=for-the-badge&logo=hack&logoColor=38BDF8" alt="Hack" />
+  <img src="https://img.shields.io/badge/Typst%20%282%29-0F172A?style=for-the-badge&logo=typst&logoColor=239DAD" alt="Typst" />
   <img src="https://img.shields.io/badge/Lua%20%281%29-0F172A?style=for-the-badge&logo=lua&logoColor=38BDF8" alt="Lua" />
-  <img src="https://img.shields.io/badge/C%20%281%29-0F172A?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B%20%281%29-0F172A?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust%20%281%29-0F172A?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
 </p>
 <!-- TECH_STACK:END -->
 
