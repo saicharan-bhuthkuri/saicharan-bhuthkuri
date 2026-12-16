@@ -22,7 +22,7 @@ jobs:
           USERNAME: saicharan-bhuthkuri
         run: |
           python3 - << 'EOF'
-          import os, re, urllib.request, json
+          import os, re, urllib.request, urllib.parse, json
           from datetime import datetime
 
           token = os.environ["GH_TOKEN"]
@@ -89,10 +89,38 @@ jobs:
           <!-- PROJECTS:END -->"""
 
           # 3. Complete Public & Private Repository Tables
+          LANG_LOGOS = {
+              "Python": ("python", "3776AB"),
+              "TypeScript": ("typescript", "3178C6"),
+              "JavaScript": ("javascript", "F7DF1E"),
+              "PHP": ("php", "777BB4"),
+              "Svelte": ("svelte", "FF3E00"),
+              "HTML": ("html5", "E34F26"),
+              "CSS": ("css3", "1572B6"),
+              "Markdown": ("markdown", "38BDF8"),
+              "Typst": ("typst", "239DAD"),
+              "Java": ("openjdk", "ED8B00"),
+              "C": ("c", "A8B9CC"),
+              "C++": ("cplusplus", "00599C"),
+              "Go": ("go", "00ADD8"),
+              "Rust": ("rust", "DEA584"),
+              "Shell": ("gnubash", "4EAA25"),
+              "Dart": ("dart", "0175C2"),
+          }
+
+          def lang_badge(lang):
+              label = lang or "Code"
+              encoded = urllib.parse.quote(label, safe="")
+              logo, color = LANG_LOGOS.get(label, ("code", "38BDF8"))
+              return f'<img src="https://img.shields.io/badge/{encoded}-0F172A?style=flat-square&logo={logo}&logoColor={color}" alt="{label}" />'
+
+          def star_badge(count):
+              return f'<img src="https://img.shields.io/badge/%E2%98%85%20{count}-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="{count} stars" />'
+
           def format_date(iso_str):
               if not iso_str:
                   return "—"
-              return datetime.strptime(iso_str[:10], "%Y-%m-%d").strftime("%b %d, %Y")
+              return datetime.strptime(iso_str[:10], "%Y-%m-%d").strftime("%b %d, %Y").replace(" ", "&nbsp;")
 
           def clean_desc(desc, fallback):
               if not desc:
@@ -100,12 +128,12 @@ jobs:
               return desc.replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
           pub_rows = "\n".join([
-              f"| [**{r['name']}**]({r['html_url']}) | {clean_desc(r['description'], '—')} | `{r['language'] or 'Markdown'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
+              f"| [**{r['name']}**]({r['html_url']}) | {clean_desc(r['description'], '—')} | {lang_badge(r['language'] or 'Markdown')} | {star_badge(r['stargazers_count'])} | <sub>{format_date(r['pushed_at'])}</sub> |"
               for r in public_repos
           ]) or "| _No public repositories found_ | — | — | — | — |"
 
           priv_rows = "\n".join([
-              f"| 🔒 **{r['name']}** | {clean_desc(r['description'], 'Private project')} | `{r['language'] or 'Code'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
+              f"| 🔒 **{r['name']}** | {clean_desc(r['description'], 'Private project')} | {lang_badge(r['language'] or 'Code')} | {star_badge(r['stargazers_count'])} | <sub>{format_date(r['pushed_at'])}</sub> |"
               for r in private_repos
           ]) or "| _No private repositories found_ | — | — | — | — |"
 
