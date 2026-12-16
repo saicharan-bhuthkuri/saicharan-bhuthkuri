@@ -116,6 +116,88 @@ def render_header_svg(user: str, profile: dict, top_langs: list) -> None:
         f.write(svg)
 
 
+def render_section_headers(total_repos: int, top_count: int, stack_count: int) -> None:
+    sections = [
+        ("section-01.svg", "01", "// ABOUT ME", "BIO", "#38BDF8"),
+        ("section-02.svg", "02", "// LATEST ACTIVE PROJECTS", f"{top_count} LIVE", "#22C55E"),
+        ("section-03.svg", "03", "// COMPLETE REPOSITORY INDEX", f"{total_repos} REPOS", "#A855F7"),
+        ("section-04.svg", "04", "// TECH STACK & TELEMETRY", f"{stack_count} STACKS", "#FACC15"),
+    ]
+    os.makedirs(".github/assets", exist_ok=True)
+    for idx, (fname, num, title, tag, accent) in enumerate(sections, start=1):
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" fill="none">
+  <style>
+    .title {{ font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 1.2px; }}
+    .num {{ font: 700 13px "Fira Code", Consolas, monospace; fill: {accent}; }}
+    .tag {{ font: 600 11px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }}
+    .pulse {{ animation: glow 2.8s ease-in-out infinite; }}
+    @keyframes glow {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.45; }} }}
+  </style>
+  <defs>
+    <linearGradient id="sbg{idx}" x1="0" y1="0" x2="900" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="65%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="52" rx="10" fill="url(#sbg{idx})" stroke="#334155" stroke-width="1.5" />
+  <rect x="1" y="8" width="4" height="38" rx="2" fill="{accent}" class="pulse" />
+  <rect x="20" y="14" width="34" height="26" rx="6" fill="{accent}" fill-opacity="0.14" stroke="{accent}" stroke-opacity="0.45" />
+  <text x="37" y="32" text-anchor="middle" class="num">{num}</text>
+  <text x="68" y="33" class="title">{html.escape(title)}</text>
+  <circle cx="806" cy="27" r="4" fill="{accent}" class="pulse" />
+  <text x="818" y="31" class="tag">{html.escape(tag)}</text>
+</svg>
+"""
+        with open(f".github/assets/{fname}", "w", encoding="utf-8") as f:
+            f.write(svg)
+
+
+def render_streak_cards_svg(all_owned: list, profile: dict) -> None:
+    latest = all_owned[0] if all_owned else {"name": "—", "pushed_at": ""}
+    most_starred = max(all_owned, key=lambda r: r.get("stargazers_count", 0)) if all_owned else {"name": "—", "stargazers_count": 0}
+    followers = profile.get("followers", 0)
+    following = profile.get("following", 0)
+
+    c1_title = html.escape(trunc(f"⚡ {latest['name']}", 24))
+    c1_sub = html.escape(f"Latest push • {format_date_plain(latest.get('pushed_at', ''))}")
+    c2_title = html.escape(trunc(f"★ {most_starred['name']}", 24))
+    c2_sub = html.escape(f"Most starred • {most_starred.get('stargazers_count', 0)} stars")
+    c3_title = html.escape(f"👥 {followers} Followers")
+    c3_sub = html.escape(f"Following {following} • {len(all_owned)} repos")
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="900" height="76" fill="none">
+  <style>
+    .title {{ font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }}
+    .sub {{ font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }}
+  </style>
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="290" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="288" height="74" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.5" />
+  <rect x="1" y="12" width="3.5" height="52" rx="1.75" fill="#38BDF8" />
+  <text x="145" y="32" text-anchor="middle" class="title">{c1_title}</text>
+  <text x="145" y="54" text-anchor="middle" class="sub">{c1_sub}</text>
+
+  <rect x="306" y="1" width="288" height="74" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.5" />
+  <rect x="306" y="12" width="3.5" height="52" rx="1.75" fill="#FACC15" />
+  <text x="450" y="32" text-anchor="middle" class="title">{c2_title}</text>
+  <text x="450" y="54" text-anchor="middle" class="sub">{c2_sub}</text>
+
+  <rect x="611" y="1" width="288" height="74" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.5" />
+  <rect x="611" y="12" width="3.5" height="52" rx="1.75" fill="#A855F7" />
+  <text x="755" y="32" text-anchor="middle" class="title">{c3_title}</text>
+  <text x="755" y="54" text-anchor="middle" class="sub">{c3_sub}</text>
+</svg>
+"""
+    os.makedirs(".github/assets", exist_ok=True)
+    with open(".github/assets/streak-cards.svg", "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def render_footer_svg(synced_at: str) -> None:
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" fill="none">
   <style>
@@ -413,6 +495,9 @@ def main() -> None:
     synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
     render_header_svg(user, profile, top_langs)
     render_footer_svg(synced_at)
+    active_stacks = len([k for k in lang_counts if k not in ("Other", "Markdown")])
+    render_section_headers(len(all_owned), min(4, len(all_owned)), active_stacks)
+    render_streak_cards_svg(all_owned, profile)
 
     header_links_md = build_header_links_md(user, profile)
 
@@ -485,8 +570,65 @@ def main() -> None:
 </details>
 <!-- REPO_LIST:END -->"""
 
+    pet_hero_md = f"""<!-- PET_HERO:START -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username={user}&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-device?username={user}&mode=dark" width="96%" alt="{html.escape(user)}'s code pet" />
+  </picture>
+
+  <br />
+
+  <img src=".github/assets/streak-cards.svg" width="96%" alt="Latest Push • Most Starred • Followers" />
+</div>
+<!-- PET_HERO:END -->"""
+
+    pet_about_md = f"""<!-- PET_ABOUT:START -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username={user}&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-about?username={user}&mode=dark" width="100%" alt="About {html.escape(user)}" />
+  </picture>
+</div>
+<!-- PET_ABOUT:END -->"""
+
+    pet_telemetry_md = f"""<!-- PET_TELEMETRY:START -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username={user}&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-stack?username={user}&mode=dark" width="100%" alt="Tech Stack" />
+  </picture>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username={user}&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-log?username={user}&mode=dark" width="100%" alt="Contribution Log" />
+  </picture>
+</div>
+<!-- PET_TELEMETRY:END -->"""
+
     with open("README.md", "r", encoding="utf-8") as f:
         content = f.read()
+
+    content = re.sub(
+        r"<!-- PET_HERO:START -->.*?<!-- PET_HERO:END -->",
+        pet_hero_md,
+        content,
+        flags=re.S,
+    )
+    content = re.sub(
+        r"<!-- PET_ABOUT:START -->.*?<!-- PET_ABOUT:END -->",
+        pet_about_md,
+        content,
+        flags=re.S,
+    )
+    content = re.sub(
+        r"<!-- PET_TELEMETRY:START -->.*?<!-- PET_TELEMETRY:END -->",
+        pet_telemetry_md,
+        content,
+        flags=re.S,
+    )
 
     content = re.sub(
         r"<!-- HEADER_LINKS:START -->.*?<!-- HEADER_LINKS:END -->",

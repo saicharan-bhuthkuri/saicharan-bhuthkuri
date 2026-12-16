@@ -30,6 +30,7 @@
 <br />
 
 <!-- Hero: Live Code Pet -->
+<!-- PET_HERO:START -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=light" />
@@ -38,12 +39,15 @@
 
   <br />
 
-  <img src=".github/assets/streak-cards.svg" width="96%" alt="13-Week Streak • 52-Week Streak • 14 Days Quiet" />
+  <img src=".github/assets/streak-cards.svg" width="96%" alt="Latest Push • Most Starred • Followers" />
 </div>
+<!-- PET_HERO:END -->
 
 <br />
 
 <img src=".github/assets/section-01.svg" width="100%" alt="01 // ABOUT ME" />
+
+<!-- PET_ABOUT:START -->
 
 <div align="center">
   <picture>
@@ -51,6 +55,7 @@
     <img src="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="About Saicharan Bhuthkuri" />
   </picture>
 </div>
+<!-- PET_ABOUT:END -->
 
 <br />
 
@@ -121,6 +126,8 @@
 </p>
 <!-- TECH_STACK:END -->
 
+<!-- PET_TELEMETRY:START -->
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=saicharan-bhuthkuri&mode=light" />
@@ -134,6 +141,7 @@
     <img src="https://www.gitskins.com/api/section/pet-log?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="Contribution Log" />
   </picture>
 </div>
+<!-- PET_TELEMETRY:END -->
 
 <!-- Custom SVG Footer -->
 <div align="center">
