@@ -5,27 +5,37 @@ import re
 import urllib.parse
 import urllib.request
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
 
 
-LANG_LOGOS = {
+# Only irregular SimpleIcons slugs/colors that don't match lowercase(lang)
+SLUG_OVERRIDES = {
+    "HTML": ("html5", "E34F26"),
+    "CSS": ("css3", "1572B6"),
+    "Shell": ("gnubash", "4EAA25"),
+    "C#": ("csharp", "239120"),
+    "C++": ("cplusplus", "00599C"),
+    "Java": ("openjdk", "ED8B00"),
+    "Vue": ("vuedotjs", "4FC08D"),
+    "Jupyter Notebook": ("jupyter", "F37626"),
     "Python": ("python", "3776AB"),
     "TypeScript": ("typescript", "3178C6"),
     "JavaScript": ("javascript", "F7DF1E"),
     "PHP": ("php", "777BB4"),
     "Svelte": ("svelte", "FF3E00"),
-    "HTML": ("html5", "E34F26"),
-    "CSS": ("css3", "1572B6"),
     "Markdown": ("markdown", "38BDF8"),
     "Typst": ("typst", "239DAD"),
-    "Java": ("openjdk", "ED8B00"),
-    "C": ("c", "A8B9CC"),
-    "C++": ("cplusplus", "00599C"),
     "Go": ("go", "00ADD8"),
     "Rust": ("rust", "DEA584"),
-    "Shell": ("gnubash", "4EAA25"),
     "Dart": ("dart", "0175C2"),
 }
+
+
+def get_lang_style(lang: str) -> tuple[str, str]:
+    if lang in SLUG_OVERRIDES:
+        return SLUG_OVERRIDES[lang]
+    slug = re.sub(r"[^a-z0-9]", "", lang.lower()) or "code"
+    return (slug, "38BDF8")
 
 
 def format_date_plain(iso_str: str) -> str:
@@ -39,13 +49,111 @@ def trunc(text: str, max_len: int) -> str:
     return (text[: max_len - 1] + "…") if len(text) > max_len else text
 
 
+def fetch_json(url: str, headers: dict):
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req) as res:
+        return json.loads(res.read().decode())
+
+
+def render_header_svg(user: str, profile: dict, top_langs: list) -> None:
+    display_name = html.escape(trunc(profile.get("name") or user, 32))
+    bio = trunc(profile.get("bio") or f"@{user}", 60)
+    bio_esc = html.escape(bio.upper())
+    top_names = " • ".join(name for name, _ in top_langs[:3]) or "Code"
+    followers = profile.get("followers", 0)
+    location = (profile.get("location") or "").strip()
+    loc_part = f" • {location}" if location else ""
+    tagline = html.escape(f">_ {len(top_langs)} stacks ({top_names}) • {followers} followers{loc_part}")
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" fill="none">
+  <style>
+    .term {{ font: 600 11px "Fira Code", Consolas, monospace; fill: #64748B; letter-spacing: 0.5px; }}
+    .status {{ font: 700 10.5px "Fira Code", Consolas, monospace; fill: #22C55E; letter-spacing: 0.8px; }}
+    .name {{ font: 800 36px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 0.6px; }}
+    .role {{ font: 600 13.5px "Fira Code", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.5px; }}
+    .sub {{ font: 500 12.5px "Fira Code", Consolas, monospace; fill: #94A3B8; }}
+    .pulse {{ animation: glow 2.6s ease-in-out infinite; }}
+    @keyframes glow {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
+  </style>
+  <defs>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="hdr-accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#334155" fill-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="208" rx="14" fill="url(#hdr-bg)" stroke="#334155" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="206" rx="13" fill="url(#grid)" />
+  <rect x="2" y="2" width="896" height="34" rx="13" fill="#0F172A" fill-opacity="0.9" />
+  <line x1="2" y1="36" x2="898" y2="36" stroke="#334155" stroke-width="1" />
+
+  <circle cx="22" cy="19" r="5" fill="#EF4444" />
+  <circle cx="38" cy="19" r="5" fill="#F59E0B" />
+  <circle cx="54" cy="19" r="5" fill="#22C55E" />
+  <text x="74" y="23" class="term">{html.escape(user)}@github:~/profile</text>
+
+  <rect x="744" y="8" width="138" height="22" rx="11" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.45" />
+  <circle cx="759" cy="19" r="3.5" fill="#22C55E" class="pulse" />
+  <text x="818" y="23" text-anchor="middle" class="status">LIVE SYNCED</text>
+
+  <text x="450" y="92" text-anchor="middle" class="name">{display_name}</text>
+  <text x="450" y="122" text-anchor="middle" class="role">{bio_esc}</text>
+  <rect x="240" y="140" width="420" height="2" rx="1" fill="url(#hdr-accent)" fill-opacity="0.55" />
+  <text x="450" y="172" text-anchor="middle" class="sub">{tagline}</text>
+</svg>
+"""
+    os.makedirs(".github/assets", exist_ok=True)
+    with open(".github/assets/header.svg", "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
+def render_footer_svg(synced_at: str) -> None:
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" fill="none">
+  <style>
+    .ft {{ font: 500 12px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 0.6px; }}
+    .dot {{ fill: #38BDF8; animation: pulse 2.6s ease-in-out infinite; }}
+    @keyframes pulse {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
+  </style>
+  <defs>
+    <linearGradient id="ftr-bg" x1="0" y1="0" x2="900" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="ftr-wave" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="70" rx="12" fill="url(#ftr-bg)" stroke="#334155" stroke-width="1.5" />
+  <path d="M1 46 Q 225 66 450 46 T 899 46 L 899 59 Q 899 71 887 71 L 13 71 Q 1 71 1 59 Z" fill="url(#ftr-wave)" />
+  <circle cx="155" cy="34" r="3.5" class="dot" />
+  <text x="458" y="38" text-anchor="middle" class="ft">Auto-synced via GitHub Actions  •  Last updated: {html.escape(synced_at)}</text>
+</svg>
+"""
+    os.makedirs(".github/assets", exist_ok=True)
+    with open(".github/assets/footer.svg", "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def render_project_card_svg(r: dict, idx: int) -> None:
     is_priv = bool(r.get("private"))
     name = html.escape(trunc(r["name"], 26))
     fallback_desc = "Private repository" if is_priv else "No description provided"
     desc = html.escape(trunc(r.get("description") or fallback_desc, 52))
     lang = r.get("language") or ("Code" if is_priv else "Markdown")
-    _, color = LANG_LOGOS.get(lang, ("code", "38BDF8"))
+    _, color = get_lang_style(lang)
     lang_esc = html.escape(trunc(lang, 14))
     stars = r.get("stargazers_count", 0)
     dt = html.escape(format_date_plain(r.get("pushed_at", "")))
@@ -136,7 +244,7 @@ def render_repo_table_svg(items: list, out_path: str, is_private: bool = False) 
         fallback_desc = "Private project" if is_private else "—"
         desc = html.escape(trunc(r.get("description") or fallback_desc, 48))
         lang = r.get("language") or ("Code" if is_private else "Markdown")
-        _, color = LANG_LOGOS.get(lang, ("code", "38BDF8"))
+        _, color = get_lang_style(lang)
         lang_esc = html.escape(trunc(lang, 12))
         stars = r.get("stargazers_count", 0)
         dt = html.escape(format_date_plain(r.get("pushed_at", "")))
@@ -165,10 +273,8 @@ def render_repo_table_svg(items: list, out_path: str, is_private: bool = False) 
 
 
 def render_dashboard_svg(
-    all_owned: list, public_repos: list, private_repos: list, total_stars: int
+    all_owned: list, public_repos: list, private_repos: list, total_stars: int, top_langs: list
 ) -> None:
-    lang_counts = Counter((r.get("language") or "Other") for r in all_owned)
-    top_langs = lang_counts.most_common(5)
     top_lang_name, top_lang_n = top_langs[0] if top_langs else ("Code", 0)
     total_all = len(all_owned) or 1
 
@@ -177,8 +283,8 @@ def render_dashboard_svg(
     lx = 24
     bar_segs = []
     legend_items = []
-    for lang_name, cnt in top_langs:
-        _, lcol = LANG_LOGOS.get(lang_name, ("code", "38BDF8"))
+    for lang_name, cnt in top_langs[:5]:
+        _, lcol = get_lang_style(lang_name)
         seg_w = max(8, round((cnt / total_all) * bar_w))
         if bx + seg_w > 24 + bar_w:
             seg_w = (24 + bar_w) - bx
@@ -230,6 +336,48 @@ def render_dashboard_svg(
         f.write(dash_svg + "\n")
 
 
+def build_tech_stack_md(lang_counts: Counter) -> str:
+    badges = []
+    for lang_name, cnt in lang_counts.most_common():
+        if lang_name in ("Other", "Markdown"):
+            continue
+        logo, color = get_lang_style(lang_name)
+        encoded = urllib.parse.quote(f"{lang_name} ({cnt})", safe="")
+        badges.append(
+            f'  <img src="https://img.shields.io/badge/{encoded}-0F172A?style=for-the-badge&logo={logo}&logoColor={color}" alt="{html.escape(lang_name)}" />'
+        )
+    if not badges:
+        badges.append(
+            '  <img src="https://img.shields.io/badge/Code-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Code" />'
+        )
+    return '<!-- TECH_STACK:START -->\n<p align="center">\n' + "\n".join(badges) + "\n</p>\n<!-- TECH_STACK:END -->"
+
+
+def build_header_links_md(user: str, profile: dict) -> str:
+    links = []
+    blog = (profile.get("blog") or "").strip()
+    if blog:
+        href = blog if blog.startswith(("http://", "https://")) else f"https://{blog}"
+        label = urllib.parse.quote(re.sub(r"^https?://", "", href).rstrip("/"), safe="")
+        links.append(
+            f'  <a href="{html.escape(href)}">\n'
+            f'    <img src="https://img.shields.io/badge/Portfolio-{label}-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />\n'
+            f"  </a>"
+        )
+    links.append(
+        f'  <a href="https://github.com/{user}?tab=repositories">\n'
+        f'    <img src="https://img.shields.io/badge/Repositories-Explore%20Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />\n'
+        f"  </a>"
+    )
+    followers = profile.get("followers", 0)
+    links.append(
+        f'  <a href="https://github.com/{user}?tab=followers">\n'
+        f'    <img src="https://img.shields.io/badge/Followers-{followers}-0F172A?style=for-the-badge&logo=github&logoColor=22C55E" alt="Followers" />\n'
+        f"  </a>"
+    )
+    return "<!-- HEADER_LINKS:START -->\n<p align=\"center\">\n" + "\n".join(links) + "\n</p>\n<!-- HEADER_LINKS:END -->"
+
+
 def main() -> None:
     token = os.environ["GH_TOKEN"]
     user = os.environ["USERNAME"]
@@ -238,23 +386,35 @@ def main() -> None:
         "Accept": "application/vnd.github+json",
     }
 
+    try:
+        profile = fetch_json("https://api.github.com/user", headers)
+    except Exception:
+        profile = fetch_json(f"https://api.github.com/users/{user}", headers)
+
     repos = []
     page = 1
     while True:
         url = f"https://api.github.com/user/repos?affiliation=owner&per_page=100&page={page}&sort=pushed"
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req) as res:
-            data = json.loads(res.read().decode())
-            if not data:
-                break
-            repos.extend(data)
-            page += 1
+        data = fetch_json(url, headers)
+        if not data:
+            break
+        repos.extend(data)
+        page += 1
 
     repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
     all_owned = [r for r in repos if r["name"] != user]
     public_repos = [r for r in all_owned if not r["private"]]
     private_repos = [r for r in all_owned if r["private"]]
     total_stars = sum(r["stargazers_count"] for r in repos)
+
+    lang_counts = Counter((r.get("language") or "Other") for r in all_owned)
+    top_langs = lang_counts.most_common()
+
+    synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
+    render_header_svg(user, profile, top_langs)
+    render_footer_svg(synced_at)
+
+    header_links_md = build_header_links_md(user, profile)
 
     badges_md = f"""<!-- STATS:START -->
 <p align="center">
@@ -304,7 +464,8 @@ def main() -> None:
 
     render_repo_table_svg(public_repos, ".github/assets/public-repos.svg", is_private=False)
     render_repo_table_svg(private_repos, ".github/assets/private-repos.svg", is_private=True)
-    render_dashboard_svg(all_owned, public_repos, private_repos, total_stars)
+    render_dashboard_svg(all_owned, public_repos, private_repos, total_stars, top_langs)
+    tech_stack_md = build_tech_stack_md(lang_counts)
 
     repo_list_md = f"""<!-- REPO_LIST:START -->
 <details open>
@@ -328,6 +489,12 @@ def main() -> None:
         content = f.read()
 
     content = re.sub(
+        r"<!-- HEADER_LINKS:START -->.*?<!-- HEADER_LINKS:END -->",
+        header_links_md,
+        content,
+        flags=re.S,
+    )
+    content = re.sub(
         r"<!-- STATS:START -->.*?<!-- STATS:END -->", badges_md, content, flags=re.S
     )
     content = re.sub(
@@ -339,6 +506,12 @@ def main() -> None:
     content = re.sub(
         r"<!-- REPO_LIST:START -->.*?<!-- REPO_LIST:END -->",
         repo_list_md,
+        content,
+        flags=re.S,
+    )
+    content = re.sub(
+        r"<!-- TECH_STACK:START -->.*?<!-- TECH_STACK:END -->",
+        tech_stack_md,
         content,
         flags=re.S,
     )

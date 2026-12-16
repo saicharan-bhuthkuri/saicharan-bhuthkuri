@@ -19,12 +19,12 @@ jobs:
       - name: Fetch All Public & Private Repos & Update README
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          USERNAME: saicharan-bhuthkuri
+          USERNAME: ${{ github.repository_owner }}
         run: python3 .github/scripts/update_readme.py
 
       - name: Commit & Push Updated README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md .github/assets/public-repos.svg .github/assets/private-repos.svg .github/assets/project-*.svg .github/assets/dashboard-stats.svg
+          git add README.md .github/assets/*.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync public & private repo index" && git push)

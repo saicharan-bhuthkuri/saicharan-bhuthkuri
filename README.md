@@ -2,6 +2,7 @@
 <div align="center">
   <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Full-Stack Developer & AI/ML Engineer" />
 
+<!-- HEADER_LINKS:START -->
   <p>
     <a href="https://saivortex.web.app">
       <img src="https://img.shields.io/badge/Portfolio-saivortex.web.app-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
@@ -10,6 +11,7 @@
       <img src="https://img.shields.io/badge/Repositories-Explore%20Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
     </a>
   </p>
+<!-- HEADER_LINKS:END -->
 </div>
 
 <!-- AUTO-UPDATED LIVE REPO & STAR COUNTS -->
@@ -103,22 +105,21 @@
 
 <img src=".github/assets/section-04.svg" width="100%" alt="04 // TECH STACK & TELEMETRY" />
 
+<!-- TECH_STACK:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Svelte-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
-  <img src="https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js" />
-  <br />
-  <img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PHP-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/TypeScript%20(17)-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML%20(16)-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS%20(10)-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
+  <img src="https://img.shields.io/badge/Python%20(7)-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Svelte%20(6)-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
+  <img src="https://img.shields.io/badge/PHP%20(4)-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript%20(3)-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Lua%20(1)-0F172A?style=for-the-badge&logo=code&logoColor=38BDF8" alt="Lua" />
+  <img src="https://img.shields.io/badge/C%20(1)-0F172A?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/Typst%20(1)-0F172A?style=for-the-badge&logo=typst&logoColor=239DAD" alt="Typst" />
+  <img src="https://img.shields.io/badge/Shell%20(1)-0F172A?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Shell" />
 </p>
+<!-- TECH_STACK:END -->
 
 <div align="center">
   <picture>
