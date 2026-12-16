@@ -35,10 +35,7 @@
 <!-- Hero: Live Code Pet -->
 <!-- PET_HERO:START -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=dark" width="96%" alt="Saicharan Bhuthkuri's code pet" />
-  </picture>
+  <img src=".github/assets/code-pet.svg" width="96%" alt="saicharan-bhuthkuri's live code pet" />
 
   <br />
 

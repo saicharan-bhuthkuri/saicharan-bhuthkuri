@@ -116,6 +116,210 @@ def render_header_svg(user: str, profile: dict, top_langs: list) -> None:
         f.write(svg)
 
 
+def fetch_contributions_graphql(user: str, headers: dict) -> dict:
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                contributionCount
+                date
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": user}}).encode("utf-8")
+    gql_headers = {**headers, "Content-Type": "application/json"}
+    req = urllib.request.Request("https://api.github.com/graphql", data=payload, headers=gql_headers, method="POST")
+    with urllib.request.urlopen(req) as res:
+        data = json.loads(res.read().decode())
+    cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    weeks = cal["weeks"]
+    active_weeks = sum(1 for w in weeks if any(d["contributionCount"] > 0 for d in w["contributionDays"]))
+    streak_weeks = 0
+    for w in reversed(weeks):
+        if any(d["contributionCount"] > 0 for d in w["contributionDays"]):
+            streak_weeks += 1
+        else:
+            break
+    all_days = [d for w in weeks for d in w["contributionDays"]]
+    last_active_date = next((d["date"] for d in reversed(all_days) if d["contributionCount"] > 0), "")
+    quiet_days = 0
+    if last_active_date:
+        quiet_days = (datetime.now(timezone.utc).date() - datetime.strptime(last_active_date, "%Y-%m-%d").date()).days
+    return {
+        "total": cal["totalContributions"],
+        "active_weeks": active_weeks,
+        "total_weeks": len(weeks),
+        "streak_weeks": min(streak_weeks, 13),
+        "quiet_days": quiet_days,
+    }
+
+
+def render_code_pet_svg(user: str, contrib: dict, top_langs: list) -> None:
+    total = contrib["total"]
+    active_w = contrib["active_weeks"]
+    total_w = contrib["total_weeks"] or 52
+    streak = contrib["streak_weeks"]
+    quiet = contrib["quiet_days"]
+
+    if quiet >= 14:
+        stage = "sleeping"
+        aura_col = "#64748B"
+        badge_bg, badge_txt = "#334155", "#94A3B8"
+        status_label = f"SLEEPING • {quiet}D QUIET"
+    elif active_w >= 52:
+        stage = "vivid"
+        aura_col = "#FACC15"
+        badge_bg, badge_txt = "#422006", "#FACC15"
+        status_label = f"VIVID • {streak}/13 STREAK"
+    elif streak >= 13:
+        stage = "energized"
+        aura_col = "#38BDF8"
+        badge_bg, badge_txt = "#082F49", "#38BDF8"
+        status_label = f"ENERGIZED • {streak}/13"
+    else:
+        stage = "adult"
+        aura_col = "#6366F1"
+        badge_bg, badge_txt = "#14532D", "#4ADE80"
+        status_label = f"STREAK {streak}/13"
+
+    # Top 4 language pills centered under the pet
+    pills = []
+    pill_langs = [l for l, _ in top_langs if l not in ("Other", "Code")][:4]
+    total_pw = len(pill_langs) * 102 + max(0, len(pill_langs) - 1) * 10
+    px = (900 - total_pw) // 2
+    for lang_name in pill_langs:
+        _, lcol = get_lang_style(lang_name)
+        pills.append(
+            f'  <rect x="{px}" y="308" width="102" height="24" rx="12" fill="#0F172A" stroke="#{lcol}" stroke-opacity="0.7" stroke-width="1.2" />'
+        )
+        pills.append(f'  <circle cx="{px + 14}" cy="320" r="4" fill="#{lcol}" />')
+        pills.append(
+            f'  <text x="{px + 58}" y="324" text-anchor="middle" class="pill">{html.escape(trunc(lang_name, 10))}</text>'
+        )
+        px += 112
+
+    # 13-week streak blocks
+    blocks = []
+    bx = 584
+    for i in range(13):
+        fill = "#6366F1" if i < streak else "#1E293B"
+        stroke = "#818CF8" if i < streak else "#334155"
+        blocks.append(f'  <rect x="{bx}" y="392" width="18" height="14" rx="3.5" fill="{fill}" stroke="{stroke}" stroke-width="1" />')
+        bx += 22
+
+    eyes = (
+        '    <path d="M428 212 Q435 218 442 212" stroke="#0F172A" stroke-width="3" stroke-linecap="round" />\n'
+        '    <path d="M458 212 Q465 218 472 212" stroke="#0F172A" stroke-width="3" stroke-linecap="round" />\n'
+        '    <text x="504" y="172" class="zzz">Zzz</text>'
+        if stage == "sleeping"
+        else '    <circle cx="435" cy="210" r="9" fill="#FFFFFF" /><circle cx="437" cy="210" r="5" fill="#0F172A" /><circle cx="439" cy="208" r="1.8" fill="#FFFFFF" />\n'
+        '    <circle cx="465" cy="210" r="9" fill="#FFFFFF" /><circle cx="467" cy="210" r="5" fill="#0F172A" /><circle cx="469" cy="208" r="1.8" fill="#FFFFFF" />'
+    )
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" fill="none">
+  <style>
+    .top-lbl {{ font: 600 12px "Fira Code", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.4px; }}
+    .badge-txt {{ font: 700 11px "Fira Code", Consolas, monospace; fill: {badge_txt}; letter-spacing: 0.8px; }}
+    .pill {{ font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #E2E8F0; }}
+    .big-num {{ font: 800 30px Georgia, "Times New Roman", serif; font-style: italic; fill: #F8FAFC; }}
+    .sub-txt {{ font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }}
+    .dim-txt {{ font: 500 12px "Fira Code", Consolas, monospace; fill: #64748B; }}
+    .stk-lbl {{ font: 600 11px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 1.1px; }}
+    .zzz {{ font: 700 14px "Fira Code", Consolas, monospace; fill: #94A3B8; animation: float 2.4s ease-in-out infinite; }}
+    .pet {{ animation: bob 3s ease-in-out infinite; }}
+    .star {{ animation: twinkle 3.2s ease-in-out infinite; }}
+    @keyframes bob {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-6px); }} }}
+    @keyframes float {{ 0%, 100% {{ opacity: 0.35; transform: translateY(0px); }} 50% {{ opacity: 1; transform: translateY(-6px); }} }}
+    @keyframes twinkle {{ 0%, 100% {{ opacity: 0.3; }} 50% {{ opacity: 1; }} }}
+  </style>
+  <defs>
+    <linearGradient id="pet-outer" x1="0" y1="0" x2="900" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="pet-sky" cx="450" cy="180" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132A3E" />
+      <stop offset="100%" stop-color="#070B12" />
+    </radialGradient>
+    <radialGradient id="pet-body" cx="440" cy="200" r="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="60%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#312E81" />
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="438" rx="18" fill="url(#pet-outer)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="18" y="18" width="864" height="332" rx="14" fill="url(#pet-sky)" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Ambient stars -->
+  <circle cx="140" cy="90" r="2" fill="#38BDF8" class="star" />
+  <circle cx="240" cy="145" r="2.5" fill="#FACC15" class="star" />
+  <circle cx="710" cy="95" r="2.2" fill="#4ADE80" class="star" />
+  <circle cx="770" cy="175" r="1.8" fill="#F472B6" class="star" />
+  <circle cx="185" cy="240" r="1.8" fill="#A855F7" class="star" />
+  <circle cx="660" cy="260" r="2.2" fill="#FACC15" class="star" />
+
+  <!-- Top bar -->
+  <text x="40" y="50" class="top-lbl">CODE PET  •  @{html.escape(user.upper())}</text>
+  <rect x="706" y="32" width="154" height="24" rx="12" fill="{badge_bg}" stroke="{badge_txt}" stroke-opacity="0.45" />
+  <text x="783" y="48" text-anchor="middle" class="badge-txt">{html.escape(status_label)}</text>
+
+  <!-- Ground horizon -->
+  <path d="M18 310 Q450 265 882 310 L882 336 Q882 350 868 350 L32 350 Q18 350 18 336 Z" fill="#0B1220" fill-opacity="0.85" />
+  <ellipse cx="450" cy="282" rx="68" ry="12" fill="#020617" fill-opacity="0.7" />
+
+  <!-- Animated Pet -->
+  <g class="pet">
+    <circle cx="450" cy="218" r="68" fill="{aura_col}" fill-opacity="0.14" />
+    <!-- Antennae -->
+    <path d="M432 162 Q420 132 406 122" stroke="#4F46E5" stroke-width="4" stroke-linecap="round" />
+    <circle cx="404" cy="120" r="7" fill="#F97316" />
+    <path d="M468 162 Q480 132 494 122" stroke="#4F46E5" stroke-width="4" stroke-linecap="round" />
+    <circle cx="496" cy="120" r="7" fill="#EA580C" />
+    <!-- Tail -->
+    <path d="M506 232 Q536 226 534 202" stroke="#6366F1" stroke-width="11" stroke-linecap="round" />
+    <!-- Ears -->
+    <ellipse cx="412" cy="176" rx="14" ry="20" transform="rotate(-15 412 176)" fill="#6366F1" />
+    <ellipse cx="488" cy="176" rx="14" ry="20" transform="rotate(15 488 176)" fill="#6366F1" />
+    <!-- Body -->
+    <ellipse cx="450" cy="220" rx="60" ry="54" fill="url(#pet-body)" />
+    <ellipse cx="450" cy="236" rx="40" ry="30" fill="#A5B4FC" fill-opacity="0.28" />
+    <!-- Feet -->
+    <ellipse cx="428" cy="274" rx="13" ry="7" fill="#312E81" />
+    <ellipse cx="472" cy="274" rx="13" ry="7" fill="#312E81" />
+    <!-- Cheeks & Smile -->
+    <ellipse cx="416" cy="225" rx="8" ry="4.5" fill="#F472B6" fill-opacity="0.6" />
+    <ellipse cx="484" cy="225" rx="8" ry="4.5" fill="#F472B6" fill-opacity="0.6" />
+    <path d="M442 224 Q450 232 458 224" stroke="#0F172A" stroke-width="3" stroke-linecap="round" />
+{eyes}
+  </g>
+
+  <!-- Dynamic Language Pills -->
+{chr(10).join(pills)}
+
+  <!-- Bottom Telemetry -->
+  <text x="34" y="396" class="big-num">{total:,}</text>
+  <text x="128" y="395" class="sub-txt">contributions this year • {stage}</text>
+  <text x="34" y="420" class="dim-txt">{active_w}/{total_w} active weeks this year</text>
+
+  <text x="584" y="382" class="stk-lbl">STREAK {streak}/13 WEEKS</text>
+{chr(10).join(blocks)}
+  <text x="866" y="422" text-anchor="end" class="dim-txt">github-actions • live</text>
+</svg>
+"""
+    os.makedirs(".github/assets", exist_ok=True)
+    with open(".github/assets/code-pet.svg", "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def render_section_headers(total_repos: int, top_count: int, stack_count: int) -> None:
     sections = [
         ("section-01.svg", "01", "// ABOUT ME", "BIO", "#38BDF8"),
@@ -492,12 +696,24 @@ def main() -> None:
     lang_counts = Counter((r.get("language") or "Other") for r in all_owned)
     top_langs = lang_counts.most_common()
 
+    try:
+        contrib = fetch_contributions_graphql(user, headers)
+    except Exception:
+        contrib = {
+            "total": len(all_owned),
+            "active_weeks": min(52, len(all_owned)),
+            "total_weeks": 52,
+            "streak_weeks": 1,
+            "quiet_days": 0,
+        }
+
     synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
     render_header_svg(user, profile, top_langs)
     render_footer_svg(synced_at)
     active_stacks = len([k for k in lang_counts if k not in ("Other", "Markdown")])
     render_section_headers(len(all_owned), min(4, len(all_owned)), active_stacks)
     render_streak_cards_svg(all_owned, profile)
+    render_code_pet_svg(user, contrib, top_langs)
 
     header_links_md = build_header_links_md(user, profile)
 
@@ -572,10 +788,7 @@ def main() -> None:
 
     pet_hero_md = f"""<!-- PET_HERO:START -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username={user}&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-device?username={user}&mode=dark" width="96%" alt="{html.escape(user)}'s code pet" />
-  </picture>
+  <img src=".github/assets/code-pet.svg" width="96%" alt="{html.escape(user)}'s live code pet" />
 
   <br />
 
