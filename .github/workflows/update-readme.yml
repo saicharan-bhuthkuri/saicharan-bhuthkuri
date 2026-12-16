@@ -3,7 +3,7 @@ name: Dynamic README Updater
 on:
   schedule:
     - cron: '0 */6 * * *' # Runs automatically every 6 hours
-  workflow_dispatch:       # Allows manual trigger from the Actions tab
+  workflow_dispatch:       # Allows manual run from the Actions tab
   push:
     branches: [ main ]
 
@@ -16,13 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch Repo Stats & Update README
+      - name: Fetch All Public & Private Repos & Update README
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           USERNAME: saicharan-bhuthkuri
         run: |
           python3 - << 'EOF'
           import os, re, urllib.request, json
+          from datetime import datetime
 
           token = os.environ["GH_TOKEN"]
           user = os.environ["USERNAME"]
@@ -31,7 +32,7 @@ jobs:
               "Accept": "application/vnd.github+json"
           }
 
-          # Fetch all repos (public + private) owned by user
+          # Fetch all owned repos (public + private) sorted by most recently pushed
           repos = []
           page = 1
           while True:
@@ -48,12 +49,7 @@ jobs:
           private_repos = [r for r in repos if r["private"]]
           total_stars = sum(r["stargazers_count"] for r in repos)
 
-          # Pick top 4 most recently pushed public repos for visual cards
-          top_public = public_repos[:4]
-          while len(top_public) < 4:
-              top_public.append({"name": user})
-
-          # Build live badges block
+          # 1. Top Live Badges
           badges_md = f"""<!-- STATS:START -->
           <p align="center">
             <img src="https://img.shields.io/badge/Public%20Repos-{len(public_repos)}-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
@@ -62,7 +58,11 @@ jobs:
           </p>
           <!-- STATS:END -->"""
 
-          # Build dynamic 2x2 GitSkins cards for latest 4 active public repos
+          # 2. Top 4 Visual Cards (Public)
+          top_public = public_repos[:4]
+          while len(top_public) < 4:
+              top_public.append({"name": user})
+
           cards = []
           for idx, r in enumerate(top_public):
               name = r["name"]
@@ -88,11 +88,50 @@ jobs:
           </table>
           <!-- PROJECTS:END -->"""
 
+          # 3. Complete Public & Private Repository Tables
+          def format_date(iso_str):
+              return datetime.strptime(iso_str[:10], "%Y-%m-%d").strftime("%b %d, %Y")
+
+          pub_rows = "\n".join([
+              f"| [**{r['name']}**]({r['html_url']}) | {r['description'] or '—'} | `{r['language'] or 'Markdown'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
+              for r in public_repos
+          ]) or "| _No public repositories found_ | — | — | — | — |"
+
+          priv_rows = "\n".join([
+              f"| 🔒 **{r['name']}** | {r['description'] or 'Private project'} | `{r['language'] or 'Code'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
+              for r in private_repos
+          ]) or "| _No private repositories found_ | — | — | — | — |"
+
+          repo_list_md = f"""<!-- REPO_LIST:START -->
+          <details open>
+            <summary><b>🌐 Public Repositories ({len(public_repos)})</b></summary>
+            <br />
+
+          | Repository | Description | Language | Stars | Last Active |
+          | :--- | :--- | :---: | :---: | :---: |
+          {pub_rows}
+
+          </details>
+
+          <br />
+
+          <details>
+            <summary><b>🔐 Private Repositories ({len(private_repos)})</b></summary>
+            <br />
+
+          | Repository | Description | Language | Stars | Last Active |
+          | :--- | :--- | :---: | :---: | :---: |
+          {priv_rows}
+
+          </details>
+          <!-- REPO_LIST:END -->"""
+
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
 
           content = re.sub(r"<!-- STATS:START -->.*?<!-- STATS:END -->", badges_md, content, flags=re.S)
           content = re.sub(r"<!-- PROJECTS:START -->.*?<!-- PROJECTS:END -->", projects_md, content, flags=re.S)
+          content = re.sub(r"<!-- REPO_LIST:START -->.*?<!-- REPO_LIST:END -->", repo_list_md, content, flags=re.S)
 
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(content)
@@ -103,4 +142,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync repo stats & featured projects" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync public & private repo index" && git push)
