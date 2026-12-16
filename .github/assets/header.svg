@@ -1,32 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" fill="none">
   <style>
-    .name { font: 800 34px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 0.5px; }
-    .role { font: 600 15px "Fira Code", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.5px; }
+    .term { font: 600 11px "Fira Code", Consolas, monospace; fill: #64748B; letter-spacing: 0.5px; }
+    .status { font: 700 10.5px "Fira Code", Consolas, monospace; fill: #22C55E; letter-spacing: 0.8px; }
+    .name { font: 800 36px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 0.6px; }
+    .role { font: 600 14px "Fira Code", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.8px; }
     .sub { font: 500 13px "Fira Code", Consolas, monospace; fill: #94A3B8; }
     .cursor { fill: #38BDF8; animation: blink 1.1s step-end infinite; }
-    .glow { animation: pulse 3.2s ease-in-out infinite; }
+    .pulse { animation: glow 2.6s ease-in-out infinite; }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
   </style>
   <defs>
-    <linearGradient id="hdr-bg" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" />
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
       <stop offset="50%" stop-color="#1E293B" />
       <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
-    <linearGradient id="hdr-wave" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
-      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28" />
+    <linearGradient id="hdr-accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#334155" fill-opacity="0.45" />
+    </pattern>
   </defs>
 
-  <rect x="1" y="1" width="898" height="188" rx="14" fill="url(#hdr-bg)" stroke="#334155" stroke-width="1.5" />
-  <path d="M1 38 Q 225 6 450 38 T 899 38 L 899 15 Q 899 1 885 1 L 15 1 Q 1 1 1 15 Z" fill="url(#hdr-wave)" class="glow" />
-  <line x1="260" y1="126" x2="640" y2="126" stroke="#334155" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="208" rx="14" fill="url(#hdr-bg)" stroke="#334155" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="206" rx="13" fill="url(#grid)" />
+  <rect x="2" y="2" width="896" height="34" rx="13" fill="#0F172A" fill-opacity="0.9" />
+  <line x1="2" y1="36" x2="898" y2="36" stroke="#334155" stroke-width="1" />
 
-  <text x="450" y="76" text-anchor="middle" class="name">Saicharan Bhuthkuri</text>
-  <text x="450" y="106" text-anchor="middle" class="role">FULL-STACK DEVELOPER  •  AI &amp; ML ENGINEER</text>
-  <text x="444" y="154" text-anchor="middle" class="sub">Building intelligent web apps &amp; AI systems  |  TypeScript • Python</text>
-  <rect x="708" y="142" width="7" height="14" rx="1.5" class="cursor" />
+  <!-- Terminal dots & path -->
+  <circle cx="22" cy="19" r="5" fill="#EF4444" />
+  <circle cx="38" cy="19" r="5" fill="#F59E0B" />
+  <circle cx="54" cy="19" r="5" fill="#22C55E" />
+  <text x="74" y="23" class="term">saicharan-bhuthkuri@github:~/profile</text>
+
+  <!-- Live status pill -->
+  <rect x="744" y="8" width="138" height="22" rx="11" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.45" />
+  <circle cx="759" cy="19" r="3.5" fill="#22C55E" class="pulse" />
+  <text x="818" y="23" text-anchor="middle" class="status">OPEN TO BUILD</text>
+
+  <!-- Hero text -->
+  <text x="450" y="92" text-anchor="middle" class="name">Saicharan Bhuthkuri</text>
+  <text x="450" y="122" text-anchor="middle" class="role">FULL-STACK DEVELOPER  •  AI &amp; ML ENGINEER</text>
+  <rect x="240" y="140" width="420" height="2" rx="1" fill="url(#hdr-accent)" fill-opacity="0.55" />
+  <text x="444" y="172" text-anchor="middle" class="sub">&gt;_ Building intelligent web apps &amp; AI systems | TypeScript • Python</text>
+  <rect x="724" y="160" width="7" height="14" rx="1.5" class="cursor" />
 </svg>

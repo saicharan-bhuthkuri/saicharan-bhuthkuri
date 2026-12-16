@@ -224,6 +224,64 @@ jobs:
           render_repo_table_svg(public_repos, ".github/assets/public-repos.svg", is_private=False)
           render_repo_table_svg(private_repos, ".github/assets/private-repos.svg", is_private=True)
 
+          # 4. Live Telemetry KPI Dashboard + Top Languages Bar
+          from collections import Counter
+          all_owned = [r for r in repos if r["name"] != user]
+          lang_counts = Counter((r.get("language") or "Other") for r in all_owned)
+          top_langs = lang_counts.most_common(5)
+          top_lang_name, top_lang_n = top_langs[0] if top_langs else ("Code", 0)
+          total_all = len(all_owned) or 1
+
+          bar_w = 852
+          bx = 24
+          bar_segs = []
+          legend_items = []
+          lx = 24
+          for lang_name, cnt in top_langs:
+              _, lcol = LANG_LOGOS.get(lang_name, ("code", "38BDF8"))
+              seg_w = max(8, round((cnt / total_all) * bar_w))
+              if bx + seg_w > 24 + bar_w:
+                  seg_w = (24 + bar_w) - bx
+              bar_segs.append(f'  <rect x="{bx}" y="102" width="{seg_w}" height="8" rx="3" fill="#{lcol}" />')
+              bx += seg_w + 2
+              pct = round((cnt / total_all) * 100)
+              legend_items.append(f'  <circle cx="{lx}" cy="126" r="4" fill="#{lcol}" />')
+              legend_items.append(f'  <text x="{lx + 10}" y="130" class="leg">{html.escape(lang_name)} {pct}%</text>')
+              lx += 165
+
+          dash_svg = "\n".join([
+              '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" fill="none">',
+              '  <style>',
+              '    .k-lbl { font: 600 11px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 0.7px; }',
+              '    .k-val { font: 800 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }',
+              '    .k-sub { font: 500 11px "Fira Code", Consolas, monospace; fill: #64748B; }',
+              '    .leg { font: 600 11px "Fira Code", Consolas, monospace; fill: #CBD5E1; }',
+              '  </style>',
+              '  <rect x="1" y="1" width="898" height="146" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5" />',
+              '  <rect x="16" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />',
+              '  <text x="32" y="34" class="k-lbl">TOTAL REPOS</text>',
+              f'  <text x="32" y="64" class="k-val">{len(all_owned)}</text>',
+              f'  <text x="32" y="79" class="k-sub">{len(public_repos)} pub • {len(private_repos)} priv</text>',
+              '  <rect x="236" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />',
+              '  <text x="252" y="34" class="k-lbl">VISIBILITY SPLIT</text>',
+              f'  <text x="252" y="64" class="k-val">{round((len(public_repos)/total_all)*100)}% / {round((len(private_repos)/total_all)*100)}%</text>',
+              '  <text x="252" y="79" class="k-sub">public vs private</text>',
+              '  <rect x="456" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />',
+              '  <text x="472" y="34" class="k-lbl">TOTAL STARS</text>',
+              f'  <text x="472" y="64" class="k-val" style="fill:#FACC15">★ {total_stars}</text>',
+              '  <text x="472" y="79" class="k-sub">across all repos</text>',
+              '  <rect x="676" y="14" width="208" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />',
+              '  <text x="692" y="34" class="k-lbl">TOP LANGUAGE</text>',
+              f'  <text x="692" y="64" class="k-val" style="fill:#38BDF8">{html.escape(trunc(top_lang_name, 11))}</text>',
+              f'  <text x="692" y="79" class="k-sub">{top_lang_n} repositories</text>',
+              '  <rect x="24" y="102" width="852" height="8" rx="4" fill="#1E293B" />',
+              *bar_segs,
+              *legend_items,
+              '</svg>',
+          ])
+          with open(".github/assets/dashboard-stats.svg", "w", encoding="utf-8") as f:
+              f.write(dash_svg + "\n")
+
           repo_list_md = f"""<!-- REPO_LIST:START -->
           <details open>
             <summary><b>🌐 Public Repositories ({len(public_repos)})</b></summary>
@@ -257,5 +315,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md .github/assets/public-repos.svg .github/assets/private-repos.svg .github/assets/project-*.svg
+          git add README.md .github/assets/public-repos.svg .github/assets/private-repos.svg .github/assets/project-*.svg .github/assets/dashboard-stats.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync public & private repo index" && git push)
