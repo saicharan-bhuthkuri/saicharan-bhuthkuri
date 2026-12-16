@@ -45,6 +45,7 @@ jobs:
                   repos.extend(data)
                   page += 1
 
+          repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
           public_repos = [r for r in repos if not r["private"] and r["name"] != user]
           private_repos = [r for r in repos if r["private"]]
           total_stars = sum(r["stargazers_count"] for r in repos)
@@ -58,37 +59,7 @@ jobs:
           </p>
           <!-- STATS:END -->"""
 
-          # 2. Top 4 Visual Cards (Public)
-          top_public = public_repos[:4]
-          while len(top_public) < 4:
-              top_public.append({"name": user})
-
-          cards = []
-          for idx, r in enumerate(top_public):
-              name = r["name"]
-              cards.append(f'''    <td width="50%" align="center">
-                <a href="https://github.com/{user}/{name}">
-                  <picture>
-                    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username={user}&i={idx}&r={name}&mode=light" />
-                    <img src="https://www.gitskins.com/api/section/pet-card?username={user}&i={idx}&r={name}&mode=dark" width="100%" alt="{name}" />
-                  </picture>
-                </a>
-              </td>''')
-
-          projects_md = f"""<!-- PROJECTS:START -->
-          <table width="100%">
-            <tr>
-          {cards[0]}
-          {cards[1]}
-            </tr>
-            <tr>
-          {cards[2]}
-          {cards[3]}
-            </tr>
-          </table>
-          <!-- PROJECTS:END -->"""
-
-          # 3. Complete Public & Private Repository SVG Tables
+          # 2. Top 4 Visual Cards (Latest Public + Private)
           LANG_LOGOS = {
               "Python": ("python", "3776AB"),
               "TypeScript": ("typescript", "3178C6"),
@@ -116,6 +87,82 @@ jobs:
           def trunc(text, max_len):
               text = (text or "").replace("\r", " ").replace("\n", " ").strip()
               return (text[:max_len - 1] + "…") if len(text) > max_len else text
+
+          def render_project_card_svg(r, idx):
+              is_priv = bool(r.get("private"))
+              name = html.escape(trunc(r["name"], 26))
+              fallback_desc = "Private repository" if is_priv else "No description provided"
+              desc = html.escape(trunc(r.get("description") or fallback_desc, 52))
+              lang = r.get("language") or ("Code" if is_priv else "Markdown")
+              _, color = LANG_LOGOS.get(lang, ("code", "38BDF8"))
+              lang_esc = html.escape(trunc(lang, 14))
+              stars = r.get("stargazers_count", 0)
+              dt = html.escape(format_date_plain(r.get("pushed_at", "")))
+              vis_text = "PRIVATE" if is_priv else "PUBLIC"
+              vis_color = "#A855F7" if is_priv else "#38BDF8"
+              accent = "#A855F7" if is_priv else "#38BDF8"
+
+              svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 144" width="440" height="144" fill="none">
+  <style>
+    .name {{ font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }}
+    .desc {{ font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }}
+    .vis {{ font: 700 10px "Fira Code", Consolas, monospace; fill: {vis_color}; letter-spacing: 0.8px; }}
+    .meta {{ font: 600 11.5px "Fira Code", Consolas, monospace; fill: #E2E8F0; }}
+    .star {{ font: 600 12px "Fira Code", Consolas, monospace; fill: #FACC15; }}
+    .date {{ font: 500 11.5px "Fira Code", Consolas, monospace; fill: #94A3B8; }}
+  </style>
+  <defs>
+    <linearGradient id="pbg{idx}" x1="0" y1="0" x2="440" y2="144" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="438" height="142" rx="12" fill="url(#pbg{idx})" stroke="#334155" stroke-width="1.5" />
+  <rect x="1" y="16" width="4" height="112" rx="2" fill="{accent}" />
+  <text x="22" y="38" class="name">{name}</text>
+  <rect x="348" y="21" width="74" height="22" rx="6" fill="{vis_color}" fill-opacity="0.14" stroke="{vis_color}" stroke-opacity="0.45" />
+  <text x="385" y="36" text-anchor="middle" class="vis">{vis_text}</text>
+  <text x="22" y="68" class="desc">{desc}</text>
+  <line x1="22" y1="94" x2="418" y2="94" stroke="#334155" stroke-width="1" />
+  <circle cx="28" cy="118" r="4.5" fill="#{color}" />
+  <text x="40" y="122" class="meta">{lang_esc}</text>
+  <text x="200" y="122" class="star">★ {stars}</text>
+  <text x="418" y="122" text-anchor="end" class="date">{dt}</text>
+</svg>
+'''
+              out_path = f".github/assets/project-{idx + 1}.svg"
+              os.makedirs(os.path.dirname(out_path), exist_ok=True)
+              with open(out_path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+
+          top_all = [r for r in repos if r["name"] != user][:4]
+          while len(top_all) < 4:
+              top_all.append({"name": user, "private": False, "description": "", "language": "Markdown", "stargazers_count": 0, "pushed_at": ""})
+
+          cards = []
+          for idx, r in enumerate(top_all):
+              render_project_card_svg(r, idx)
+              name = r["name"]
+              img_tag = f'<img src=".github/assets/project-{idx + 1}.svg" width="100%" alt="{html.escape(name)}" />'
+              inner = img_tag if r.get("private") else f'<a href="https://github.com/{user}/{name}">{img_tag}</a>'
+              cards.append(f'''    <td width="50%" align="center">
+                {inner}
+              </td>''')
+
+          projects_md = f"""<!-- PROJECTS:START -->
+          <table width="100%">
+            <tr>
+          {cards[0]}
+          {cards[1]}
+            </tr>
+            <tr>
+          {cards[2]}
+          {cards[3]}
+            </tr>
+          </table>
+          <!-- PROJECTS:END -->"""
+
+          # 3. Complete Public & Private Repository SVG Tables
 
           def render_repo_table_svg(items, out_path, is_private=False):
               row_h = 36
@@ -210,5 +257,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md .github/assets/public-repos.svg .github/assets/private-repos.svg
+          git add README.md .github/assets/public-repos.svg .github/assets/private-repos.svg .github/assets/project-*.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync public & private repo index" && git push)

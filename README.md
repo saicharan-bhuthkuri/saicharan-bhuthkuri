@@ -55,38 +55,18 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/MutationHunter">
-        <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=MutationHunter&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=MutationHunter&mode=dark" width="100%" alt="MutationHunter" />
-        </picture>
-      </a>
+      <img src=".github/assets/project-1.svg" width="100%" alt="trinity-hack" />
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/tcek-website">
-        <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=tcek-website&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=tcek-website&mode=dark" width="100%" alt="tcek-website" />
-        </picture>
-      </a>
+      <img src=".github/assets/project-2.svg" width="100%" alt="cadence" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/chx-art">
-        <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=chx-art&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=chx-art&mode=dark" width="100%" alt="chx-art" />
-        </picture>
-      </a>
+      <img src=".github/assets/project-3.svg" width="100%" alt="Brain_Storm" />
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/cheery-v1">
-        <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=cheery-v1&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=cheery-v1&mode=dark" width="100%" alt="cheery-v1" />
-        </picture>
-      </a>
+      <img src=".github/assets/project-4.svg" width="100%" alt="Google-Calendar-MCP-Serv…" />
     </td>
   </tr>
 </table>
