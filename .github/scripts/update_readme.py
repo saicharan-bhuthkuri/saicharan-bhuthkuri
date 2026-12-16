@@ -693,7 +693,7 @@ def render_dashboard_svg(
 def build_tech_stack_md(lang_counts: Counter) -> str:
     badges = []
     for lang_name, cnt in lang_counts.most_common():
-        if lang_name in ("Other", "Markdown"):
+        if lang_name in ("Other",):
             continue
         logo, color = get_lang_style(lang_name)
         encoded = urllib.parse.quote(f"{lang_name} ({cnt})", safe="")
@@ -785,7 +785,7 @@ def main() -> None:
     synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
     render_header_svg(user, profile, top_langs)
     render_footer_svg(synced_at)
-    active_stacks = len([k for k, _ in top_langs if k not in ("Other", "Markdown")])
+    active_stacks = len([k for k, _ in top_langs if k not in ("Other",)])
     render_section_headers(len(all_owned), min(4, len(all_owned)), active_stacks)
     render_streak_cards_svg(all_owned, profile)
     render_code_pet_svg(user, contrib, top_langs, gh_colors)
