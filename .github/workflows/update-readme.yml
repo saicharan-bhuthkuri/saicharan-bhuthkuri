@@ -90,15 +90,22 @@ jobs:
 
           # 3. Complete Public & Private Repository Tables
           def format_date(iso_str):
+              if not iso_str:
+                  return "—"
               return datetime.strptime(iso_str[:10], "%Y-%m-%d").strftime("%b %d, %Y")
 
+          def clean_desc(desc, fallback):
+              if not desc:
+                  return fallback
+              return desc.replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
+
           pub_rows = "\n".join([
-              f"| [**{r['name']}**]({r['html_url']}) | {r['description'] or '—'} | `{r['language'] or 'Markdown'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
+              f"| [**{r['name']}**]({r['html_url']}) | {clean_desc(r['description'], '—')} | `{r['language'] or 'Markdown'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
               for r in public_repos
           ]) or "| _No public repositories found_ | — | — | — | — |"
 
           priv_rows = "\n".join([
-              f"| 🔒 **{r['name']}** | {r['description'] or 'Private project'} | `{r['language'] or 'Code'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
+              f"| 🔒 **{r['name']}** | {clean_desc(r['description'], 'Private project')} | `{r['language'] or 'Code'}` | ⭐ {r['stargazers_count']} | {format_date(r['pushed_at'])} |"
               for r in private_repos
           ]) or "| _No private repositories found_ | — | — | — | — |"
 

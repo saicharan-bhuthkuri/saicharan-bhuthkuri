@@ -1,120 +1,3 @@
-<style>
-  :root {
-    --bg-primary: #0F172A;
-    --bg-secondary: #1E293B;
-    --border-color: #334155;
-    --text-primary: #F8FAFC;
-    --text-muted: #94A3B8;
-    --accent-cyan: #38BDF8;
-    --accent-purple: #A855F7;
-  }
-
-  body, .markdown-body {
-    background-color: var(--bg-primary);
-    color: var(--text-primary);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 24px 16px;
-  }
-
-  a {
-    color: var(--accent-cyan);
-    text-decoration: none;
-    transition: opacity 0.2s ease;
-  }
-
-  a:hover {
-    opacity: 0.85;
-    text-decoration: underline;
-  }
-
-  /* Section Headings (01 - 04) */
-  h3 {
-    background: linear-gradient(90deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.4));
-    border-left: 4px solid var(--accent-cyan);
-    border-radius: 6px;
-    padding: 10px 14px;
-    margin: 28px 0 16px;
-    color: var(--text-primary);
-    letter-spacing: 0.04em;
-    font-size: 1.1rem;
-  }
-
-  h3 code {
-    background-color: rgba(56, 189, 248, 0.15);
-    color: var(--accent-cyan);
-    padding: 2px 7px;
-    border-radius: 4px;
-    font-family: "Fira Code", monospace;
-    font-weight: 600;
-  }
-
-  /* Tables across Hero, Projects, and Repo Index */
-  table {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 8px;
-    background-color: rgba(30, 41, 59, 0.35);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 6px;
-  }
-
-  th, td {
-    background-color: var(--bg-secondary);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    padding: 10px 12px;
-    color: var(--text-primary);
-  }
-
-  th {
-    color: var(--accent-cyan);
-    font-weight: 600;
-  }
-
-  /* Collapsible Repository Lists */
-  details {
-    background-color: rgba(30, 41, 59, 0.45);
-    border: 1px solid var(--border-color);
-    border-radius: 10px;
-    padding: 12px 16px;
-    margin-bottom: 12px;
-  }
-
-  summary {
-    cursor: pointer;
-    color: var(--text-primary);
-    font-size: 1rem;
-    user-select: none;
-  }
-
-  summary:hover {
-    color: var(--accent-cyan);
-  }
-
-  /* Images, Badges, and Captions */
-  img {
-    border-radius: 8px;
-    max-width: 100%;
-  }
-
-  td a img {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  td a img:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(56, 189, 248, 0.18);
-  }
-
-  sub {
-    color: var(--text-muted);
-  }
-</style>
-
 <!-- Animated Wave Header -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:38BDF8&height=140&section=header&text=Saicharan%20Bhuthkuri&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Engineer&descAlignY=58&descSize=16" width="100%" />
@@ -167,7 +50,7 @@
 
 <br />
 
-### `01` // ABOUT ME
+<img src=".github/assets/section-01.svg" width="100%" alt="01 // ABOUT ME" />
 
 <div align="center">
   <picture>
@@ -178,7 +61,7 @@
 
 <br />
 
-### `02` // LATEST ACTIVE PROJECTS (AUTO-DETECTED)
+<img src=".github/assets/section-02.svg" width="100%" alt="02 // LATEST ACTIVE PROJECTS (AUTO-DETECTED)" />
 
 <!-- AUTO-UPDATED TOP 4 RECENTLY PUSHED REPOS -->
 <!-- PROJECTS:START -->
@@ -224,7 +107,7 @@
 
 <br />
 
-### `03` // COMPLETE REPOSITORY INDEX (AUTO-SYNCED)
+<img src=".github/assets/section-03.svg" width="100%" alt="03 // COMPLETE REPOSITORY INDEX (AUTO-SYNCED)" />
 
 <!-- AUTO-UPDATED PUBLIC & PRIVATE REPO TABLES -->
 <!-- REPO_LIST:START -->
@@ -328,7 +211,7 @@
 
 <br />
 
-### `04` // TECH STACK & TELEMETRY
+<img src=".github/assets/section-04.svg" width="100%" alt="04 // TECH STACK & TELEMETRY" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
