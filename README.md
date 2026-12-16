@@ -204,7 +204,7 @@
 | 🔒 **DMA** | Private project | `Svelte` | ⭐ 0 | Mar 18, 2026 |
 | 🔒 **HealthTrackIoT** | Private project | `Svelte` | ⭐ 0 | Mar 05, 2026 |
 | 🔒 **trinity-exam-branch-main** | Private project | `HTML` | ⭐ 0 | Jan 02, 2026 |
-| 🔒 **Termux** | Termux  | `Code` | ⭐ 0 | Apr 23, 2025 |
+| 🔒 **Termux** | Termux | `Code` | ⭐ 0 | Apr 23, 2025 |
 
 </details>
 <!-- REPO_LIST:END -->
