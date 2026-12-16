@@ -1,13 +1,6 @@
-<!-- Animated Wave Header -->
+<!-- Custom Animated SVG Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:38BDF8&height=140&section=header&text=Saicharan%20Bhuthkuri&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Engineer&descAlignY=58&descSize=16" width="100%" />
-</div>
-
-<!-- Typing Bio + Quick Links -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+intelligent+web+applications+%26+AI+systems;Full-stack+engineering+with+TypeScript+%26+Python;Auto-syncing+public+%26+private+repositories+%E2%9A%A1" alt="Typing SVG" />
-  </a>
+  <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Full-Stack Developer & AI/ML Engineer" />
 
   <p>
     <a href="https://saivortex.web.app">
@@ -232,8 +225,7 @@
   </picture>
 </div>
 
-<!-- Footer Wave -->
+<!-- Custom SVG Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E293B,100:0F172A&height=90&section=footer" width="100%" />
-  <sub>Code Pet • Powered by real commits • Auto-synced via GitHub Actions</sub>
+  <img src=".github/assets/footer.svg" width="100%" alt="Code Pet • Powered by real commits • Auto-synced via GitHub Actions" />
 </div>

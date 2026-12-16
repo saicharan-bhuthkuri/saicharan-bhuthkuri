@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" fill="none">
+  <style>
+    .ft { font: 500 12px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 0.6px; }
+    .dot { fill: #38BDF8; animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <defs>
+    <linearGradient id="ftr-bg" x1="0" y1="0" x2="900" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="ftr-wave" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="70" rx="12" fill="url(#ftr-bg)" stroke="#334155" stroke-width="1.5" />
+  <path d="M1 46 Q 225 66 450 46 T 899 46 L 899 59 Q 899 71 887 71 L 13 71 Q 1 71 1 59 Z" fill="url(#ftr-wave)" />
+  <circle cx="212" cy="34" r="3.5" class="dot" />
+  <text x="458" y="38" text-anchor="middle" class="ft">Code Pet  •  Powered by real commits  •  Auto-synced via GitHub Actions</text>
+</svg>
