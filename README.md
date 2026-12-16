@@ -37,7 +37,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=dark" width="96%" alt="Saicharan Bhuthkuri's code pet" />
+    <img src="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=dark" width="96%" alt="saicharan-bhuthkuri's code pet" />
   </picture>
 
   <br />
@@ -51,11 +51,10 @@
 <img src=".github/assets/section-01.svg" width="100%" alt="01 // ABOUT ME" />
 
 <!-- PET_ABOUT:START -->
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="About Saicharan Bhuthkuri" />
+    <img src="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="About saicharan-bhuthkuri" />
   </picture>
 </div>
 <!-- PET_ABOUT:END -->
@@ -130,7 +129,6 @@
 <!-- TECH_STACK:END -->
 
 <!-- PET_TELEMETRY:START -->
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=saicharan-bhuthkuri&mode=light" />
