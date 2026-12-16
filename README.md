@@ -184,27 +184,27 @@
 
 | Repository | Description | Language | Stars | Last Active |
 | :--- | :--- | :---: | :---: | :---: |
-| 🔒 **trinity-hack** | https://trinity-hack.web.app | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Dec&nbsp;13,&nbsp;2026</sub> |
-| 🔒 **cadence** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Dec&nbsp;05,&nbsp;2026</sub> |
-| 🔒 **Google-Calendar-MCP-Server** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Dec&nbsp;02,&nbsp;2026</sub> |
-| 🔒 **Brain_Storm** | Private project | <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> | <img src="https://img.shields.io/badge/%E2%98%85%201-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="1 stars" /> | <sub>Dec&nbsp;02,&nbsp;2026</sub> |
-| 🔒 **rd** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%201-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="1 stars" /> | <sub>Nov&nbsp;11,&nbsp;2026</sub> |
-| 🔒 **scrapling** | Private project | <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> | <img src="https://img.shields.io/badge/%E2%98%85%201-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="1 stars" /> | <sub>Sep&nbsp;28,&nbsp;2026</sub> |
-| 🔒 **sent-offer-cer** | Private project | <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Aug&nbsp;06,&nbsp;2026</sub> |
-| 🔒 **New-folder** | Private project | <img src="https://img.shields.io/badge/Code-0F172A?style=flat-square&logo=code&logoColor=38BDF8" alt="Code" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Aug&nbsp;06,&nbsp;2026</sub> |
-| 🔒 **portal** | Private project | <img src="https://img.shields.io/badge/HTML-0F172A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Aug&nbsp;05,&nbsp;2026</sub> |
-| 🔒 **send_offers.py** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Aug&nbsp;02,&nbsp;2026</sub> |
-| 🔒 **KaamMitra** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Jul&nbsp;27,&nbsp;2026</sub> |
-| 🔒 **vortex** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Jul&nbsp;21,&nbsp;2026</sub> |
-| 🔒 **charan.sketches** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%201-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="1 stars" /> | <sub>Jul&nbsp;07,&nbsp;2026</sub> |
-| 🔒 **inkspire-charan** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%201-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="1 stars" /> | <sub>Jun&nbsp;30,&nbsp;2026</sub> |
-| 🔒 **sitesync** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Jun&nbsp;16,&nbsp;2026</sub> |
-| 🔒 **JNTUH-Result-Incident-Story** | Private project | <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Jun&nbsp;09,&nbsp;2026</sub> |
-| 🔒 **HeartSync** | Private project | <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Jun&nbsp;08,&nbsp;2026</sub> |
-| 🔒 **DMA** | Private project | <img src="https://img.shields.io/badge/Svelte-0F172A?style=flat-square&logo=svelte&logoColor=FF3E00" alt="Svelte" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Mar&nbsp;18,&nbsp;2026</sub> |
-| 🔒 **HealthTrackIoT** | Private project | <img src="https://img.shields.io/badge/Svelte-0F172A?style=flat-square&logo=svelte&logoColor=FF3E00" alt="Svelte" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Mar&nbsp;05,&nbsp;2026</sub> |
-| 🔒 **trinity-exam-branch-main** | Private project | <img src="https://img.shields.io/badge/HTML-0F172A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Jan&nbsp;02,&nbsp;2026</sub> |
-| 🔒 **Termux** | Termux  | <img src="https://img.shields.io/badge/Code-0F172A?style=flat-square&logo=code&logoColor=38BDF8" alt="Code" /> | <img src="https://img.shields.io/badge/%E2%98%85%200-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="0 stars" /> | <sub>Apr&nbsp;23,&nbsp;2025</sub> |
+| 🔒 **trinity-hack** | https://trinity-hack.web.app | `TypeScript` | ⭐ 0 | Dec 13, 2026 |
+| 🔒 **cadence** | Private project | `TypeScript` | ⭐ 0 | Dec 05, 2026 |
+| 🔒 **Google-Calendar-MCP-Server** | Private project | `TypeScript` | ⭐ 0 | Dec 02, 2026 |
+| 🔒 **Brain_Storm** | Private project | `Python` | ⭐ 1 | Dec 02, 2026 |
+| 🔒 **rd** | Private project | `TypeScript` | ⭐ 1 | Nov 11, 2026 |
+| 🔒 **scrapling** | Private project | `Python` | ⭐ 1 | Sep 28, 2026 |
+| 🔒 **sent-offer-cer** | Private project | `JavaScript` | ⭐ 0 | Aug 06, 2026 |
+| 🔒 **New-folder** | Private project | `Code` | ⭐ 0 | Aug 06, 2026 |
+| 🔒 **portal** | Private project | `HTML` | ⭐ 0 | Aug 05, 2026 |
+| 🔒 **send_offers.py** | Private project | `TypeScript` | ⭐ 0 | Aug 02, 2026 |
+| 🔒 **KaamMitra** | Private project | `TypeScript` | ⭐ 0 | Jul 27, 2026 |
+| 🔒 **vortex** | Private project | `TypeScript` | ⭐ 0 | Jul 21, 2026 |
+| 🔒 **charan.sketches** | Private project | `TypeScript` | ⭐ 1 | Jul 07, 2026 |
+| 🔒 **inkspire-charan** | Private project | `TypeScript` | ⭐ 1 | Jun 30, 2026 |
+| 🔒 **sitesync** | Private project | `TypeScript` | ⭐ 0 | Jun 16, 2026 |
+| 🔒 **JNTUH-Result-Incident-Story** | Private project | `Python` | ⭐ 0 | Jun 09, 2026 |
+| 🔒 **HeartSync** | Private project | `TypeScript` | ⭐ 0 | Jun 08, 2026 |
+| 🔒 **DMA** | Private project | `Svelte` | ⭐ 0 | Mar 18, 2026 |
+| 🔒 **HealthTrackIoT** | Private project | `Svelte` | ⭐ 0 | Mar 05, 2026 |
+| 🔒 **trinity-exam-branch-main** | Private project | `HTML` | ⭐ 0 | Jan 02, 2026 |
+| 🔒 **Termux** | Termux  | `Code` | ⭐ 0 | Apr 23, 2025 |
 
 </details>
 <!-- REPO_LIST:END -->
