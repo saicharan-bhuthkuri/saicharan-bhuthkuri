@@ -22,9 +22,9 @@
 <!-- AUTO-UPDATED LIVE REPO & STAR COUNTS -->
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repos-Auto-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Private%20Repos-Auto-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
-  <img src="https://img.shields.io/badge/Total%20Stars-Auto-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
+  <img src="https://img.shields.io/badge/Public%20Repos-56-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Private%20Repos-21-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/Total%20Stars-13-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
 </p>
 <!-- STATS:END -->
 
@@ -68,36 +68,36 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/quiz">
+      <a href="https://github.com/saicharan-bhuthkuri/MutationHunter">
         <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=quiz&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=quiz&mode=dark" width="100%" alt="quiz" />
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=MutationHunter&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=MutationHunter&mode=dark" width="100%" alt="MutationHunter" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/dr-ashok-portfolio">
+      <a href="https://github.com/saicharan-bhuthkuri/tcek-website">
         <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=dr-ashok-portfolio&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=dr-ashok-portfolio&mode=dark" width="100%" alt="dr-ashok-portfolio" />
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=tcek-website&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=tcek-website&mode=dark" width="100%" alt="tcek-website" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/kaam-mitra">
+      <a href="https://github.com/saicharan-bhuthkuri/chx-art">
         <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=kaam-mitra&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=kaam-mitra&mode=dark" width="100%" alt="kaam-mitra" />
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=chx-art&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=chx-art&mode=dark" width="100%" alt="chx-art" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/debugging_cour">
+      <a href="https://github.com/saicharan-bhuthkuri/cheery-v1">
         <picture>
-          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=debugging_cour&mode=light" />
-          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=debugging_cour&mode=dark" width="100%" alt="debugging_cour" />
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=cheery-v1&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=cheery-v1&mode=dark" width="100%" alt="cheery-v1" />
         </picture>
       </a>
     </td>
