@@ -1,93 +1,130 @@
-<div align="center">Hi 👋, I'm Saicharan Bhuthkuri
+<!-- Animated Wave Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:38BDF8&height=140&section=header&text=Saicharan%20Bhuthkuri&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Engineer&descAlignY=58&descSize=16" width="100%" />
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Software+Engineer;AI+%26+ML+Undergraduate;Founder+of+SaiVortex;Full-Stack+Developer;Building+Scalable+Software+Solutions" /><br><img src="https://komarev.com/ghpvc/?username=saicharan-bhuthkuri&label=Profile+Views&color=0e75b6&style=for-the-badge"/></div>---
+<!-- Typing Bio + Quick Links -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+intelligent+web+applications+%26+AI+systems;Full-stack+engineering+with+TypeScript+%26+Python;Auto-syncing+public+%26+private+repositories+%E2%9A%A1" alt="Typing SVG" />
+  </a>
 
-🚀 About Me
+  <p>
+    <a href="https://saivortex.web.app">
+      <img src="https://img.shields.io/badge/Portfolio-saivortex.web.app-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+    </a>
+    <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
+      <img src="https://img.shields.io/badge/Repositories-Explore%20Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    </a>
+  </p>
+</div>
 
-Name: Saicharan Bhuthkuri
-Role: Web Developer
-Education: B.Tech AI & ML
-Company: SaiVortex (Founder)
-Location: India
+<!-- AUTO-UPDATED LIVE REPO & STAR COUNTS -->
+<!-- STATS:START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Public%20Repos-Auto-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Private%20Repos-Auto-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/Total%20Stars-Auto-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
+</p>
+<!-- STATS:END -->
 
-Interests:
-  - Software Engineering
-  - Artificial Intelligence
-  - Machine Learning
-  - Backend Development
-  - System Design
-  - Cloud Computing
+<br />
 
-Current Focus:
-  - Building Real-World Products
-  - Open Source Contributions
-  - Scalable Architectures
+<!-- Hero: Live Code Pet -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-device?username=saicharan-bhuthkuri&mode=dark" width="96%" alt="Saicharan Bhuthkuri's code pet" />
+  </picture>
 
----
+  <br />
 
-🌐 Connect With Me
+  <table>
+    <tr>
+      <td align="center">⚡ <b>13-Week Streak</b><br /><sub>Fills the pet's energy meter</sub></td>
+      <td align="center">🌟 <b>52-Week Streak</b><br /><sub>Unlocks full evolution glow</sub></td>
+      <td align="center">💤 <b>14 Days Quiet</b><br /><sub>Puts the pet to sleep</sub></td>
+    </tr>
+  </table>
+</div>
 
-<p align="center"><a href="https://saivortex.netlify.app">
-<img src="https://img.shields.io/badge/🚀_SaiVortex-Website-00C2FF?style=for-the-badge"/>
-</a><a href="https://saicharan-portfolio-v-2.vercel.app">
-<img src="https://img.shields.io/badge/💼_Portfolio-Visit-7C3AED?style=for-the-badge"/>
-</a><a href="https://charan-sketches.vercel.app">
-<img src="https://img.shields.io/badge/🎨_Charan_Sketches-Art_Portfolio-FF6B6B?style=for-the-badge"/>
-</a><a href="https://github.com/saicharan-bhuthkuri">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a><a href="https://www.linkedin.com/in/saicharan-bhuthkuri">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a><a href="https://instagram.com/life.of.charan">
-<img src="https://img.shields.io/badge/life.of.charan-E4405F?style=for-the-badge&logo=instagram"/>
-</a><a href="https://instagram.com/charan.sketches">
-<img src="https://img.shields.io/badge/charan.sketches-FF6B6B?style=for-the-badge&logo=instagram"/>
-</a></p>
+<br />
 
-⚡ Tech Arsenal
+### `01` // ABOUT ME
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,javascript,c,lua,html,css,nodejs,express,mongodb,mysql,git,github,vscode,vercel,netlify,figma" /></p>---
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="About Saicharan Bhuthkuri" />
+  </picture>
+</div>
 
-🔥 Featured Projects
+<br />
 
-<div align="center">Project| Description| Tech
-🚀 SaiVortex| Software Solutions Platform| HTML • CSS • JS
-🌱 Sai Organix| Organic E-Commerce Website| HTML • CSS • JS
-🎉 Sai Wishes| Greeting Card Generator| JavaScript
-💼 Portfolio Website| Personal Developer Portfolio| React
-✨ Sai Elite| Modern Brand Landing Page| HTML • CSS
+### `02` // LATEST ACTIVE PROJECTS (AUTO-DETECTED)
 
-</div>---
+<!-- AUTO-UPDATED TOP 4 RECENTLY PUSHED REPOS -->
+<!-- PROJECTS:START -->
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/quiz">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=quiz&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=0&r=quiz&mode=dark" width="100%" alt="quiz" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/dr-ashok-portfolio">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=dr-ashok-portfolio&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=1&r=dr-ashok-portfolio&mode=dark" width="100%" alt="dr-ashok-portfolio" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/kaam-mitra">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=kaam-mitra&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=2&r=kaam-mitra&mode=dark" width="100%" alt="kaam-mitra" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/debugging_cour">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=debugging_cour&mode=light" />
+          <img src="https://www.gitskins.com/api/section/pet-card?username=saicharan-bhuthkuri&i=3&r=debugging_cour&mode=dark" width="100%" alt="debugging_cour" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+<!-- PROJECTS:END -->
 
-📊 GitHub Analytics
+<br />
 
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=saicharan-bhuthkuri&show_icons=true&theme=tokyonight&hide_border=true"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saicharan-bhuthkuri&layout=compact&theme=tokyonight&hide_border=true"/></div><div align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=saicharan-bhuthkuri&theme=tokyonight&hide_border=true"/></div>---
+### `03` // TECH STACK & TELEMETRY
 
-🏆 GitHub Trophies
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=saicharan-bhuthkuri&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-stack?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="Tech Stack" />
+  </picture>
 
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=saicharan-bhuthkuri&theme=tokyonight&no-frame=true&row=1&column=7"/></div>---
+  <br /><br />
 
-📈 Contribution Activity
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=saicharan-bhuthkuri&mode=light" />
+    <img src="https://www.gitskins.com/api/section/pet-log?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="Contribution Log" />
+  </picture>
+</div>
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=saicharan-bhuthkuri&theme=tokyo-night&hide_border=true"/></div>---
-
-🎯 2026 Goals
-
-✅ Build SaaS Products
-
-✅ Grow SaiVortex
-
-✅ Master Backend Development
-
-✅ Contribute to Open Source
-
-✅ Become an AI Engineer
-
-✅ Launch More Real-World Projects
-
----
-
-<div align="center">💡 "Turning Ideas Into Software Solutions"
-
-⭐ If you like my work, consider following my journey.
-
+<!-- Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E293B,100:0F172A&height=90&section=footer" width="100%" />
+  <sub>Code Pet • Powered by real commits • Auto-synced via GitHub Actions</sub>
 </div>
