@@ -22,7 +22,7 @@ jobs:
           USERNAME: saicharan-bhuthkuri
         run: |
           python3 - << 'EOF'
-          import os, re, urllib.request, urllib.parse, json
+          import os, re, urllib.request, urllib.parse, json, html
           from datetime import datetime
 
           token = os.environ["GH_TOKEN"]
@@ -88,7 +88,7 @@ jobs:
           </table>
           <!-- PROJECTS:END -->"""
 
-          # 3. Complete Public & Private Repository Tables
+          # 3. Complete Public & Private Repository SVG Tables
           LANG_LOGOS = {
               "Python": ("python", "3776AB"),
               "TypeScript": ("typescript", "3178C6"),
@@ -108,44 +108,82 @@ jobs:
               "Dart": ("dart", "0175C2"),
           }
 
-          def lang_badge(lang):
-              label = lang or "Code"
-              encoded = urllib.parse.quote(label, safe="")
-              logo, color = LANG_LOGOS.get(label, ("code", "38BDF8"))
-              return f'<img src="https://img.shields.io/badge/{encoded}-0F172A?style=flat-square&logo={logo}&logoColor={color}" alt="{label}" />'
-
-          def star_badge(count):
-              return f'<img src="https://img.shields.io/badge/%E2%98%85%20{count}-0F172A?style=flat-square&labelColor=0F172A&color=1E293B" alt="{count} stars" />'
-
-          def format_date(iso_str):
+          def format_date_plain(iso_str):
               if not iso_str:
                   return "—"
-              return datetime.strptime(iso_str[:10], "%Y-%m-%d").strftime("%b %d, %Y").replace(" ", "&nbsp;")
+              return datetime.strptime(iso_str[:10], "%Y-%m-%d").strftime("%b %d, %Y")
 
-          def clean_desc(desc, fallback):
-              if not desc:
-                  return fallback
-              return desc.replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
+          def trunc(text, max_len):
+              text = (text or "").replace("\r", " ").replace("\n", " ").strip()
+              return (text[:max_len - 1] + "…") if len(text) > max_len else text
 
-          pub_rows = "\n".join([
-              f"| [**{r['name']}**]({r['html_url']}) | {clean_desc(r['description'], '—')} | {lang_badge(r['language'] or 'Markdown')} | {star_badge(r['stargazers_count'])} | <sub>{format_date(r['pushed_at'])}</sub> |"
-              for r in public_repos
-          ]) or "| _No public repositories found_ | — | — | — | — |"
+          def render_repo_table_svg(items, out_path, is_private=False):
+              row_h = 36
+              header_h = 42
+              rows = items or [{"name": "None", "description": "No repositories found", "language": "—", "stargazers_count": 0, "pushed_at": ""}]
+              total_h = header_h + len(rows) * row_h + 6
 
-          priv_rows = "\n".join([
-              f"| 🔒 **{r['name']}** | {clean_desc(r['description'], 'Private project')} | {lang_badge(r['language'] or 'Code')} | {star_badge(r['stargazers_count'])} | <sub>{format_date(r['pushed_at'])}</sub> |"
-              for r in private_repos
-          ]) or "| _No private repositories found_ | — | — | — | — |"
+              lines = [
+                  f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {total_h}" width="900" height="{total_h}" fill="none">',
+                  '  <style>',
+                  '    .th { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #38BDF8; letter-spacing: 0.6px; }',
+                  '    .repo { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }',
+                  '    .desc { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }',
+                  '    .lang { font: 600 11px "Fira Code", Consolas, monospace; fill: #E2E8F0; }',
+                  '    .star { font: 600 12px "Fira Code", Consolas, monospace; fill: #FACC15; }',
+                  '    .date { font: 500 11.5px "Fira Code", Consolas, monospace; fill: #94A3B8; }',
+                  '  </style>',
+                  f'  <rect x="1" y="1" width="898" height="{total_h - 2}" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5" />',
+                  f'  <rect x="2" y="2" width="896" height="{header_h - 2}" rx="10" fill="#1E293B" />',
+                  '  <line x1="2" y1="42" x2="898" y2="42" stroke="#334155" stroke-width="1" />',
+                  '  <text x="20" y="26" class="th">REPOSITORY</text>',
+                  '  <text x="255" y="26" class="th">DESCRIPTION</text>',
+                  '  <text x="645" y="26" text-anchor="middle" class="th">LANGUAGE</text>',
+                  '  <text x="750" y="26" text-anchor="middle" class="th">STARS</text>',
+                  '  <text x="840" y="26" text-anchor="middle" class="th">LAST ACTIVE</text>',
+              ]
+
+              for idx, r in enumerate(rows):
+                  y = header_h + idx * row_h
+                  if idx % 2 == 1:
+                      lines.append(f'  <rect x="4" y="{y}" width="892" height="{row_h}" fill="#1E293B" fill-opacity="0.45" />')
+                  if idx < len(rows) - 1:
+                      lines.append(f'  <line x1="12" y1="{y + row_h}" x2="888" y2="{y + row_h}" stroke="#1E293B" stroke-width="1" />')
+
+                  prefix = "🔒 " if is_private else ""
+                  name = html.escape(trunc(prefix + r["name"], 28))
+                  fallback_desc = "Private project" if is_private else "—"
+                  desc = html.escape(trunc(r.get("description") or fallback_desc, 48))
+                  lang = r.get("language") or ("Code" if is_private else "Markdown")
+                  _, color = LANG_LOGOS.get(lang, ("code", "38BDF8"))
+                  lang_esc = html.escape(trunc(lang, 12))
+                  stars = r.get("stargazers_count", 0)
+                  dt = html.escape(format_date_plain(r.get("pushed_at", "")))
+
+                  ty = y + 23
+                  lines.append(f'  <text x="20" y="{ty}" class="repo">{name}</text>')
+                  lines.append(f'  <text x="255" y="{ty}" class="desc">{desc}</text>')
+                  lines.append(f'  <rect x="595" y="{y + 8}" width="100" height="20" rx="5" fill="#1E293B" stroke="#{color}" stroke-opacity="0.6" stroke-width="1" />')
+                  lines.append(f'  <circle cx="607" cy="{y + 18}" r="3.5" fill="#{color}" />')
+                  lines.append(f'  <text x="650" y="{y + 22}" text-anchor="middle" class="lang">{lang_esc}</text>')
+                  lines.append(f'  <text x="750" y="{ty}" text-anchor="middle" class="star">★ {stars}</text>')
+                  lines.append(f'  <text x="840" y="{ty}" text-anchor="middle" class="date">{dt}</text>')
+
+              lines.append('</svg>')
+              os.makedirs(os.path.dirname(out_path), exist_ok=True)
+              with open(out_path, "w", encoding="utf-8") as f:
+                  f.write("\n".join(lines) + "\n")
+
+          render_repo_table_svg(public_repos, ".github/assets/public-repos.svg", is_private=False)
+          render_repo_table_svg(private_repos, ".github/assets/private-repos.svg", is_private=True)
 
           repo_list_md = f"""<!-- REPO_LIST:START -->
           <details open>
             <summary><b>🌐 Public Repositories ({len(public_repos)})</b></summary>
             <br />
-
-          | Repository | Description | Language | Stars | Last Active |
-          | :--- | :--- | :---: | :---: | :---: |
-          {pub_rows}
-
+            <a href="https://github.com/{user}?tab=repositories">
+              <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories ({len(public_repos)})" />
+            </a>
           </details>
 
           <br />
@@ -153,11 +191,7 @@ jobs:
           <details>
             <summary><b>🔐 Private Repositories ({len(private_repos)})</b></summary>
             <br />
-
-          | Repository | Description | Language | Stars | Last Active |
-          | :--- | :--- | :---: | :---: | :---: |
-          {priv_rows}
-
+            <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories ({len(private_repos)})" />
           </details>
           <!-- REPO_LIST:END -->"""
 
@@ -176,5 +210,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md .github/assets/public-repos.svg .github/assets/private-repos.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-sync public & private repo index" && git push)
