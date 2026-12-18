@@ -65,18 +65,18 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <img src=".github/assets/project-1.svg" width="100%" alt="trinity-hack" />
+      <img src=".github/assets/project-1.svg" width="100%" alt="Brain_Storm" />
     </td>
     <td width="50%" align="center">
-      <img src=".github/assets/project-2.svg" width="100%" alt="cadence" />
+      <img src=".github/assets/project-2.svg" width="100%" alt="trinity-hack" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src=".github/assets/project-3.svg" width="100%" alt="Google-Calendar-MCP-Server" />
+      <img src=".github/assets/project-3.svg" width="100%" alt="cadence" />
     </td>
     <td width="50%" align="center">
-      <img src=".github/assets/project-4.svg" width="100%" alt="Brain_Storm" />
+      <img src=".github/assets/project-4.svg" width="100%" alt="Google-Calendar-MCP-Server" />
     </td>
   </tr>
 </table>

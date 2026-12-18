@@ -16,38 +16,38 @@
   <text x="750" y="26" text-anchor="middle" class="th">STARS</text>
   <text x="840" y="26" text-anchor="middle" class="th">LAST ACTIVE</text>
   <line x1="12" y1="78" x2="888" y2="78" stroke="#1E293B" stroke-width="1" />
-  <text x="20" y="65" class="repo">🔒 trinity-hack</text>
-  <text x="255" y="65" class="desc">https://trinity-hack.web.app</text>
-  <rect x="595" y="50" width="100" height="20" rx="5" fill="#1E293B" stroke="#3178C6" stroke-opacity="0.6" stroke-width="1" />
-  <circle cx="607" cy="60" r="3.5" fill="#3178C6" />
-  <text x="650" y="64" text-anchor="middle" class="lang">TypeScript</text>
-  <text x="750" y="65" text-anchor="middle" class="star">★ 0</text>
-  <text x="840" y="65" text-anchor="middle" class="date">Dec 17, 2026</text>
+  <text x="20" y="65" class="repo">🔒 Brain_Storm</text>
+  <text x="255" y="65" class="desc">Private project</text>
+  <rect x="595" y="50" width="100" height="20" rx="5" fill="#1E293B" stroke="#3776AB" stroke-opacity="0.6" stroke-width="1" />
+  <circle cx="607" cy="60" r="3.5" fill="#3776AB" />
+  <text x="650" y="64" text-anchor="middle" class="lang">Python</text>
+  <text x="750" y="65" text-anchor="middle" class="star">★ 1</text>
+  <text x="840" y="65" text-anchor="middle" class="date">Dec 18, 2026</text>
   <rect x="4" y="78" width="892" height="36" fill="#1E293B" fill-opacity="0.45" />
   <line x1="12" y1="114" x2="888" y2="114" stroke="#1E293B" stroke-width="1" />
-  <text x="20" y="101" class="repo">🔒 cadence</text>
-  <text x="255" y="101" class="desc">Private project</text>
+  <text x="20" y="101" class="repo">🔒 trinity-hack</text>
+  <text x="255" y="101" class="desc">https://trinity-hack.web.app</text>
   <rect x="595" y="86" width="100" height="20" rx="5" fill="#1E293B" stroke="#3178C6" stroke-opacity="0.6" stroke-width="1" />
   <circle cx="607" cy="96" r="3.5" fill="#3178C6" />
   <text x="650" y="100" text-anchor="middle" class="lang">TypeScript</text>
   <text x="750" y="101" text-anchor="middle" class="star">★ 0</text>
-  <text x="840" y="101" text-anchor="middle" class="date">Dec 05, 2026</text>
+  <text x="840" y="101" text-anchor="middle" class="date">Dec 17, 2026</text>
   <line x1="12" y1="150" x2="888" y2="150" stroke="#1E293B" stroke-width="1" />
-  <text x="20" y="137" class="repo">🔒 Google-Calendar-MCP-Server</text>
+  <text x="20" y="137" class="repo">🔒 cadence</text>
   <text x="255" y="137" class="desc">Private project</text>
   <rect x="595" y="122" width="100" height="20" rx="5" fill="#1E293B" stroke="#3178C6" stroke-opacity="0.6" stroke-width="1" />
   <circle cx="607" cy="132" r="3.5" fill="#3178C6" />
   <text x="650" y="136" text-anchor="middle" class="lang">TypeScript</text>
   <text x="750" y="137" text-anchor="middle" class="star">★ 0</text>
-  <text x="840" y="137" text-anchor="middle" class="date">Dec 02, 2026</text>
+  <text x="840" y="137" text-anchor="middle" class="date">Dec 05, 2026</text>
   <rect x="4" y="150" width="892" height="36" fill="#1E293B" fill-opacity="0.45" />
   <line x1="12" y1="186" x2="888" y2="186" stroke="#1E293B" stroke-width="1" />
-  <text x="20" y="173" class="repo">🔒 Brain_Storm</text>
+  <text x="20" y="173" class="repo">🔒 Google-Calendar-MCP-Server</text>
   <text x="255" y="173" class="desc">Private project</text>
-  <rect x="595" y="158" width="100" height="20" rx="5" fill="#1E293B" stroke="#3776AB" stroke-opacity="0.6" stroke-width="1" />
-  <circle cx="607" cy="168" r="3.5" fill="#3776AB" />
-  <text x="650" y="172" text-anchor="middle" class="lang">Python</text>
-  <text x="750" y="173" text-anchor="middle" class="star">★ 1</text>
+  <rect x="595" y="158" width="100" height="20" rx="5" fill="#1E293B" stroke="#3178C6" stroke-opacity="0.6" stroke-width="1" />
+  <circle cx="607" cy="168" r="3.5" fill="#3178C6" />
+  <text x="650" y="172" text-anchor="middle" class="lang">TypeScript</text>
+  <text x="750" y="173" text-anchor="middle" class="star">★ 0</text>
   <text x="840" y="173" text-anchor="middle" class="date">Dec 02, 2026</text>
   <line x1="12" y1="222" x2="888" y2="222" stroke="#1E293B" stroke-width="1" />
   <text x="20" y="209" class="repo">🔒 rd</text>
