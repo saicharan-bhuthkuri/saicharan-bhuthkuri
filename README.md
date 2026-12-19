@@ -21,7 +21,7 @@
 <!-- STATS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Public%20Repos-56-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Private%20Repos-21-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/Private%20Repos-20-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
   <img src="https://img.shields.io/badge/Total%20Stars-13-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
 </p>
 <!-- STATS:END -->
@@ -68,15 +68,15 @@
       <img src=".github/assets/project-1.svg" width="100%" alt="Brain_Storm" />
     </td>
     <td width="50%" align="center">
-      <img src=".github/assets/project-2.svg" width="100%" alt="trinity-hack" />
+      <img src=".github/assets/project-2.svg" width="100%" alt="cadence" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src=".github/assets/project-3.svg" width="100%" alt="cadence" />
+      <img src=".github/assets/project-3.svg" width="100%" alt="Google-Calendar-MCP-Server" />
     </td>
     <td width="50%" align="center">
-      <img src=".github/assets/project-4.svg" width="100%" alt="Google-Calendar-MCP-Server" />
+      <img src=".github/assets/project-4.svg" width="100%" alt="rd" />
     </td>
   </tr>
 </table>
@@ -99,9 +99,9 @@
 <br />
 
 <details>
-  <summary><b>🔐 Private Repositories (21)</b></summary>
+  <summary><b>🔐 Private Repositories (20)</b></summary>
   <br />
-  <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (21)" />
+  <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (20)" />
 </details>
 <!-- REPO_LIST:END -->
 
@@ -111,10 +111,10 @@
 
 <!-- TECH_STACK:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML%20%2854%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS%20%2849%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
+  <img src="https://img.shields.io/badge/HTML%20%2853%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS%20%2848%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
   <img src="https://img.shields.io/badge/JavaScript%20%2843%29-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript%20%2825%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/TypeScript%20%2824%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python%20%2815%29-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Batchfile%20%288%29-0F172A?style=for-the-badge&logo=batchfile&logoColor=38BDF8" alt="Batchfile" />
   <img src="https://img.shields.io/badge/Svelte%20%286%29-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
