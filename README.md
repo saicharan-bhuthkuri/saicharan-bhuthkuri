@@ -130,6 +130,7 @@
   <img src="https://img.shields.io/badge/Lua%20%281%29-0F172A?style=for-the-badge&logo=lua&logoColor=38BDF8" alt="Lua" />
   <img src="https://img.shields.io/badge/C%2B%2B%20%281%29-0F172A?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
   <img src="https://img.shields.io/badge/Rust%20%281%29-0F172A?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
+  <img src="https://img.shields.io/badge/Jupyter%20Notebook%20%281%29-0F172A?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter Notebook" />
   <img src="https://img.shields.io/badge/TeX%20%281%29-0F172A?style=for-the-badge&logo=tex&logoColor=38BDF8" alt="TeX" />
 </p>
 <!-- TECH_STACK:END -->

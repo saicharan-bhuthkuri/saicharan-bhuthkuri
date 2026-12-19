@@ -20,8 +20,8 @@
   <text x="385" y="36" text-anchor="middle" class="vis">PRIVATE</text>
   <text x="22" y="68" class="desc">Private repository</text>
   <line x1="22" y1="94" x2="418" y2="94" stroke="#334155" stroke-width="1" />
-  <circle cx="28" cy="118" r="4.5" fill="#3776AB" />
-  <text x="40" y="122" class="meta">Python</text>
+  <circle cx="28" cy="118" r="4.5" fill="#F37626" />
+  <text x="40" y="122" class="meta">Jupyter Noteb…</text>
   <text x="200" y="122" class="star">★ 0</text>
   <text x="418" y="122" text-anchor="end" class="date">Dec 19, 2026</text>
 </svg>
