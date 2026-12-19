@@ -114,26 +114,29 @@
   <rect x="744" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#012456" stroke-opacity="0.75" stroke-width="1.2" />
   <circle cx="758" cy="348" r="4" fill="#012456" />
   <text x="804" y="352" text-anchor="middle" class="pill">PowerShell</text>
-  <rect x="164" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#C1F12E" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="178" cy="380" r="4" fill="#C1F12E" />
-  <text x="224" y="384" text-anchor="middle" class="pill">Batchfile</text>
-  <rect x="280" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#000080" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="294" cy="380" r="4" fill="#000080" />
-  <text x="340" y="384" text-anchor="middle" class="pill">Lua</text>
-  <rect x="396" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#878787" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="380" r="4" fill="#878787" />
-  <text x="456" y="384" text-anchor="middle" class="pill">Hack</text>
-  <rect x="512" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#384d54" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="380" r="4" fill="#384d54" />
-  <text x="572" y="384" text-anchor="middle" class="pill">Dockerfile</text>
-  <rect x="628" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#f34b7d" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="380" r="4" fill="#f34b7d" />
-  <text x="688" y="384" text-anchor="middle" class="pill">C++</text>
+  <rect x="106" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#C1F12E" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="120" cy="380" r="4" fill="#C1F12E" />
+  <text x="166" y="384" text-anchor="middle" class="pill">Batchfile</text>
+  <rect x="222" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#000080" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="236" cy="380" r="4" fill="#000080" />
+  <text x="282" y="384" text-anchor="middle" class="pill">Lua</text>
+  <rect x="338" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#878787" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="352" cy="380" r="4" fill="#878787" />
+  <text x="398" y="384" text-anchor="middle" class="pill">Hack</text>
+  <rect x="454" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#384d54" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="468" cy="380" r="4" fill="#384d54" />
+  <text x="514" y="384" text-anchor="middle" class="pill">Dockerfile</text>
+  <rect x="570" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3D6117" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="584" cy="380" r="4" fill="#3D6117" />
+  <text x="630" y="384" text-anchor="middle" class="pill">TeX</text>
+  <rect x="686" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#f34b7d" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="700" cy="380" r="4" fill="#f34b7d" />
+  <text x="746" y="384" text-anchor="middle" class="pill">C++</text>
 
   <!-- Bottom Telemetry -->
-  <text x="34" y="442" class="big-num">1,146</text>
+  <text x="34" y="442" class="big-num">1,152</text>
   <text x="128" y="441" class="sub-txt">contributions this year • adult</text>
-  <text x="34" y="466" class="dim-txt">43/53 active weeks • 19 languages used</text>
+  <text x="34" y="466" class="dim-txt">43/53 active weeks • 20 languages used</text>
 
   <text x="584" y="428" class="stk-lbl">STREAK 4/13 WEEKS</text>
   <rect x="584" y="438" width="18" height="14" rx="3.5" fill="#6366F1" stroke="#818CF8" stroke-width="1" />
