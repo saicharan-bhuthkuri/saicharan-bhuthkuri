@@ -9,10 +9,10 @@
   <rect x="16" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="32" y="34" class="k-lbl">TOTAL REPOS</text>
   <text x="32" y="64" class="k-val">77</text>
-  <text x="32" y="79" class="k-sub">56 pub • 21 priv</text>
+  <text x="32" y="79" class="k-sub">57 pub • 20 priv</text>
   <rect x="236" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="252" y="34" class="k-lbl">VISIBILITY SPLIT</text>
-  <text x="252" y="64" class="k-val">73% / 27%</text>
+  <text x="252" y="64" class="k-val">74% / 26%</text>
   <text x="252" y="79" class="k-sub">public vs private</text>
   <rect x="456" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="472" y="34" class="k-lbl">TOTAL STARS</text>

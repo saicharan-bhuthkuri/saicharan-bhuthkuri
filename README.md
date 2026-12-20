@@ -20,8 +20,8 @@
 <!-- AUTO-UPDATED LIVE REPO & STAR COUNTS -->
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repos-56-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Private%20Repos-21-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/Public%20Repos-57-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Private%20Repos-20-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
   <img src="https://img.shields.io/badge/Total%20Stars-13-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
 </p>
 <!-- STATS:END -->
@@ -65,7 +65,7 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <img src=".github/assets/project-1.svg" width="100%" alt="MedPhishGuard" />
+      <a href="https://github.com/saicharan-bhuthkuri/MedPhishGuard"><img src=".github/assets/project-1.svg" width="100%" alt="MedPhishGuard" /></a>
     </td>
     <td width="50%" align="center">
       <img src=".github/assets/project-2.svg" width="100%" alt="Brain_Storm" />
@@ -89,19 +89,19 @@
 <!-- AUTO-UPDATED PUBLIC & PRIVATE REPO TABLES -->
 <!-- REPO_LIST:START -->
 <details open>
-  <summary><b>🌐 Public Repositories (56)</b></summary>
+  <summary><b>🌐 Public Repositories (57)</b></summary>
   <br />
   <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
-    <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (56)" />
+    <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (57)" />
   </a>
 </details>
 
 <br />
 
 <details>
-  <summary><b>🔐 Private Repositories (21)</b></summary>
+  <summary><b>🔐 Private Repositories (20)</b></summary>
   <br />
-  <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (21)" />
+  <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (20)" />
 </details>
 <!-- REPO_LIST:END -->
 
