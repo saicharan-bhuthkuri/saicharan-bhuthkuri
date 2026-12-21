@@ -22,7 +22,7 @@
   <circle cx="607" cy="60" r="3.5" fill="#F37626" />
   <text x="650" y="64" text-anchor="middle" class="lang">Jupyter Not…</text>
   <text x="750" y="65" text-anchor="middle" class="star">★ 0</text>
-  <text x="840" y="65" text-anchor="middle" class="date">Dec 20, 2026</text>
+  <text x="840" y="65" text-anchor="middle" class="date">Dec 21, 2026</text>
   <rect x="4" y="78" width="892" height="36" fill="#1E293B" fill-opacity="0.45" />
   <line x1="12" y1="114" x2="888" y2="114" stroke="#1E293B" stroke-width="1" />
   <text x="20" y="101" class="repo">MutationHunter</text>
