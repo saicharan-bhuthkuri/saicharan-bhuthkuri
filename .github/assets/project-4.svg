@@ -15,7 +15,7 @@
   </defs>
   <rect x="1" y="1" width="438" height="142" rx="12" fill="url(#pbg3)" stroke="#334155" stroke-width="1.5" />
   <rect x="1" y="16" width="4" height="112" rx="2" fill="#A855F7" />
-  <text x="22" y="38" class="name">Google-Calendar-MCP-Server</text>
+  <text x="22" y="38" class="name">cadence</text>
   <rect x="348" y="21" width="74" height="22" rx="6" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.45" />
   <text x="385" y="36" text-anchor="middle" class="vis">PRIVATE</text>
   <text x="22" y="68" class="desc">Private repository</text>
@@ -23,5 +23,5 @@
   <circle cx="28" cy="118" r="4.5" fill="#3178C6" />
   <text x="40" y="122" class="meta">TypeScript</text>
   <text x="200" y="122" class="star">★ 0</text>
-  <text x="418" y="122" text-anchor="end" class="date">Dec 02, 2026</text>
+  <text x="418" y="122" text-anchor="end" class="date">Dec 05, 2026</text>
 </svg>

@@ -8,8 +8,8 @@
   <rect x="1" y="1" width="898" height="146" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
   <rect x="16" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="32" y="34" class="k-lbl">TOTAL REPOS</text>
-  <text x="32" y="64" class="k-val">77</text>
-  <text x="32" y="79" class="k-sub">57 pub • 20 priv</text>
+  <text x="32" y="64" class="k-val">78</text>
+  <text x="32" y="79" class="k-sub">58 pub • 20 priv</text>
   <rect x="236" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="252" y="34" class="k-lbl">VISIBILITY SPLIT</text>
   <text x="252" y="64" class="k-val">74% / 26%</text>
@@ -23,19 +23,19 @@
   <text x="692" y="64" class="k-val" style="fill:#38BDF8">JavaScript</text>
   <text x="692" y="79" class="k-sub">43 repositories</text>
   <rect x="24" y="102" width="852" height="8" rx="4" fill="#1E293B" />
-  <rect x="24" y="102" width="368" height="8" rx="3" fill="#f1e05a" />
-  <rect x="394" y="102" width="175" height="8" rx="3" fill="#3178c6" />
-  <rect x="571" y="102" width="78" height="8" rx="3" fill="#4F5D95" />
-  <rect x="651" y="102" width="65" height="8" rx="3" fill="#663399" />
-  <rect x="718" y="102" width="59" height="8" rx="3" fill="#3572A5" />
+  <rect x="24" y="102" width="359" height="8" rx="3" fill="#f1e05a" />
+  <rect x="385" y="102" width="170" height="8" rx="3" fill="#3178c6" />
+  <rect x="557" y="102" width="77" height="8" rx="3" fill="#4F5D95" />
+  <rect x="636" y="102" width="64" height="8" rx="3" fill="#e34c26" />
+  <rect x="702" y="102" width="64" height="8" rx="3" fill="#663399" />
   <circle cx="24" cy="126" r="4" fill="#f1e05a" />
-  <text x="34" y="130" class="leg">JavaScript 43%</text>
+  <text x="34" y="130" class="leg">JavaScript 42%</text>
   <circle cx="189" cy="126" r="4" fill="#3178c6" />
   <text x="199" y="130" class="leg">TypeScript 20%</text>
   <circle cx="354" cy="126" r="4" fill="#4F5D95" />
   <text x="364" y="130" class="leg">PHP 9%</text>
-  <circle cx="519" cy="126" r="4" fill="#663399" />
-  <text x="529" y="130" class="leg">CSS 8%</text>
-  <circle cx="684" cy="126" r="4" fill="#3572A5" />
-  <text x="694" y="130" class="leg">Python 7%</text>
+  <circle cx="519" cy="126" r="4" fill="#e34c26" />
+  <text x="529" y="130" class="leg">HTML 8%</text>
+  <circle cx="684" cy="126" r="4" fill="#663399" />
+  <text x="694" y="130" class="leg">CSS 7%</text>
 </svg>
