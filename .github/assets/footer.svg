@@ -20,5 +20,5 @@
   <rect x="1" y="1" width="898" height="70" rx="12" fill="url(#ftr-bg)" stroke="#334155" stroke-width="1.5" />
   <path d="M1 46 Q 225 66 450 46 T 899 46 L 899 59 Q 899 71 887 71 L 13 71 Q 1 71 1 59 Z" fill="url(#ftr-wave)" />
   <circle cx="155" cy="34" r="3.5" class="dot" />
-  <text x="458" y="38" text-anchor="middle" class="ft">Auto-synced via GitHub Actions  •  Last updated: Dec 23, 2026 12:55 UTC</text>
+  <text x="458" y="38" text-anchor="middle" class="ft">Auto-synced via GitHub Actions  •  Last updated: Dec 23, 2026 22:27 UTC</text>
 </svg>

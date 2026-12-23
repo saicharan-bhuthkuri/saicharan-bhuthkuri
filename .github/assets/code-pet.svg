@@ -81,15 +81,15 @@
   <rect x="280" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#4F5D95" stroke-opacity="0.75" stroke-width="1.2" />
   <circle cx="294" cy="316" r="4" fill="#4F5D95" />
   <text x="340" y="320" text-anchor="middle" class="pill">PHP</text>
-  <rect x="396" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#e34c26" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="316" r="4" fill="#e34c26" />
-  <text x="456" y="320" text-anchor="middle" class="pill">HTML</text>
-  <rect x="512" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#663399" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="316" r="4" fill="#663399" />
-  <text x="572" y="320" text-anchor="middle" class="pill">CSS</text>
-  <rect x="628" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3572A5" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="316" r="4" fill="#3572A5" />
-  <text x="688" y="320" text-anchor="middle" class="pill">Python</text>
+  <rect x="396" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#663399" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="410" cy="316" r="4" fill="#663399" />
+  <text x="456" y="320" text-anchor="middle" class="pill">CSS</text>
+  <rect x="512" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3572A5" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="526" cy="316" r="4" fill="#3572A5" />
+  <text x="572" y="320" text-anchor="middle" class="pill">Python</text>
+  <rect x="628" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#e34c26" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="642" cy="316" r="4" fill="#e34c26" />
+  <text x="688" y="320" text-anchor="middle" class="pill">HTML</text>
   <rect x="744" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#ff3e00" stroke-opacity="0.75" stroke-width="1.2" />
   <circle cx="758" cy="316" r="4" fill="#ff3e00" />
   <text x="804" y="320" text-anchor="middle" class="pill">Svelte</text>
@@ -102,42 +102,42 @@
   <rect x="280" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#239dad" stroke-opacity="0.75" stroke-width="1.2" />
   <circle cx="294" cy="348" r="4" fill="#239dad" />
   <text x="340" y="352" text-anchor="middle" class="pill">Typst</text>
-  <rect x="396" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#b07219" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="348" r="4" fill="#b07219" />
-  <text x="456" y="352" text-anchor="middle" class="pill">Java</text>
-  <rect x="512" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#89e051" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="348" r="4" fill="#89e051" />
-  <text x="572" y="352" text-anchor="middle" class="pill">Shell</text>
-  <rect x="628" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#dea584" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="348" r="4" fill="#dea584" />
-  <text x="688" y="352" text-anchor="middle" class="pill">Rust</text>
-  <rect x="744" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#555555" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="758" cy="348" r="4" fill="#555555" />
-  <text x="804" y="352" text-anchor="middle" class="pill">C</text>
-  <rect x="48" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#012456" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="62" cy="380" r="4" fill="#012456" />
-  <text x="108" y="384" text-anchor="middle" class="pill">PowerShell</text>
-  <rect x="164" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#C1F12E" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="178" cy="380" r="4" fill="#C1F12E" />
-  <text x="224" y="384" text-anchor="middle" class="pill">Batchfile</text>
+  <rect x="396" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#C1F12E" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="410" cy="348" r="4" fill="#C1F12E" />
+  <text x="456" y="352" text-anchor="middle" class="pill">Batchfile</text>
+  <rect x="512" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#b07219" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="526" cy="348" r="4" fill="#b07219" />
+  <text x="572" y="352" text-anchor="middle" class="pill">Java</text>
+  <rect x="628" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#89e051" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="642" cy="348" r="4" fill="#89e051" />
+  <text x="688" y="352" text-anchor="middle" class="pill">Shell</text>
+  <rect x="744" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#dea584" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="758" cy="348" r="4" fill="#dea584" />
+  <text x="804" y="352" text-anchor="middle" class="pill">Rust</text>
+  <rect x="48" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#555555" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="62" cy="380" r="4" fill="#555555" />
+  <text x="108" y="384" text-anchor="middle" class="pill">C</text>
+  <rect x="164" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#012456" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="178" cy="380" r="4" fill="#012456" />
+  <text x="224" y="384" text-anchor="middle" class="pill">PowerShell</text>
   <rect x="280" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#000080" stroke-opacity="0.75" stroke-width="1.2" />
   <circle cx="294" cy="380" r="4" fill="#000080" />
   <text x="340" y="384" text-anchor="middle" class="pill">Lua</text>
-  <rect x="396" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#878787" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="380" r="4" fill="#878787" />
-  <text x="456" y="384" text-anchor="middle" class="pill">Hack</text>
-  <rect x="512" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#384d54" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="380" r="4" fill="#384d54" />
-  <text x="572" y="384" text-anchor="middle" class="pill">Dockerfile</text>
-  <rect x="628" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3D6117" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="380" r="4" fill="#3D6117" />
-  <text x="688" y="384" text-anchor="middle" class="pill">TeX</text>
+  <rect x="396" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3D6117" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="410" cy="380" r="4" fill="#3D6117" />
+  <text x="456" y="384" text-anchor="middle" class="pill">TeX</text>
+  <rect x="512" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#878787" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="526" cy="380" r="4" fill="#878787" />
+  <text x="572" y="384" text-anchor="middle" class="pill">Hack</text>
+  <rect x="628" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#384d54" stroke-opacity="0.75" stroke-width="1.2" />
+  <circle cx="642" cy="380" r="4" fill="#384d54" />
+  <text x="688" y="384" text-anchor="middle" class="pill">Dockerfile</text>
   <rect x="744" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#f34b7d" stroke-opacity="0.75" stroke-width="1.2" />
   <circle cx="758" cy="380" r="4" fill="#f34b7d" />
   <text x="804" y="384" text-anchor="middle" class="pill">C++</text>
 
   <!-- Bottom Telemetry -->
-  <text x="34" y="442" class="big-num">1,166</text>
+  <text x="34" y="442" class="big-num">1,172</text>
   <text x="128" y="441" class="sub-txt">contributions this year • adult</text>
   <text x="34" y="466" class="dim-txt">43/53 active weeks • 21 languages used</text>
 
