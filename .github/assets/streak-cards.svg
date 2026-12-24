@@ -11,16 +11,16 @@
   </defs>
   <rect x="1" y="1" width="288" height="74" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.5" />
   <rect x="1" y="12" width="3.5" height="52" rx="1.75" fill="#38BDF8" />
-  <text x="145" y="32" text-anchor="middle" class="title">⚡ LightPhishAI</text>
-  <text x="145" y="54" text-anchor="middle" class="sub">Latest push • Dec 23, 2026</text>
+  <text x="145" y="32" text-anchor="middle" class="title">⚡ DMA-Mini-Project</text>
+  <text x="145" y="54" text-anchor="middle" class="sub">Latest push • Dec 24, 2026</text>
 
   <rect x="306" y="1" width="288" height="74" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.5" />
   <rect x="306" y="12" width="3.5" height="52" rx="1.75" fill="#FACC15" />
-  <text x="450" y="32" text-anchor="middle" class="title">★ Brain_Storm</text>
-  <text x="450" y="54" text-anchor="middle" class="sub">Most starred • 1 stars</text>
+  <text x="450" y="32" text-anchor="middle" class="title">★ DMA-Mini-Project</text>
+  <text x="450" y="54" text-anchor="middle" class="sub">Most starred • 0 stars</text>
 
   <rect x="611" y="1" width="288" height="74" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.5" />
   <rect x="611" y="12" width="3.5" height="52" rx="1.75" fill="#A855F7" />
-  <text x="755" y="32" text-anchor="middle" class="title">👥 11 Followers</text>
-  <text x="755" y="54" text-anchor="middle" class="sub">Following 10 • 78 repos</text>
+  <text x="755" y="32" text-anchor="middle" class="title">👥 12 Followers</text>
+  <text x="755" y="54" text-anchor="middle" class="sub">Following 10 • 28 repos</text>
 </svg>
