@@ -1,0 +1,960 @@
+{
+    "synced_at":  "Dec 25, 2026 13:29 UTC",
+    "profile":  {
+                    "login":  "saicharan-bhuthkuri",
+                    "name":  "Saicharan Bhuthkuri",
+                    "bio":  "Full-Stack Developer • AI \u0026 ML Engineer • Founder of SaiVortex",
+                    "blog":  "https://saivortex.web.app",
+                    "location":  "",
+                    "followers":  11,
+                    "following":  0
+                },
+    "stats":  {
+                  "total_repos":  77,
+                  "public_repos":  56,
+                  "private_repos":  21,
+                  "total_stars":  13
+              },
+    "contributions":  {
+                          "total":  1133,
+                          "active_weeks":  43,
+                          "total_weeks":  53,
+                          "streak_weeks":  4,
+                          "quiet_days":  0,
+                          "stage":  "adult"
+                      },
+    "colors":  {
+                   "Lua":  "#38BDF8",
+                   "CSS":  "#1572B6",
+                   "Svelte":  "#FF3E00",
+                   "C++":  "#00599C",
+                   "Python":  "#3776AB",
+                   "Java":  "#ED8B00",
+                   "Shell":  "#4EAA25",
+                   "Hack":  "#878787",
+                   "TypeScript":  "#3178C6",
+                   "Dockerfile":  "#38BDF8",
+                   "PowerShell":  "#38BDF8",
+                   "Typst":  "#239DAD",
+                   "Rust":  "#DEA584",
+                   "PHP":  "#777BB4",
+                   "SCSS":  "#CC6699",
+                   "HTML":  "#E34F26",
+                   "Batchfile":  "#38BDF8",
+                   "JavaScript":  "#F7DF1E",
+                   "C":  "#A8B9CC"
+               },
+    "languages":  [
+                      {
+                          "name":  "HTML",
+                          "bytes":  54,
+                          "repos":  54
+                      },
+                      {
+                          "name":  "CSS",
+                          "bytes":  49,
+                          "repos":  49
+                      },
+                      {
+                          "name":  "JavaScript",
+                          "bytes":  43,
+                          "repos":  43
+                      },
+                      {
+                          "name":  "TypeScript",
+                          "bytes":  25,
+                          "repos":  25
+                      },
+                      {
+                          "name":  "Python",
+                          "bytes":  15,
+                          "repos":  15
+                      },
+                      {
+                          "name":  "Batchfile",
+                          "bytes":  8,
+                          "repos":  8
+                      },
+                      {
+                          "name":  "Svelte",
+                          "bytes":  6,
+                          "repos":  6
+                      },
+                      {
+                          "name":  "PHP",
+                          "bytes":  5,
+                          "repos":  5
+                      },
+                      {
+                          "name":  "PowerShell",
+                          "bytes":  5,
+                          "repos":  5
+                      },
+                      {
+                          "name":  "Shell",
+                          "bytes":  4,
+                          "repos":  4
+                      },
+                      {
+                          "name":  "Java",
+                          "bytes":  3,
+                          "repos":  3
+                      },
+                      {
+                          "name":  "Dockerfile",
+                          "bytes":  3,
+                          "repos":  3
+                      },
+                      {
+                          "name":  "C",
+                          "bytes":  2,
+                          "repos":  2
+                      },
+                      {
+                          "name":  "SCSS",
+                          "bytes":  2,
+                          "repos":  2
+                      },
+                      {
+                          "name":  "Hack",
+                          "bytes":  2,
+                          "repos":  2
+                      },
+                      {
+                          "name":  "Typst",
+                          "bytes":  2,
+                          "repos":  2
+                      },
+                      {
+                          "name":  "Lua",
+                          "bytes":  1,
+                          "repos":  1
+                      },
+                      {
+                          "name":  "C++",
+                          "bytes":  1,
+                          "repos":  1
+                      },
+                      {
+                          "name":  "Rust",
+                          "bytes":  1,
+                          "repos":  1
+                      }
+                  ],
+    "featured":  [
+                     {
+                         "name":  "trinity-hack",
+                         "private":  true,
+                         "url":  "",
+                         "description":  "https://trinity-hack.web.app",
+                         "language":  "TypeScript",
+                         "stars":  0,
+                         "pushed_at":  "2026-12-13",
+                         "pushed_label":  "Dec 13, 2026"
+                     },
+                     {
+                         "name":  "cadence",
+                         "private":  true,
+                         "url":  "",
+                         "description":  "",
+                         "language":  "TypeScript",
+                         "stars":  0,
+                         "pushed_at":  "2026-12-05",
+                         "pushed_label":  "Dec 05, 2026"
+                     },
+                     {
+                         "name":  "Brain_Storm",
+                         "private":  true,
+                         "url":  "",
+                         "description":  "",
+                         "language":  "Python",
+                         "stars":  1,
+                         "pushed_at":  "2026-12-02",
+                         "pushed_label":  "Dec 02, 2026"
+                     },
+                     {
+                         "name":  "Google-Calendar-MCP-Server",
+                         "private":  true,
+                         "url":  "",
+                         "description":  "",
+                         "language":  "TypeScript",
+                         "stars":  0,
+                         "pushed_at":  "2026-12-02",
+                         "pushed_label":  "Dec 02, 2026"
+                     }
+                 ],
+    "public_repos":  [
+                         {
+                             "name":  "MutationHunter",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/MutationHunter",
+                             "description":  "",
+                             "language":  "Python",
+                             "stars":  0,
+                             "pushed_at":  "2026-10-29",
+                             "pushed_label":  "Oct 29, 2026"
+                         },
+                         {
+                             "name":  "tcek-website",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/tcek-website",
+                             "description":  "",
+                             "language":  "PHP",
+                             "stars":  0,
+                             "pushed_at":  "2026-10-27",
+                             "pushed_label":  "Oct 27, 2026"
+                         },
+                         {
+                             "name":  "chx-art",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/chx-art",
+                             "description":  "CHX.ARTS — High-Performance Editorial Art Portf…",
+                             "language":  "TypeScript",
+                             "stars":  0,
+                             "pushed_at":  "2026-10-23",
+                             "pushed_label":  "Oct 23, 2026"
+                         },
+                         {
+                             "name":  "cheery-v1",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/cheery-v1",
+                             "description":  "",
+                             "language":  "PHP",
+                             "stars":  0,
+                             "pushed_at":  "2026-10-18",
+                             "pushed_label":  "Oct 18, 2026"
+                         },
+                         {
+                             "name":  "quiz",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/quiz",
+                             "description":  "",
+                             "language":  "TypeScript",
+                             "stars":  1,
+                             "pushed_at":  "2026-10-05",
+                             "pushed_label":  "Oct 05, 2026"
+                         },
+                         {
+                             "name":  "dr-ashok-portfolio",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/dr-ashok-portfolio",
+                             "description":  "",
+                             "language":  "TypeScript",
+                             "stars":  1,
+                             "pushed_at":  "2026-09-29",
+                             "pushed_label":  "Sep 29, 2026"
+                         },
+                         {
+                             "name":  "debugging_cour",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/debugging_cour",
+                             "description":  "",
+                             "language":  "Svelte",
+                             "stars":  1,
+                             "pushed_at":  "2026-09-28",
+                             "pushed_label":  "Sep 28, 2026"
+                         },
+                         {
+                             "name":  "ece-quest-pro",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/ece-quest-pro",
+                             "description":  "",
+                             "language":  "JavaScript",
+                             "stars":  0,
+                             "pushed_at":  "2026-09-20",
+                             "pushed_label":  "Sep 20, 2026"
+                         },
+                         {
+                             "name":  "gods-eye-view",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/gods-eye-view",
+                             "description":  "A spy satellite simulator in your browser, exce…",
+                             "language":  "Markdown",
+                             "stars":  1,
+                             "pushed_at":  "2026-09-17",
+                             "pushed_label":  "Sep 17, 2026"
+                         },
+                         {
+                             "name":  "r25-java-programming-lab",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/r25-java-programming-lab",
+                             "description":  "",
+                             "language":  "Typst",
+                             "stars":  0,
+                             "pushed_at":  "2026-09-05",
+                             "pushed_label":  "Sep 05, 2026"
+                         },
+                         {
+                             "name":  "kaam-mitra",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/kaam-mitra",
+                             "description":  "",
+                             "language":  "TypeScript",
+                             "stars":  1,
+                             "pushed_at":  "2026-08-19",
+                             "pushed_label":  "Aug 19, 2026"
+                         },
+                         {
+                             "name":  "public-apis",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/public-apis",
+                             "description":  "A collective list of free APIs",
+                             "language":  "Markdown",
+                             "stars":  0,
+                             "pushed_at":  "2026-08-16",
+                             "pushed_label":  "Aug 16, 2026"
+                         },
+                         {
+                             "name":  "wallsflow-Themes",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/wallsflow-Themes",
+                             "description":  "",
+                             "language":  "Markdown",
+                             "stars":  0,
+                             "pushed_at":  "2026-08-10",
+                             "pushed_label":  "Aug 10, 2026"
+                         },
+                         {
+                             "name":  "pincode-api",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/pincode-api",
+                             "description":  "",
+                             "language":  "TypeScript",
+                             "stars":  0,
+                             "pushed_at":  "2026-07-31",
+                             "pushed_label":  "Jul 31, 2026"
+                         },
+                         {
+                             "name":  "pincode-api-test-html",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/pincode-api-test-html",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2026-07-31",
+                             "pushed_label":  "Jul 31, 2026"
+                         },
+                         {
+                             "name":  "ebook-by-charan",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/ebook-by-charan",
+                             "description":  "Packages for Typst.",
+                             "language":  "Markdown",
+                             "stars":  1,
+                             "pushed_at":  "2026-07-29",
+                             "pushed_label":  "Jul 29, 2026"
+                         },
+                         {
+                             "name":  "tcek.in-php",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/tcek.in-php",
+                             "description":  "",
+                             "language":  "PHP",
+                             "stars":  1,
+                             "pushed_at":  "2026-07-01",
+                             "pushed_label":  "Jul 01, 2026"
+                         },
+                         {
+                             "name":  "portfolio-v.2",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/portfolio-v.2",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  1,
+                             "pushed_at":  "2026-06-29",
+                             "pushed_label":  "Jun 29, 2026"
+                         },
+                         {
+                             "name":  "dma2",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/dma2",
+                             "description":  "",
+                             "language":  "Svelte",
+                             "stars":  0,
+                             "pushed_at":  "2026-04-12",
+                             "pushed_label":  "Apr 12, 2026"
+                         },
+                         {
+                             "name":  "dma_rag",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/dma_rag",
+                             "description":  "",
+                             "language":  "Svelte",
+                             "stars":  0,
+                             "pushed_at":  "2026-04-12",
+                             "pushed_label":  "Apr 12, 2026"
+                         },
+                         {
+                             "name":  "pdpl-road-risk",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/pdpl-road-risk",
+                             "description":  "",
+                             "language":  "Python",
+                             "stars":  0,
+                             "pushed_at":  "2026-03-28",
+                             "pushed_label":  "Mar 28, 2026"
+                         },
+                         {
+                             "name":  "SafeRoute_Peddapalli",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/SafeRoute_Peddapalli",
+                             "description":  "",
+                             "language":  "Svelte",
+                             "stars":  0,
+                             "pushed_at":  "2026-03-28",
+                             "pushed_label":  "Mar 28, 2026"
+                         },
+                         {
+                             "name":  "safe-road-ai",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/safe-road-ai",
+                             "description":  "",
+                             "language":  "Markdown",
+                             "stars":  0,
+                             "pushed_at":  "2026-03-24",
+                             "pushed_label":  "Mar 24, 2026"
+                         },
+                         {
+                             "name":  "CODING-YANTRA",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/CODING-YANTRA",
+                             "description":  "",
+                             "language":  "PHP",
+                             "stars":  0,
+                             "pushed_at":  "2026-02-03",
+                             "pushed_label":  "Feb 03, 2026"
+                         },
+                         {
+                             "name":  "research",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/research",
+                             "description":  "",
+                             "language":  "Python",
+                             "stars":  0,
+                             "pushed_at":  "2026-01-29",
+                             "pushed_label":  "Jan 29, 2026"
+                         },
+                         {
+                             "name":  "research-py",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/research-py",
+                             "description":  "",
+                             "language":  "Markdown",
+                             "stars":  0,
+                             "pushed_at":  "2026-01-29",
+                             "pushed_label":  "Jan 29, 2026"
+                         },
+                         {
+                             "name":  "tcek.in",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/tcek.in",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2026-01-25",
+                             "pushed_label":  "Jan 25, 2026"
+                         },
+                         {
+                             "name":  "sricharan-portfolio",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/sricharan-portfolio",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2026-01-20",
+                             "pushed_label":  "Jan 20, 2026"
+                         },
+                         {
+                             "name":  "VeritasAI",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/VeritasAI",
+                             "description":  "",
+                             "language":  "TypeScript",
+                             "stars":  0,
+                             "pushed_at":  "2026-01-13",
+                             "pushed_label":  "Jan 13, 2026"
+                         },
+                         {
+                             "name":  "miraiarxr",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/miraiarxr",
+                             "description":  "Explore heritage sites through AR smart glasses…",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-12-27",
+                             "pushed_label":  "Dec 27, 2025"
+                         },
+                         {
+                             "name":  "saivortex",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/saivortex",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-12-10",
+                             "pushed_label":  "Dec 10, 2025"
+                         },
+                         {
+                             "name":  "smart-_attendance",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/smart-_attendance",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-09-17",
+                             "pushed_label":  "Sep 17, 2025"
+                         },
+                         {
+                             "name":  "try",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/try",
+                             "description":  "",
+                             "language":  "Markdown",
+                             "stars":  0,
+                             "pushed_at":  "2025-08-07",
+                             "pushed_label":  "Aug 07, 2025"
+                         },
+                         {
+                             "name":  "75attendance",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/75attendance",
+                             "description":  "",
+                             "language":  "Markdown",
+                             "stars":  0,
+                             "pushed_at":  "2025-04-30",
+                             "pushed_label":  "Apr 30, 2025"
+                         },
+                         {
+                             "name":  "portfolio",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/portfolio",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-04-18",
+                             "pushed_label":  "Apr 18, 2025"
+                         },
+                         {
+                             "name":  "Movie-Recommendation-System",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Movie-Recommendation-System",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-04-05",
+                             "pushed_label":  "Apr 05, 2025"
+                         },
+                         {
+                             "name":  "calculator",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/calculator",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-04-05",
+                             "pushed_label":  "Apr 05, 2025"
+                         },
+                         {
+                             "name":  "Headphones-landing-page",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Headphones-landing-page",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-04-05",
+                             "pushed_label":  "Apr 05, 2025"
+                         },
+                         {
+                             "name":  "tic-tac-toe",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/tic-tac-toe",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-04-05",
+                             "pushed_label":  "Apr 05, 2025"
+                         },
+                         {
+                             "name":  "Yojana-Sarthi",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Yojana-Sarthi",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-22",
+                             "pushed_label":  "Mar 22, 2025"
+                         },
+                         {
+                             "name":  "Animation-login-page",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Animation-login-page",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-21",
+                             "pushed_label":  "Mar 21, 2025"
+                         },
+                         {
+                             "name":  "Radial-Menu",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Radial-Menu",
+                             "description":  "Glowing animated-Radial-Menu",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-14",
+                             "pushed_label":  "Mar 14, 2025"
+                         },
+                         {
+                             "name":  "login-page",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/login-page",
+                             "description":  "getstarted page fo sign-up and sign-in",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "animated-flower",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/animated-flower",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "To-Do-List",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/To-Do-List",
+                             "description":  "",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "Glassmorphic_Registration_F…",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Glassmorphic_Registration_F…",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "website-SaiElite",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/website-SaiElite",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "Wishes",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Wishes",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "SaiOrganix",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/SaiOrganix",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2025-03-11",
+                             "pushed_label":  "Mar 11, 2025"
+                         },
+                         {
+                             "name":  "Repository",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/Repository",
+                             "description":  "",
+                             "language":  "Shell",
+                             "stars":  0,
+                             "pushed_at":  "2025-02-17",
+                             "pushed_label":  "Feb 17, 2025"
+                         },
+                         {
+                             "name":  "termux-setup",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/termux-setup",
+                             "description":  "",
+                             "language":  "Lua",
+                             "stars":  0,
+                             "pushed_at":  "2025-01-28",
+                             "pushed_label":  "Jan 28, 2025"
+                         },
+                         {
+                             "name":  "miaow-trinity",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/miaow-trinity",
+                             "description":  "An AI tool designed to detect and block harmful…",
+                             "language":  "CSS",
+                             "stars":  0,
+                             "pushed_at":  "2024-10-06",
+                             "pushed_label":  "Oct 06, 2024"
+                         },
+                         {
+                             "name":  "python-lab",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/python-lab",
+                             "description":  "R22 regulations python lab programs",
+                             "language":  "Python",
+                             "stars":  0,
+                             "pushed_at":  "2024-08-06",
+                             "pushed_label":  "Aug 06, 2024"
+                         },
+                         {
+                             "name":  "friendshipday",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/friendshipday",
+                             "description":  "",
+                             "language":  "HTML",
+                             "stars":  0,
+                             "pushed_at":  "2024-08-04",
+                             "pushed_label":  "Aug 04, 2024"
+                         },
+                         {
+                             "name":  "pps-lab",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/pps-lab",
+                             "description":  "R22 pps lab programs",
+                             "language":  "C",
+                             "stars":  0,
+                             "pushed_at":  "2024-07-31",
+                             "pushed_label":  "Jul 31, 2024"
+                         },
+                         {
+                             "name":  "impress",
+                             "private":  false,
+                             "url":  "https://github.com/saicharan-bhuthkuri/impress",
+                             "description":  "",
+                             "language":  "JavaScript",
+                             "stars":  0,
+                             "pushed_at":  "2024-07-28",
+                             "pushed_label":  "Jul 28, 2024"
+                         }
+                     ],
+    "private_repos":  [
+                          {
+                              "name":  "trinity-hack",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "https://trinity-hack.web.app",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-12-13",
+                              "pushed_label":  "Dec 13, 2026"
+                          },
+                          {
+                              "name":  "cadence",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-12-05",
+                              "pushed_label":  "Dec 05, 2026"
+                          },
+                          {
+                              "name":  "Google-Calendar-MCP-Server",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-12-02",
+                              "pushed_label":  "Dec 02, 2026"
+                          },
+                          {
+                              "name":  "Brain_Storm",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "Python",
+                              "stars":  1,
+                              "pushed_at":  "2026-12-02",
+                              "pushed_label":  "Dec 02, 2026"
+                          },
+                          {
+                              "name":  "rd",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  1,
+                              "pushed_at":  "2026-11-11",
+                              "pushed_label":  "Nov 11, 2026"
+                          },
+                          {
+                              "name":  "scrapling",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "Python",
+                              "stars":  1,
+                              "pushed_at":  "2026-09-28",
+                              "pushed_label":  "Sep 28, 2026"
+                          },
+                          {
+                              "name":  "sent-offer-cer",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "JavaScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-08-06",
+                              "pushed_label":  "Aug 06, 2026"
+                          },
+                          {
+                              "name":  "New-folder",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "Code",
+                              "stars":  0,
+                              "pushed_at":  "2026-08-06",
+                              "pushed_label":  "Aug 06, 2026"
+                          },
+                          {
+                              "name":  "portal",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "HTML",
+                              "stars":  0,
+                              "pushed_at":  "2026-08-05",
+                              "pushed_label":  "Aug 05, 2026"
+                          },
+                          {
+                              "name":  "send_offers.py",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-08-02",
+                              "pushed_label":  "Aug 02, 2026"
+                          },
+                          {
+                              "name":  "KaamMitra",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-07-27",
+                              "pushed_label":  "Jul 27, 2026"
+                          },
+                          {
+                              "name":  "vortex",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-07-21",
+                              "pushed_label":  "Jul 21, 2026"
+                          },
+                          {
+                              "name":  "charan.sketches",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  1,
+                              "pushed_at":  "2026-07-07",
+                              "pushed_label":  "Jul 07, 2026"
+                          },
+                          {
+                              "name":  "inkspire-charan",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  1,
+                              "pushed_at":  "2026-06-30",
+                              "pushed_label":  "Jun 30, 2026"
+                          },
+                          {
+                              "name":  "sitesync",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-06-16",
+                              "pushed_label":  "Jun 16, 2026"
+                          },
+                          {
+                              "name":  "JNTUH-Result-Incident-Sto…",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "Python",
+                              "stars":  0,
+                              "pushed_at":  "2026-06-09",
+                              "pushed_label":  "Jun 09, 2026"
+                          },
+                          {
+                              "name":  "HeartSync",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "TypeScript",
+                              "stars":  0,
+                              "pushed_at":  "2026-06-08",
+                              "pushed_label":  "Jun 08, 2026"
+                          },
+                          {
+                              "name":  "DMA",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "Svelte",
+                              "stars":  0,
+                              "pushed_at":  "2026-03-18",
+                              "pushed_label":  "Mar 18, 2026"
+                          },
+                          {
+                              "name":  "HealthTrackIoT",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "Svelte",
+                              "stars":  0,
+                              "pushed_at":  "2026-03-05",
+                              "pushed_label":  "Mar 05, 2026"
+                          },
+                          {
+                              "name":  "trinity-exam-branch-main",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "",
+                              "language":  "HTML",
+                              "stars":  0,
+                              "pushed_at":  "2026-01-02",
+                              "pushed_label":  "Jan 02, 2026"
+                          },
+                          {
+                              "name":  "Termux",
+                              "private":  true,
+                              "url":  "",
+                              "description":  "Termux",
+                              "language":  "Code",
+                              "stars":  0,
+                              "pushed_at":  "2025-04-23",
+                              "pushed_label":  "Apr 23, 2025"
+                          }
+                      ]
+}

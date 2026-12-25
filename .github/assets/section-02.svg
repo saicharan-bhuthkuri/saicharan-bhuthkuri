@@ -1,23 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 62" width="900" height="62" fill="none">
   <style>
-    .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 1.2px; }
-    .num { font: 700 13px "Fira Code", Consolas, monospace; fill: #22C55E; }
+    .eyebrow { font: 700 10.5px "Fira Code", Consolas, monospace; fill: #22C55E; letter-spacing: 1.4px; }
+    .title { font: 800 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: -0.2px; }
     .tag { font: 600 11px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }
     .pulse { animation: glow 2.8s ease-in-out infinite; }
     @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
   </style>
-  <defs>
-    <linearGradient id="sbg2" x1="0" y1="0" x2="900" y2="54" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="65%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#0F172A" />
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="898" height="52" rx="10" fill="url(#sbg2)" stroke="#334155" stroke-width="1.5" />
-  <rect x="1" y="8" width="4" height="38" rx="2" fill="#22C55E" class="pulse" />
-  <rect x="20" y="14" width="34" height="26" rx="6" fill="#22C55E" fill-opacity="0.14" stroke="#22C55E" stroke-opacity="0.45" />
-  <text x="37" y="32" text-anchor="middle" class="num">02</text>
-  <text x="68" y="33" class="title">// LATEST ACTIVE PROJECTS</text>
-  <circle cx="806" cy="27" r="4" fill="#22C55E" class="pulse" />
-  <text x="818" y="31" class="tag">4 LIVE</text>
+  <text x="4" y="16" class="eyebrow">02 / FEATURED WORK</text>
+  <text x="4" y="42" class="title">Latest Active Projects</text>
+  <rect x="784" y="18" width="112" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+  <circle cx="800" cy="30" r="3.5" fill="#22C55E" class="pulse" />
+  <text x="846" y="34" text-anchor="middle" class="tag">4 LIVE</text>
+  <line x1="0" y1="58" x2="900" y2="58" stroke="#1E293B" stroke-width="2" />
+  <line x1="0" y1="58" x2="140" y2="58" stroke="#22C55E" stroke-width="2" />
 </svg>

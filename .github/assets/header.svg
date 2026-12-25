@@ -1,45 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" fill="none">
   <style>
-    .term { font: 600 11px "Fira Code", Consolas, monospace; fill: #64748B; letter-spacing: 0.5px; }
-    .status { font: 700 10.5px "Fira Code", Consolas, monospace; fill: #22C55E; letter-spacing: 0.8px; }
-    .name { font: 800 36px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 0.6px; }
-    .role { font: 600 13.5px "Fira Code", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.5px; }
-    .sub { font: 500 12.5px "Fira Code", Consolas, monospace; fill: #94A3B8; }
-    .pulse { animation: glow 2.6s ease-in-out infinite; }
+    .brand { font: 700 11px "Fira Code", Consolas, monospace; fill: #14B8A6; letter-spacing: 2px; }
+    .h1 { font: 800 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: -0.8px; }
+    .sub { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+    .meta { font: 500 12px "Fira Code", Consolas, monospace; fill: #64748B; }
+    .btn-pri { font: 700 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #05080F; }
+    .btn-sec { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #E2E8F0; }
+    .stat-v { font: 800 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+    .stat-k { font: 600 10px "Fira Code", Consolas, monospace; fill: #64748B; letter-spacing: 1px; }
+    .pulse { animation: glow 2.8s ease-in-out infinite; }
     @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
   </style>
   <defs>
-    <linearGradient id="hdr-bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120" />
-      <stop offset="50%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#0F172A" />
+    <linearGradient id="ws-bg" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F" />
+      <stop offset="50%" stop-color="#0A101F" />
+      <stop offset="100%" stop-color="#070B14" />
     </linearGradient>
-    <linearGradient id="hdr-accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#A855F7" />
+    <radialGradient id="ws-glow1" cx="180" cy="70" r="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ws-glow2" cx="760" cy="210" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ws-cta" x1="0" y1="0" x2="170" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" />
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="14" cy="14" r="1" fill="#334155" fill-opacity="0.45" />
-    </pattern>
   </defs>
-
-  <rect x="1" y="1" width="898" height="208" rx="14" fill="url(#hdr-bg)" stroke="#334155" stroke-width="1.5" />
-  <rect x="2" y="2" width="896" height="206" rx="13" fill="url(#grid)" />
-  <rect x="2" y="2" width="896" height="34" rx="13" fill="#0F172A" fill-opacity="0.9" />
-  <line x1="2" y1="36" x2="898" y2="36" stroke="#334155" stroke-width="1" />
-
-  <circle cx="22" cy="19" r="5" fill="#EF4444" />
-  <circle cx="38" cy="19" r="5" fill="#F59E0B" />
-  <circle cx="54" cy="19" r="5" fill="#22C55E" />
-  <text x="74" y="23" class="term">saicharan-bhuthkuri@github:~/profile</text>
-
-  <rect x="744" y="8" width="138" height="22" rx="11" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.45" />
-  <circle cx="759" cy="19" r="3.5" fill="#22C55E" class="pulse" />
-  <text x="818" y="23" text-anchor="middle" class="status">LIVE SYNCED</text>
-
-  <text x="450" y="92" text-anchor="middle" class="name">Saicharan Bhuthkuri</text>
-  <text x="450" y="122" text-anchor="middle" class="role">@SAICHARAN-BHUTHKURI</text>
-  <rect x="240" y="140" width="420" height="2" rx="1" fill="url(#hdr-accent)" fill-opacity="0.55" />
-  <text x="450" y="172" text-anchor="middle" class="sub">&gt;_ 19 stacks (JavaScript • TypeScript • PHP) • 11 followers • India</text>
+  <rect x="1" y="1" width="898" height="278" rx="18" fill="url(#ws-bg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="276" rx="17" fill="url(#ws-glow1)" />
+  <rect x="2" y="2" width="896" height="276" rx="17" fill="url(#ws-glow2)" />
+  <circle cx="44" cy="44" r="4" fill="#14B8A6" class="pulse" />
+  <text x="58" y="48" class="brand">SAIVORTEX  //  SAICHARAN-BHUTHKURI</text>
+  <text x="40" y="102" class="h1">Saicharan Bhuthkuri</text>
+  <text x="40" y="134" class="sub">Full-Stack Developer • AI &amp; ML Engineer</text>
+  <text x="40" y="160" class="meta">Core stack: HTML, CSS, JavaScript  •  11 followers</text>
+  <rect x="40" y="190" width="164" height="38" rx="10" fill="url(#ws-cta)" />
+  <text x="122" y="213" text-anchor="middle" class="btn-pri">Visit saivortex.web.app ↗</text>
+  <rect x="216" y="190" width="146" height="38" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+  <text x="289" y="213" text-anchor="middle" class="btn-sec">Explore Work ↓</text>
+  <rect x="572" y="34" width="290" height="212" rx="14" fill="#0B1120" fill-opacity="0.82" stroke="#1E293B" stroke-width="1.2" />
+  <line x1="592" y1="104" x2="842" y2="104" stroke="#1E293B" stroke-width="1" />
+  <line x1="592" y1="174" x2="842" y2="174" stroke="#1E293B" stroke-width="1" />
+  <line x1="717" y1="50" x2="717" y2="230" stroke="#1E293B" stroke-width="1" />
+  <text x="600" y="64" class="stat-k">REPOSITORIES</text>
+  <text x="600" y="90" class="stat-v">77</text>
+  <text x="735" y="64" class="stat-k">CONTRIBUTIONS</text>
+  <text x="735" y="90" class="stat-v" style="fill:#14B8A6">1,133</text>
+  <text x="600" y="134" class="stat-k">TOTAL STARS</text>
+  <text x="600" y="160" class="stat-v" style="fill:#FACC15">★ 13</text>
+  <text x="735" y="134" class="stat-k">LANGUAGES</text>
+  <text x="735" y="160" class="stat-v" style="fill:#38BDF8">19</text>
+  <text x="600" y="204" class="stat-k">FOCUS</text>
+  <text x="600" y="226" class="btn-sec">Full-Stack &amp; AI</text>
+  <text x="735" y="204" class="stat-k">STATUS</text>
+  <text x="735" y="226" class="btn-sec" style="fill:#4ADE80">● Shipping</text>
 </svg>

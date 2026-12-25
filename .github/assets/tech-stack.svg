@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 322" width="900" height="322" fill="none">
+  <style>
+    .t-name { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+    .t-cnt { font: 600 11px "Fira Code", Consolas, monospace; fill: #64748B; }
+  </style>
+  <rect x="1" y="1" width="898" height="320" rx="14" fill="#05080F" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="18" y="22" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="36" cy="45" r="5" fill="#E34F26" />
+  <text x="50" y="49" class="t-name">HTML</text>
+  <text x="210" y="49" text-anchor="end" class="t-cnt">54 repos</text>
+  <rect x="238" y="22" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="256" cy="45" r="5" fill="#1572B6" />
+  <text x="270" y="49" class="t-name">CSS</text>
+  <text x="430" y="49" text-anchor="end" class="t-cnt">49 repos</text>
+  <rect x="458" y="22" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="476" cy="45" r="5" fill="#F7DF1E" />
+  <text x="490" y="49" class="t-name">JavaScript</text>
+  <text x="650" y="49" text-anchor="end" class="t-cnt">43 repos</text>
+  <rect x="678" y="22" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="696" cy="45" r="5" fill="#3178C6" />
+  <text x="710" y="49" class="t-name">TypeScript</text>
+  <text x="870" y="49" text-anchor="end" class="t-cnt">25 repos</text>
+  <rect x="18" y="80" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="36" cy="103" r="5" fill="#3776AB" />
+  <text x="50" y="107" class="t-name">Python</text>
+  <text x="210" y="107" text-anchor="end" class="t-cnt">15 repos</text>
+  <rect x="238" y="80" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="256" cy="103" r="5" fill="#38BDF8" />
+  <text x="270" y="107" class="t-name">Batchfile</text>
+  <text x="430" y="107" text-anchor="end" class="t-cnt">8 repos</text>
+  <rect x="458" y="80" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="476" cy="103" r="5" fill="#FF3E00" />
+  <text x="490" y="107" class="t-name">Svelte</text>
+  <text x="650" y="107" text-anchor="end" class="t-cnt">6 repos</text>
+  <rect x="678" y="80" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="696" cy="103" r="5" fill="#777BB4" />
+  <text x="710" y="107" class="t-name">PHP</text>
+  <text x="870" y="107" text-anchor="end" class="t-cnt">5 repos</text>
+  <rect x="18" y="138" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="36" cy="161" r="5" fill="#38BDF8" />
+  <text x="50" y="165" class="t-name">PowerShell</text>
+  <text x="210" y="165" text-anchor="end" class="t-cnt">5 repos</text>
+  <rect x="238" y="138" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="256" cy="161" r="5" fill="#4EAA25" />
+  <text x="270" y="165" class="t-name">Shell</text>
+  <text x="430" y="165" text-anchor="end" class="t-cnt">4 repos</text>
+  <rect x="458" y="138" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="476" cy="161" r="5" fill="#ED8B00" />
+  <text x="490" y="165" class="t-name">Java</text>
+  <text x="650" y="165" text-anchor="end" class="t-cnt">3 repos</text>
+  <rect x="678" y="138" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="696" cy="161" r="5" fill="#38BDF8" />
+  <text x="710" y="165" class="t-name">Dockerfile</text>
+  <text x="870" y="165" text-anchor="end" class="t-cnt">3 repos</text>
+  <rect x="18" y="196" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="36" cy="219" r="5" fill="#A8B9CC" />
+  <text x="50" y="223" class="t-name">C</text>
+  <text x="210" y="223" text-anchor="end" class="t-cnt">2 repos</text>
+  <rect x="238" y="196" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="256" cy="219" r="5" fill="#CC6699" />
+  <text x="270" y="223" class="t-name">SCSS</text>
+  <text x="430" y="223" text-anchor="end" class="t-cnt">2 repos</text>
+  <rect x="458" y="196" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="476" cy="219" r="5" fill="#878787" />
+  <text x="490" y="223" class="t-name">Hack</text>
+  <text x="650" y="223" text-anchor="end" class="t-cnt">2 repos</text>
+  <rect x="678" y="196" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="696" cy="219" r="5" fill="#239DAD" />
+  <text x="710" y="223" class="t-name">Typst</text>
+  <text x="870" y="223" text-anchor="end" class="t-cnt">2 repos</text>
+  <rect x="18" y="254" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="36" cy="277" r="5" fill="#38BDF8" />
+  <text x="50" y="281" class="t-name">Lua</text>
+  <text x="210" y="281" text-anchor="end" class="t-cnt">1 repos</text>
+  <rect x="238" y="254" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="256" cy="277" r="5" fill="#00599C" />
+  <text x="270" y="281" class="t-name">C++</text>
+  <text x="430" y="281" text-anchor="end" class="t-cnt">1 repos</text>
+  <rect x="458" y="254" width="206" height="46" rx="10" fill="#0B1120" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="476" cy="277" r="5" fill="#DEA584" />
+  <text x="490" y="281" class="t-name">Rust</text>
+  <text x="650" y="281" text-anchor="end" class="t-cnt">1 repos</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 212" width="900" height="212" fill="none">
+  <style>
+    .eyebrow { font: 700 10.5px "Fira Code", Consolas, monospace; fill: #14B8A6; letter-spacing: 1.4px; }
+    .h2 { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+    .body { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+    .c-title { font: 700 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+    .c-sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+  </style>
+  <defs>
+    <linearGradient id="ab-bg" x1="0" y1="0" x2="430" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="436" height="210" rx="14" fill="url(#ab-bg)" stroke="#1E293B" stroke-width="1.5" />
+  <text x="26" y="34" class="eyebrow">01 / ABOUT &amp; PHILOSOPHY</text>
+  <text x="26" y="64" class="h2">Logic meets pixel-perfect craft.</text>
+  <text x="26" y="96" class="body">Multidisciplinary developer, UI/UX designer &amp;</text>
+  <text x="26" y="116" class="body">founder of SaiVortex building scalable systems.</text>
+  <line x1="26" y1="142" x2="410" y2="142" stroke="#1E293B" stroke-width="1" />
+  <text x="26" y="168" class="body">🎓 B.Tech in AI &amp; ML  •  Founder @ SaiVortex</text>
+  <text x="26" y="190" class="body">⚡ 77 public &amp; private repositories shipped</text>
+  <rect x="453" y="1" width="216" height="98" rx="12" fill="#0A101F" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="453" y="18" width="3" height="64" rx="1.5" fill="#14B8A6" />
+  <text x="472" y="38" class="c-title">Full-Stack Web</text>
+  <text x="472" y="60" class="c-sub">Next.js, React, Svelte,</text>
+  <text x="472" y="78" class="c-sub">TypeScript &amp; Node.js</text>
+  <rect x="683" y="1" width="216" height="98" rx="12" fill="#0A101F" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="683" y="18" width="3" height="64" rx="1.5" fill="#8B5CF6" />
+  <text x="702" y="38" class="c-title">AI &amp; ML Systems</text>
+  <text x="702" y="60" class="c-sub">Python, RAG pipelines,</text>
+  <text x="702" y="78" class="c-sub">automation &amp; agents</text>
+  <rect x="453" y="113" width="216" height="98" rx="12" fill="#0A101F" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="453" y="130" width="3" height="64" rx="1.5" fill="#38BDF8" />
+  <text x="472" y="150" class="c-title">UI/UX &amp; Brand</text>
+  <text x="472" y="172" class="c-sub">Design systems, Figma,</text>
+  <text x="472" y="190" class="c-sub">motion &amp; Tailwind CSS</text>
+  <rect x="683" y="113" width="216" height="98" rx="12" fill="#0A101F" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="683" y="130" width="3" height="64" rx="1.5" fill="#FACC15" />
+  <text x="702" y="150" class="c-title">Cloud &amp; IoT</text>
+  <text x="702" y="172" class="c-sub">Docker, Firebase, Vercel,</text>
+  <text x="702" y="190" class="c-sub">hardware integration</text>
+</svg>

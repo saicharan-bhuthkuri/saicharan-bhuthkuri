@@ -1,66 +1,32 @@
-<!-- Custom Animated SVG Header -->
-<div align="center">
-  <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Full-Stack Developer & AI/ML Engineer" />
-
+<!-- Website Navigation Bar -->
 <!-- HEADER_LINKS:START -->
 <p align="center">
-  <a href="https://saivortex.web.app">
-    <img src="https://img.shields.io/badge/Portfolio-saivortex.web.app-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore%20Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <a href="https://github.com/saicharan-bhuthkuri?tab=followers">
-    <img src="https://img.shields.io/badge/Followers-11-0F172A?style=for-the-badge&logo=github&logoColor=22C55E" alt="Followers" />
-  </a>
+  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;
+  <a href="#repositories"><b>Repositories</b></a> &nbsp;·&nbsp;
+  <a href="https://saivortex.web.app"><b>saivortex.web.app ↗</b></a>
 </p>
 <!-- HEADER_LINKS:END -->
-</div>
 
-<!-- AUTO-UPDATED LIVE REPO & STAR COUNTS -->
-<!-- STATS:START -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repos-56-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Private%20Repos-21-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
-  <img src="https://img.shields.io/badge/Total%20Stars-13-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
-</p>
-<!-- STATS:END -->
-
+<!-- Website Hero -->
 <div align="center">
-  <img src=".github/assets/dashboard-stats.svg" width="96%" alt="Live Telemetry Dashboard" />
+  <a href="https://saivortex.web.app">
+    <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — SaiVortex" />
+  </a>
 </div>
 
 <br />
 
-<!-- Hero: Live Code Pet -->
-<!-- PET_HERO:START -->
-<div align="center">
-  <img src=".github/assets/code-pet.svg" width="96%" alt="saicharan-bhuthkuri's live code pet" />
+<!-- 01 / About & Capabilities Bento -->
+<a id="about"></a>
+<img src=".github/assets/section-01.svg" width="100%" alt="01 / ABOUT" />
+<img src=".github/assets/about-bento.svg" width="100%" alt="About Saicharan Bhuthkuri & SaiVortex Capabilities" />
 
-  <br />
+<!-- 02 / Featured Work -->
+<a id="projects"></a>
+<img src=".github/assets/section-02.svg" width="100%" alt="02 / FEATURED WORK" />
 
-  <img src=".github/assets/streak-cards.svg" width="96%" alt="Latest Push • Most Starred • Followers" />
-</div>
-<!-- PET_HERO:END -->
-
-<br />
-
-<img src=".github/assets/section-01.svg" width="100%" alt="01 // ABOUT ME" />
-
-<!-- PET_ABOUT:START -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-about?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="About saicharan-bhuthkuri" />
-  </picture>
-</div>
-<!-- PET_ABOUT:END -->
-
-<br />
-
-<img src=".github/assets/section-02.svg" width="100%" alt="02 // LATEST ACTIVE PROJECTS (AUTO-DETECTED)" />
-
-<!-- AUTO-UPDATED TOP 4 RECENTLY PUSHED REPOS -->
 <!-- PROJECTS:START -->
 <table width="100%">
   <tr>
@@ -84,11 +50,19 @@
 
 <br />
 
-<img src=".github/assets/section-03.svg" width="100%" alt="03 // COMPLETE REPOSITORY INDEX (AUTO-SYNCED)" />
+<!-- 04 / Tech Stack & Telemetry -->
+<a id="stack"></a>
+<img src=".github/assets/section-04.svg" width="100%" alt="04 / TECH STACK & TELEMETRY" />
+<img src=".github/assets/tech-stack.svg" width="100%" alt="Tech Stack Grid" />
+<img src=".github/assets/dashboard-stats.svg" width="100%" alt="Live Telemetry Dashboard" />
+<img src=".github/assets/code-pet.svg" width="100%" alt="SaiVortex Live Telemetry & Code Pet" />
 
-<!-- AUTO-UPDATED PUBLIC & PRIVATE REPO TABLES -->
+<!-- 03 / Repository Archive -->
+<a id="repositories"></a>
+<img src=".github/assets/section-03.svg" width="100%" alt="03 / REPOSITORY ARCHIVE" />
+
 <!-- REPO_LIST:START -->
-<details open>
+<details>
   <summary><b>🌐 Public Repositories (56)</b></summary>
   <br />
   <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
@@ -107,49 +81,9 @@
 
 <br />
 
-<img src=".github/assets/section-04.svg" width="100%" alt="04 // TECH STACK & TELEMETRY" />
-
-<!-- TECH_STACK:START -->
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML%20%2854%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS%20%2849%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript%20%2843%29-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript%20%2825%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python%20%2815%29-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Batchfile%20%288%29-0F172A?style=for-the-badge&logo=batchfile&logoColor=38BDF8" alt="Batchfile" />
-  <img src="https://img.shields.io/badge/Svelte%20%286%29-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
-  <img src="https://img.shields.io/badge/PHP%20%285%29-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/PowerShell%20%285%29-0F172A?style=for-the-badge&logo=powershell&logoColor=38BDF8" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Shell%20%284%29-0F172A?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Shell" />
-  <img src="https://img.shields.io/badge/Java%20%283%29-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-  <img src="https://img.shields.io/badge/Dockerfile%20%283%29-0F172A?style=for-the-badge&logo=dockerfile&logoColor=38BDF8" alt="Dockerfile" />
-  <img src="https://img.shields.io/badge/C%20%282%29-0F172A?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
-  <img src="https://img.shields.io/badge/SCSS%20%282%29-0F172A?style=for-the-badge&logo=scss&logoColor=38BDF8" alt="SCSS" />
-  <img src="https://img.shields.io/badge/Hack%20%282%29-0F172A?style=for-the-badge&logo=hack&logoColor=38BDF8" alt="Hack" />
-  <img src="https://img.shields.io/badge/Typst%20%282%29-0F172A?style=for-the-badge&logo=typst&logoColor=239DAD" alt="Typst" />
-  <img src="https://img.shields.io/badge/Lua%20%281%29-0F172A?style=for-the-badge&logo=lua&logoColor=38BDF8" alt="Lua" />
-  <img src="https://img.shields.io/badge/C%2B%2B%20%281%29-0F172A?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust%20%281%29-0F172A?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
-</p>
-<!-- TECH_STACK:END -->
-
-<!-- PET_TELEMETRY:START -->
+<!-- Website Footer -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=saicharan-bhuthkuri&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-stack?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="Tech Stack" />
-  </picture>
-
-  <br /><br />
-
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=saicharan-bhuthkuri&mode=light" />
-    <img src="https://www.gitskins.com/api/section/pet-log?username=saicharan-bhuthkuri&mode=dark" width="100%" alt="Contribution Log" />
-  </picture>
-</div>
-<!-- PET_TELEMETRY:END -->
-
-<!-- Custom SVG Footer -->
-<div align="center">
-  <img src=".github/assets/footer.svg" width="100%" alt="Code Pet • Powered by real commits • Auto-synced via GitHub Actions" />
+  <a href="https://saivortex.web.app">
+    <img src=".github/assets/footer.svg" width="100%" alt="SaiVortex // Saicharan Bhuthkuri" />
+  </a>
 </div>

@@ -1,23 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 62" width="900" height="62" fill="none">
   <style>
-    .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 1.2px; }
-    .num { font: 700 13px "Fira Code", Consolas, monospace; fill: #FACC15; }
+    .eyebrow { font: 700 10.5px "Fira Code", Consolas, monospace; fill: #FACC15; letter-spacing: 1.4px; }
+    .title { font: 800 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: -0.2px; }
     .tag { font: 600 11px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }
     .pulse { animation: glow 2.8s ease-in-out infinite; }
     @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
   </style>
-  <defs>
-    <linearGradient id="sbg4" x1="0" y1="0" x2="900" y2="54" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="65%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#0F172A" />
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="898" height="52" rx="10" fill="url(#sbg4)" stroke="#334155" stroke-width="1.5" />
-  <rect x="1" y="8" width="4" height="38" rx="2" fill="#FACC15" class="pulse" />
-  <rect x="20" y="14" width="34" height="26" rx="6" fill="#FACC15" fill-opacity="0.14" stroke="#FACC15" stroke-opacity="0.45" />
-  <text x="37" y="32" text-anchor="middle" class="num">04</text>
-  <text x="68" y="33" class="title">// TECH STACK &amp; TELEMETRY</text>
-  <circle cx="806" cy="27" r="4" fill="#FACC15" class="pulse" />
-  <text x="818" y="31" class="tag">19 STACKS</text>
+  <text x="4" y="16" class="eyebrow">04 / CAPABILITIES</text>
+  <text x="4" y="42" class="title">Tech Stack &amp; Telemetry</text>
+  <rect x="784" y="18" width="112" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
+  <circle cx="800" cy="30" r="3.5" fill="#FACC15" class="pulse" />
+  <text x="846" y="34" text-anchor="middle" class="tag">19 STACKS</text>
+  <line x1="0" y1="58" x2="900" y2="58" stroke="#1E293B" stroke-width="2" />
+  <line x1="0" y1="58" x2="140" y2="58" stroke="#FACC15" stroke-width="2" />
 </svg>
