@@ -9,8 +9,8 @@
     <radialGradient id="sgl-1-light" cx="0.5" cy="0.5" r="0.35"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.06"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
   </defs>
   <rect x="0" y="0" width="900" height="94" fill="url(#sgl-1-light)"/>
-  <rect x="387" y="8" width="126" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="450" y="23.5" text-anchor="middle" class="stag" fill="url(#sg-1-light)">OPEN SOURCE</text>
-  <text x="450" y="60" text-anchor="middle" class="stitle">Public Projects</text>
-  <text x="450" y="82" text-anchor="middle" class="sdesc">Most recently updated public repositories — click any card to inspect the code.</text>
+  <rect x="390" y="8" width="120" height="24" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="450" y="23.5" text-anchor="middle" class="stag" fill="url(#sg-1-light)">PROJECTS</text>
+  <text x="450" y="60" text-anchor="middle" class="stitle">Public &amp; Private Work</text>
+  <text x="450" y="82" text-anchor="middle" class="sdesc">Featured open-source repos, private labs, and the complete synced archive.</text>
 </svg>

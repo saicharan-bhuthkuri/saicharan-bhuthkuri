@@ -512,10 +512,8 @@ def render_stats_bar(
 
 SECTIONS = [
     ("section-01", "PROFILE & BIO", "About Me", "Where technology, creativity, and user experience come together."),
-    ("section-02", "OPEN SOURCE", "Public Projects", "Most recently updated public repositories — click any card to inspect the code."),
-    ("section-03", "PRIVATE LABS", "Private Projects", "Active private builds and experiments tracked privately on GitHub."),
-    ("section-04", "TECH STACK", "Languages & Git Activity", "Real language usage across all repositories and live yearly contributions."),
-    ("section-05", "REPOSITORY INDEX", "All Public & Private Repos", "Expand either drawer below to browse the complete auto-synced directory."),
+    ("section-02", "PROJECTS", "Public & Private Work", "Featured open-source repos, private labs, and the complete synced archive."),
+    ("section-03", "STACK & TELEMETRY", "Tech Stack & Git Stats", "Repository totals, real language breakdown, and live contribution activity."),
 ]
 
 
@@ -1066,10 +1064,9 @@ def build_header_links_md(user: str, profile: dict) -> str:
         "<!-- HEADER_LINKS:START -->\n"
         '<p align="center">\n'
         '  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#public-projects"><b>Public Projects</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#private-projects"><b>Private Projects</b></a> &nbsp;·&nbsp;\n'
+        '  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;\n'
+        '  <a href="#archive"><b>Archive</b></a> &nbsp;·&nbsp;\n'
         '  <a href="#stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#repositories"><b>All Repos</b></a> &nbsp;·&nbsp;\n'
         '  <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp;\n'
         f'  <a href="{esc(href)}"><b>{esc(blog_label)} ↗</b></a>\n'
         "</p>\n"
