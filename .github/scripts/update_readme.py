@@ -154,6 +154,7 @@ ICON_PATHS = {
     "lock": '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
     "star": '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>',
     "sparkles": '<path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/>',
+    "layout": '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
     "git": '<circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/>',
 }
 
@@ -387,14 +388,14 @@ def render_header(
   <style>
     .nav-id {{ font: 700 12.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: 0.3px; }}
     .nav-sub {{ font: 500 11.5px {FONT_BODY}; fill: {t["text_dim"]}; }}
-    .status {{ font: 700 10px {FONT_HEAD}; fill: {t["green"]}; letter-spacing: 1px; }}
-    .badge {{ font: 700 10px {FONT_HEAD}; fill: {t["teal"]}; letter-spacing: 1.2px; }}
+    .status {{ font: 700 9.6px {FONT_HEAD}; fill: {t["green"]}; letter-spacing: 0.9px; }}
+    .badge {{ font: 700 9.6px {FONT_HEAD}; fill: {t["teal"]}; letter-spacing: 1.1px; }}
     .h1 {{ font: 800 38px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -1px; }}
-    .role {{ font: 600 14.5px {FONT_HEAD}; fill: {t["text_muted"]}; }}
-    .bio {{ font: 400 13px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .role {{ font: 600 14px {FONT_HEAD}; fill: {t["text_muted"]}; }}
+    .bio {{ font: 400 12.8px {FONT_BODY}; fill: {t["text_muted"]}; }}
     .btn-pri {{ font: 700 12.5px {FONT_HEAD}; fill: #ffffff; }}
     .btn-sec {{ font: 600 12.5px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .meta {{ font: 500 11.5px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .meta {{ font: 500 11.3px {FONT_BODY}; fill: {t["text_dim"]}; }}
     .gc-name {{ font: 800 14px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: 1.2px; }}
     .gc-handle {{ font: 500 11px {FONT_BODY}; fill: {t["teal"]}; }}
     .gk {{ font: 700 9px {FONT_HEAD}; fill: {t["text_dim"]}; letter-spacing: 0.9px; }}
@@ -424,26 +425,26 @@ def render_header(
     <line x1="1" y1="53" x2="899" y2="53" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
     {emblem_svg("nav-em-" + t["name"], 26, 12, 0.19)}
     <text x="78" y="32" class="nav-id">@{esc(user)}</text>
-    <text x="238" y="32" class="nav-sub">•  Founder @ <tspan fill="url(#hdr-sai-{t["name"]})" font-weight="700">SaiVortex</tspan></text>
-    <rect x="734" y="14" width="142" height="25" rx="12.5" fill="{t["green"]}" fill-opacity="0.12" stroke="{t["green"]}" stroke-opacity="0.35" stroke-width="1"/>
-    <circle cx="750" cy="26.5" r="3.5" fill="{t["green"]}" class="pulse"/>
-    <text x="812" y="30" text-anchor="middle" class="status">OPEN TO COLLAB</text>
+    <text x="238" y="32" class="nav-sub">•  He/Him  •  Founder @ <tspan fill="url(#hdr-sai-{t["name"]})" font-weight="700">SaiVortex</tspan></text>
+    <rect x="688" y="14" width="188" height="25" rx="12.5" fill="{t["green"]}" fill-opacity="0.12" stroke="{t["green"]}" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="705" cy="26.5" r="3.5" fill="{t["green"]}" class="pulse"/>
+    <text x="790" y="30" text-anchor="middle" class="status">FREELANCE &amp; INTERNSHIPS</text>
   </g>
   <rect x="1" y="1" width="898" height="362" rx="24" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <line x1="28" y1="1.5" x2="872" y2="1.5" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.9"/>
-  <rect x="44" y="82" width="276" height="26" rx="13" fill="{t["teal"]}" fill-opacity="{t["pill_bg_op"]}" stroke="{t["teal"]}" stroke-opacity="{t["pill_stroke_op"]}" stroke-width="1"/>
-  <text x="182" y="99" text-anchor="middle" class="badge">FULL-STACK  •  AI &amp; ML  •  IOT  •  UI/UX</text>
+  <rect x="44" y="82" width="322" height="26" rx="13" fill="{t["teal"]}" fill-opacity="{t["pill_bg_op"]}" stroke="{t["teal"]}" stroke-opacity="{t["pill_stroke_op"]}" stroke-width="1"/>
+  <text x="205" y="99" text-anchor="middle" class="badge">WEB DEV  •  GRAPHIC DESIGN  •  FREELANCER  •  AI/ML</text>
   <text x="44" y="156" class="h1">Hi, I&#39;m Saicharan</text>
   <text x="44" y="199" class="h1"><tspan fill="url(#hdr-hybrid-{t["name"]})">Bhuthkuri</tspan></text>
-  <text x="44" y="230" class="role">Software Engineer  •  AI &amp; ML Undergraduate</text>
-  <text x="44" y="254" class="bio">Building full-stack web apps, AI/ML experiments, and embedded IoT</text>
-  <text x="44" y="273" class="bio">systems — where clean logic meets refined visual aesthetics.</text>
+  <text x="44" y="230" class="role">Web Developer  •  Graphic Designer  •  Digital Creator</text>
+  <text x="44" y="254" class="bio">Helping startups &amp; businesses turn ideas into high-performance</text>
+  <text x="44" y="273" class="bio">websites — combining clean development with thoughtful design.</text>
   <rect x="44" y="294" width="206" height="40" rx="20" fill="url(#hdr-teal-{t["name"]})"/>
   <text x="147" y="318.5" text-anchor="middle" class="btn-pri">Visit {esc(trunc(blog, 17))}  ↗</text>
   <rect x="262" y="294" width="150" height="40" rx="20" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
   <text x="337" y="318.5" text-anchor="middle" class="btn-sec">Explore Repos  ↓</text>
   <circle cx="49" cy="348" r="2.8" fill="{t["teal"]}"/>
-  <text x="58" y="352" class="meta">Hyderabad, India  •  B.Tech AI &amp; ML (Trinity College)  •  {followers} followers</text>
+  <text x="58" y="352" class="meta">Hyderabad, India  •  B.Tech AI &amp; ML  •  {followers} followers</text>
   {card_rect(t, 558, 76, 308, 258, 24, True)}
   <rect x="559" y="77" width="306" height="256" rx="23" fill="url(#card-glow-{t["name"]})"/>
   <g class="float">{emblem_svg("hero-em-" + t["name"], 632, 90, 0.67)}</g>
@@ -510,7 +511,7 @@ def render_stats_bar(
 
 
 SECTIONS = [
-    ("section-01", "PROFILE & BIO", "About Me", "Developer, AI & ML student, and creator of SaiVortex — building in public & private."),
+    ("section-01", "PROFILE & BIO", "About Me", "Where technology, creativity, and user experience come together."),
     ("section-02", "OPEN SOURCE", "Public Projects", "Most recently updated public repositories — click any card to inspect the code."),
     ("section-03", "PRIVATE LABS", "Private Projects", "Active private builds and experiments tracked privately on GitHub."),
     ("section-04", "TECH STACK", "Languages & Git Activity", "Real language usage across all repositories and live yearly contributions."),
@@ -549,74 +550,77 @@ def render_about_bento(theme_key: str, user: str, profile: dict) -> None:
     gl_l = "0.14" if t["name"] == "dark" else "0.09"
     display_name = profile.get("name") or "Saicharan Bhuthkuri"
     tags = [
-        ("Full-Stack Dev", 94),
-        ("AI & ML", 68),
-        ("Embedded IoT", 94),
+        ("Web Development", 108),
         ("UI/UX Design", 88),
-        ("Open Source", 88),
-        ("Cloud & DevOps", 102),
+        ("Graphic Design", 98),
+        ("Branding", 72),
+        ("AI & ML", 66),
+        ("Content Creation", 108),
+        ("Freelancing", 84),
     ]
-    tx, ty = 28, 178
+    tx, ty = 28, 190
     tag_parts = []
     for label, w in tags:
         if tx + w > 448:
             tx = 28
-            ty += 30
+            ty += 29
         tag_parts.append(
-            f'  <rect x="{tx}" y="{ty}" width="{w}" height="23" rx="11.5" fill="{t["inner_cell"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1"/>'
+            f'  <rect x="{tx}" y="{ty}" width="{w}" height="22" rx="11" fill="{t["inner_cell"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1"/>'
         )
         tag_parts.append(
-            f'  <text x="{tx + w / 2:.1f}" y="{ty + 15}" text-anchor="middle" class="sk">{esc(label)}</text>'
+            f'  <text x="{tx + w / 2:.1f}" y="{ty + 14.5}" text-anchor="middle" class="sk">{esc(label)}</text>'
         )
-        tx += w + 8
+        tx += w + 7
 
     focus = [
-        (472, 1, "Web & Software", t["teal"], "code", "React, Next.js, Svelte,", "TypeScript, Node & PHP"),
-        (694, 1, "AI & ML Systems", t["purple"], "brain", "Python, RAG pipelines,", "ML detectors & agents"),
-        (472, 132, "UI/UX & Branding", t["pink"], "palette", "Figma, design systems,", "Tailwind & visual craft"),
-        (694, 132, "IoT & Cloud Ops", t["blue"], "cloud", "ESP32, hardware builds,", "Docker, Actions & Vercel"),
+        (472, 1, "Web Development", t["teal"], "code", "Fast, responsive & scalable", "sites for startups & brands"),
+        (694, 1, "Graphic & Branding", t["pink"], "palette", "Brand identities, logos &", "digital content creation"),
+        (472, 138, "UI/UX Design", t["purple"], "layout", "User-centered interfaces,", "Figma systems & clean craft"),
+        (694, 138, "AI & ML (B.Tech)", t["blue"], "brain", "Applying AI/ML foundations", "to real-world builds"),
     ]
     focus_parts = []
     for x, y, title, col, icon, d1, d2 in focus:
         focus_parts.append(
-            f'  {card_rect(t, x, y, 205, 118, 20, False)}\n'
+            f'  {card_rect(t, x, y, 205, 124, 20, False)}\n'
             f'  <rect x="{x + 18}" y="{y + 18}" width="36" height="36" rx="11" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-opacity="0.28" stroke-width="1"/>\n'
             f'  <g transform="translate({x + 27}, {y + 27})">{icon_svg(icon, col, 18)}</g>\n'
             f'  <text x="{x + 64}" y="{y + 41}" class="ct">{esc(title)}</text>\n'
-            f'  <text x="{x + 18}" y="{y + 78}" class="cb">{esc(d1)}</text>\n'
-            f'  <text x="{x + 18}" y="{y + 96}" class="cb">{esc(d2)}</text>'
+            f'  <text x="{x + 18}" y="{y + 82}" class="cb">{esc(d1)}</text>\n'
+            f'  <text x="{x + 18}" y="{y + 100}" class="cb">{esc(d2)}</text>'
         )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 254" width="900" height="254" fill="none">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 266" width="900" height="266" fill="none">
   <style>
     .eyebrow {{ font: 700 10px {FONT_HEAD}; fill: {t["purple_sec"]}; letter-spacing: 1.2px; }}
     .fname {{ font: 800 18.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.3px; }}
-    .frole {{ font: 600 11.5px {FONT_HEAD}; fill: {t["teal"]}; }}
-    .fmeta {{ font: 500 10.8px {FONT_BODY}; fill: {t["text_dim"]}; }}
-    .body {{ font: 400 12px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .frole {{ font: 600 11.2px {FONT_HEAD}; fill: {t["teal"]}; }}
+    .fmeta {{ font: 500 10.6px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .quote {{ font: 700 12.2px {FONT_HEAD}; fill: {t["text_main"]}; }}
+    .body {{ font: 400 11.8px {FONT_BODY}; fill: {t["text_muted"]}; }}
     .mono {{ font: 800 19px {FONT_HEAD}; fill: #ffffff; letter-spacing: -0.5px; }}
-    .sk {{ font: 600 10.2px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .ct {{ font: 700 13px {FONT_HEAD}; fill: {t["text_main"]}; }}
+    .sk {{ font: 600 10px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .ct {{ font: 700 12.6px {FONT_HEAD}; fill: {t["text_main"]}; }}
     .cb {{ font: 400 11px {FONT_BODY}; fill: {t["text_muted"]}; }}
   </style>
   <defs>
     <linearGradient id="ab-ring-{t["name"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["purple"]}"/></linearGradient>
     <radialGradient id="ab-gl-{t["name"]}" cx="0.12" cy="0.12" r="0.55"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{gl_l}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
   </defs>
-  {card_rect(t, 1, 1, 455, 249, 24, True)}
-  <rect x="2" y="2" width="453" height="247" rx="23" fill="url(#ab-gl-{t["name"]})"/>
-  <circle cx="58" cy="56" r="29" fill="url(#ab-ring-{t["name"]})"/>
-  <circle cx="58" cy="56" r="26" fill="{t["card_solid"]}"/>
-  <circle cx="58" cy="56" r="22.5" fill="url(#ab-ring-{t["name"]})" fill-opacity="0.92"/>
-  <text x="58" y="62.5" text-anchor="middle" class="mono">SB</text>
-  <text x="102" y="36" class="eyebrow">DEVELOPER PROFILE</text>
-  <text x="102" y="57" class="fname">{esc(trunc(display_name, 26))}</text>
-  <text x="102" y="75" class="frole">@{esc(user)}  •  Founder of SaiVortex</text>
-  <text x="102" y="91" class="fmeta">B.Tech AI &amp; ML (Trinity College)  •  Hyderabad, India</text>
-  <line x1="28" y1="104" x2="430" y2="104" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-  <text x="28" y="126" class="body">I build scalable web apps, practical AI/ML tools, and custom IoT</text>
-  <text x="28" y="144" class="body">hardware — turning ideas from raw sketches into shipped products</text>
-  <text x="28" y="162" class="body">under my personal repos and SaiVortex.</text>
+  {card_rect(t, 1, 1, 455, 261, 24, True)}
+  <rect x="2" y="2" width="453" height="259" rx="23" fill="url(#ab-gl-{t["name"]})"/>
+  <circle cx="58" cy="54" r="28" fill="url(#ab-ring-{t["name"]})"/>
+  <circle cx="58" cy="54" r="25" fill="{t["card_solid"]}"/>
+  <circle cx="58" cy="54" r="21.5" fill="url(#ab-ring-{t["name"]})" fill-opacity="0.92"/>
+  <text x="58" y="60.5" text-anchor="middle" class="mono">SB</text>
+  <text x="100" y="34" class="eyebrow">DEVELOPER &amp; DESIGNER  •  HE/HIM</text>
+  <text x="100" y="55" class="fname">{esc(trunc(display_name, 26))}</text>
+  <text x="100" y="72" class="frole">Web Dev  •  Graphic Designer  •  Freelancer</text>
+  <text x="100" y="88" class="fmeta">B.Tech AI &amp; ML  •  Founder @ SaiVortex</text>
+  <line x1="28" y1="100" x2="430" y2="100" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+  <text x="28" y="122" class="quote">&quot;Most websites look good—or work well. Very few do both.&quot;</text>
+  <text x="28" y="143" class="body">I combine clean development with thoughtful design to turn ideas</text>
+  <text x="28" y="160" class="body">into fast, scalable, and visually engaging digital products —</text>
+  <text x="28" y="177" class="body">while pursuing B.Tech in AI &amp; ML and building real projects.</text>
 {chr(10).join(tag_parts)}
 {chr(10).join(focus_parts)}
 </svg>"""
@@ -1003,12 +1007,12 @@ def render_cta_banner(theme_key: str, profile: dict) -> None:
     <rect x="1" y="1" width="898" height="170" fill="url(#cta-gl2-{t["name"]})"/>
     <rect x="429" y="18" width="42" height="42" rx="13" fill="{t["teal"]}" fill-opacity="0.13" stroke="{t["teal"]}" stroke-opacity="0.30" stroke-width="1"/>
     <g transform="translate(440, 29)">{icon_svg("sparkles", t["teal"], 20)}</g>
-    <text x="450" y="88" text-anchor="middle" class="ch">Let&#39;s Build Something Together</text>
-    <text x="450" y="109" text-anchor="middle" class="cd">Open to open-source collaboration, AI/ML experiments, and full-stack builds.</text>
-    <rect x="284" y="124" width="160" height="36" rx="18" fill="url(#cta-teal-{t["name"]})"/>
-    <text x="364" y="146.5" text-anchor="middle" class="bp">Email Me  →</text>
-    <rect x="456" y="124" width="160" height="36" rx="18" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
-    <text x="536" y="146.5" text-anchor="middle" class="bs">{esc(trunc(blog, 19))} ↗</text>
+    <text x="450" y="88" text-anchor="middle" class="ch">Open to Freelance, Ideas &amp; Internships</text>
+    <text x="450" y="109" text-anchor="middle" class="cd">Always excited to collaborate and build something meaningful together — let&#39;s connect.</text>
+    <rect x="276" y="124" width="168" height="36" rx="18" fill="url(#cta-teal-{t["name"]})"/>
+    <text x="360" y="146.5" text-anchor="middle" class="bp">Connect on LinkedIn ↗</text>
+    <rect x="456" y="124" width="168" height="36" rx="18" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
+    <text x="540" y="146.5" text-anchor="middle" class="bs">{esc(trunc(blog, 19))} ↗</text>
   </g>
   <rect x="1" y="1" width="898" height="170" rx="24" fill="none" stroke="{t["border_glow"]}" stroke-opacity="{t["border_glow_op"]}" stroke-width="1.2"/>
   <line x1="28" y1="1.6" x2="872" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.9"/>
@@ -1033,13 +1037,13 @@ def render_footer(theme_key: str, user: str, profile: dict, synced_at: str) -> N
   <rect x="1" y="1" width="898" height="98" rx="22" fill="{t["bg_alt"]}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <rect x="28" y="1" width="844" height="2" rx="1" fill="url(#ft-bar-{t["name"]})" fill-opacity="0.75"/>
   {emblem_svg("ft-em-" + t["name"], 28, 19, 0.21)}
-  <text x="84" y="38" class="fw">{esc(trunc(display_name, 26))}  <tspan fill="{t["text_dim"]}" font-weight="500">(@{esc(user)})</tspan></text>
-  <text x="84" y="55" class="fd">Full-Stack Developer  •  AI &amp; ML Undergraduate  •  Founder @ <tspan fill="url(#ft-sai-{t["name"]})" font-weight="700">SaiVortex</tspan></text>
+  <text x="84" y="38" class="fw">{esc(trunc(display_name, 26))}  <tspan fill="{t["text_dim"]}" font-weight="500">(He/Him • @{esc(user)})</tspan></text>
+  <text x="84" y="55" class="fd">Web Developer  •  Graphic Designer  •  Freelancer  •  Founder @ <tspan fill="url(#ft-sai-{t["name"]})" font-weight="700">SaiVortex</tspan></text>
   <text x="872" y="38" text-anchor="end" class="fc">Hyderabad, IN  •  saivortex.dev@gmail.com</text>
   <text x="872" y="55" text-anchor="end" class="fc">Auto-synced via GitHub Actions  •  {esc(synced_at)}</text>
   <line x1="28" y1="68" x2="872" y2="68" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
   <text x="28" y="85" class="fc">Innovate  •  Build  •  Design  •  Elevate</text>
-  <text x="872" y="85" text-anchor="end" class="fc">github.com/{esc(user)}</text>
+  <text x="872" y="85" text-anchor="end" class="fc">linkedin.com/in/saicharan-bhuthkuri</text>
 </svg>"""
     write_svg("footer", theme_key, svg)
 

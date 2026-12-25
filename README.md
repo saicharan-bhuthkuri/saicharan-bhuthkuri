@@ -46,9 +46,24 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/about-bento.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/about-bento-light.svg" />
-    <img src=".github/assets/about-bento.svg" width="100%" alt="Saicharan Bhuthkuri Developer Profile &amp; Focus Areas" />
+    <img src=".github/assets/about-bento.svg" width="100%" alt="Saicharan Bhuthkuri — Web Developer, Graphic Designer, Freelancer &amp; AI/ML Student" />
   </picture>
 </div>
+
+<details>
+  <summary><b>Read full bio</b></summary>
+  <br />
+
+  > *"Most websites look good—or work well. Very few do both."*
+
+  I'm **Saicharan Bhuthkuri** (He/Him), a **Web Developer**, **Graphic Designer**, **Freelancer**, and **Digital Creator** helping startups &amp; businesses turn ideas into high-performance websites by combining clean development with thoughtful design.
+
+  Currently pursuing a **B.Tech in Artificial Intelligence &amp; Machine Learning (AI &amp; ML)**, I'm building a strong technical foundation while applying what I learn to real projects. My work spans modern web development, UI/UX design, branding, graphic design, and digital content creation.
+
+  I enjoy turning ideas into products that are fast, user-friendly, and visually engaging — functional, scalable, and centered around real user needs. I believe the best digital products are created where technology, creativity, and user experience come together.
+
+  Always open to collaborating on **freelance projects, innovative ideas, internships**, and opportunities to create something impactful together. Let's connect on [LinkedIn](https://www.linkedin.com/in/saicharan-bhuthkuri/).
+</details>
 
 <br />
 
@@ -195,20 +210,20 @@
 <!-- Connect & Social Links -->
 <a id="connect"></a>
 <div align="center">
-  <a href="mailto:saivortex.dev@gmail.com">
+  <a href="https://www.linkedin.com/in/saicharan-bhuthkuri/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/cta-banner.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/cta-banner-light.svg" />
-      <img src=".github/assets/cta-banner.svg" width="100%" alt="Let's Build Something Together — Connect with Saicharan Bhuthkuri" />
+      <img src=".github/assets/cta-banner.svg" width="100%" alt="Open to Freelance, Ideas &amp; Internships — Connect on LinkedIn" />
     </picture>
   </a>
 </div>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/saicharan-bhuthkuri/"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/saicharan-bhuthkuri"><b>GitHub ↗</b></a> &nbsp;·&nbsp;
   <a href="https://saivortex.web.app"><b>SaiVortex ↗</b></a> &nbsp;·&nbsp;
   <a href="https://saicharan-portfolio-v-2.vercel.app"><b>Portfolio ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/company/saivortex/"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/charan.life"><b>Instagram ↗</b></a> &nbsp;·&nbsp;
   <a href="mailto:saivortex.dev@gmail.com"><b>saivortex.dev@gmail.com</b></a>
 </p>
