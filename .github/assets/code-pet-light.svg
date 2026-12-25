@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 368" width="900" height="368" fill="none">
+  <style>
+    .top { font: 700 10.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; letter-spacing: 1.4px; }
+    .bt { font: 700 10px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0d9488; letter-spacing: 0.9px; }
+    .pill { font: 600 10.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .big { font: 800 30px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; letter-spacing: -0.8px; }
+    .sub { font: 500 12.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .dim { font: 500 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+    .sl { font: 700 10px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; letter-spacing: 1.1px; }
+    .pet { animation: bob 3.2s ease-in-out infinite; }
+    .tw { animation: twinkle 3s ease-in-out infinite; }
+    .zzz { font: 700 13px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.95; } }
+  </style>
+  <defs>
+    <radialGradient id="psky-light" cx="0.5" cy="0.45" r="0.62">
+      <stop offset="0%" stop-color="#e6f7f5"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="ppur-light" cx="0.82" cy="0.22" r="0.48">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ptea-light" cx="0.18" cy="0.25" r="0.45">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pbody-light" cx="440" cy="154" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="58%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </radialGradient>
+    <linearGradient id="pgrad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="5" width="898" height="362" rx="24" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="1" y="1" width="898" height="362" rx="24" fill="#ffffff" fill-opacity="0.88" stroke="#14b8a6" stroke-opacity="0.38" stroke-width="1.2"/>
+  <line x1="25" y1="1.6" x2="875" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+
+  <!-- Ambient Sky Window -->
+  <rect x="18" y="18" width="864" height="266" rx="18" fill="url(#psky-light)" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
+  <rect x="18" y="18" width="864" height="266" rx="18" fill="url(#ptea-light)"/>
+  <rect x="18" y="18" width="864" height="266" rx="18" fill="url(#ppur-light)"/>
+
+  <!-- Subtle Floating Sparks -->
+  <circle cx="132" cy="78" r="2.2" fill="#14b8a6" class="tw"/>
+  <circle cx="242" cy="146" r="2.6" fill="#6d28d9" class="tw"/>
+  <circle cx="712" cy="82" r="2.2" fill="#0d9488" class="tw"/>
+  <circle cx="786" cy="154" r="2.4" fill="#7c3aed" class="tw"/>
+  <circle cx="192" cy="202" r="1.8" fill="#f59e0b" class="tw"/>
+  <circle cx="654" cy="204" r="2" fill="#3b82f6" class="tw"/>
+
+  <text x="38" y="46" class="top">SAIVORTEX TELEMETRY  •  @SAICHARAN-BHUTHKURI</text>
+  <rect x="698" y="30" width="166" height="24" rx="12" fill="#14b8a6" fill-opacity="0.14" stroke="#14b8a6" stroke-opacity="0.34" stroke-width="1"/>
+  <text x="781" y="45.5" text-anchor="middle" class="bt">STREAK 4/13 WEEKS</text>
+
+  <!-- Soft Hill Horizon -->
+  <path d="M18 240 Q450 206 882 240 L882 266 Q882 284 864 284 L36 284 Q18 284 18 266 Z" fill="#e2e8f0" fill-opacity="0.88"/>
+  <ellipse cx="450" cy="216" rx="58" ry="8" fill="#94a3b8" fill-opacity="0.24"/>
+
+  <!-- Animated SaiVortex Companion -->
+  <g transform="translate(0, -14)">
+  <g class="pet">
+    <circle cx="450" cy="170" r="66" fill="url(#pgrad-light)" fill-opacity="0.14" stroke="#14b8a6" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M432 118 Q420 90 406 82" stroke="#14b8a6" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="404" cy="80" r="6.5" fill="#0d9488"/>
+    <path d="M468 118 Q480 90 494 82" stroke="#7c3aed" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="496" cy="80" r="6.5" fill="#6d28d9"/>
+    <path d="M504 186 Q532 180 530 156" stroke="#0d9488" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="414" cy="132" rx="13" ry="18" transform="rotate(-14 414 132)" fill="#0d9488"/>
+    <ellipse cx="486" cy="132" rx="13" ry="18" transform="rotate(14 486 132)" fill="#6d28d9"/>
+    <ellipse cx="450" cy="172" rx="58" ry="50" fill="url(#pbody-light)"/>
+    <ellipse cx="450" cy="188" rx="38" ry="26" fill="#ccfbf1" fill-opacity="0.22"/>
+    <ellipse cx="429" cy="222" rx="12" ry="6.5" fill="#0f766e"/>
+    <ellipse cx="471" cy="222" rx="12" ry="6.5" fill="#0f766e"/>
+    <ellipse cx="418" cy="176" rx="7.5" ry="4" fill="#ec4899" fill-opacity="0.45"/>
+    <ellipse cx="482" cy="176" rx="7.5" ry="4" fill="#ec4899" fill-opacity="0.45"/>
+    <path d="M442 175 Q450 182 458 175" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="435" cy="162" r="8.5" fill="#ffffff"/><circle cx="437" cy="162" r="4.5" fill="#0f172a"/><circle cx="439" cy="160" r="1.6" fill="#ffffff"/>
+         <circle cx="465" cy="162" r="8.5" fill="#ffffff"/><circle cx="467" cy="162" r="4.5" fill="#0f172a"/><circle cx="469" cy="160" r="1.6" fill="#ffffff"/>
+  </g>
+  </g>
+
+  <rect x="62" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#E34F26" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="76" cy="248" r="3.8" fill="#E34F26"/>
+      <text x="120" y="252" text-anchor="middle" class="pill">HTML</text>
+  <rect x="174" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#1572B6" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="188" cy="248" r="3.8" fill="#1572B6"/>
+      <text x="232" y="252" text-anchor="middle" class="pill">CSS</text>
+  <rect x="286" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#F7DF1E" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="300" cy="248" r="3.8" fill="#F7DF1E"/>
+      <text x="344" y="252" text-anchor="middle" class="pill">JavaScript</text>
+  <rect x="398" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#3178C6" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="412" cy="248" r="3.8" fill="#3178C6"/>
+      <text x="456" y="252" text-anchor="middle" class="pill">TypeScript</text>
+  <rect x="510" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#3776AB" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="524" cy="248" r="3.8" fill="#3776AB"/>
+      <text x="568" y="252" text-anchor="middle" class="pill">Python</text>
+  <rect x="622" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="636" cy="248" r="3.8" fill="#38BDF8"/>
+      <text x="680" y="252" text-anchor="middle" class="pill">Batchfile</text>
+  <rect x="734" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#FF3E00" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="748" cy="248" r="3.8" fill="#FF3E00"/>
+      <text x="792" y="252" text-anchor="middle" class="pill">Svelte</text>
+
+  <!-- Bottom Telemetry Readout -->
+  <text x="34" y="328" class="big">1,133</text>
+  <text x="116" y="326" class="sub">contributions this year  •  active</text>
+  <text x="34" y="348" class="dim">43/53 active weeks  •  19 languages used</text>
+
+  <text x="582" y="308" class="sl">STREAK 4/13 WEEKS</text>
+  <rect x="582" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#0d9488" stroke-width="1"/>
+  <rect x="604" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#0d9488" stroke-width="1"/>
+  <rect x="626" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#0d9488" stroke-width="1"/>
+  <rect x="648" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#0d9488" stroke-width="1"/>
+  <rect x="670" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="692" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="714" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="736" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="758" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="780" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="802" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="824" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="846" y="316" width="17" height="14" rx="4" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="866" y="348" text-anchor="end" class="dim">Auto-synced via GitHub Actions</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" fill="none">
+  <style>
+    .tc-h { font: 700 14px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .tc-i { font: 500 11.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .tc-dim { font: 500 10.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+  </style>
+  <rect x="1" y="5" width="288" height="136" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="1" y="1" width="288" height="136" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="21" y1="1.6" x2="269" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="124" y="19" width="42" height="42" rx="12" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(135, 30)"><g transform="scale(0.8333)" fill="none" stroke="#14b8a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></g></g>
+  <text x="145" y="80" text-anchor="middle" class="tc-h">Frontend</text>
+  <text x="145" y="99" text-anchor="middle" class="tc-i">React  •  Next.js</text>
+  <text x="145" y="115" text-anchor="middle" class="tc-i">TypeScript  •  HTML5 &amp; CSS3</text>
+  <text x="145" y="129" text-anchor="middle" class="tc-dim">Redux / Zustand</text>
+<rect x="307" y="5" width="288" height="136" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="307" y="1" width="288" height="136" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="327" y1="1.6" x2="575" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="430" y="19" width="42" height="42" rx="12" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(441, 30)"><g transform="scale(0.8333)" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></g></g>
+  <text x="451" y="80" text-anchor="middle" class="tc-h">Backend</text>
+  <text x="451" y="99" text-anchor="middle" class="tc-i">Node.js  •  Express</text>
+  <text x="451" y="115" text-anchor="middle" class="tc-i">RESTful APIs  •  GraphQL</text>
+  <text x="451" y="129" text-anchor="middle" class="tc-dim">Websockets</text>
+<rect x="613" y="5" width="288" height="136" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="613" y="1" width="288" height="136" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="633" y1="1.6" x2="881" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="736" y="19" width="42" height="42" rx="12" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(747, 30)"><g transform="scale(0.8333)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></g></g>
+  <text x="757" y="80" text-anchor="middle" class="tc-h">Database</text>
+  <text x="757" y="99" text-anchor="middle" class="tc-i">PostgreSQL  •  MongoDB</text>
+  <text x="757" y="115" text-anchor="middle" class="tc-i">Redis  •  SQL Server</text>
+  <text x="757" y="129" text-anchor="middle" class="tc-dim">Prisma ORM</text>
+<rect x="1" y="157" width="288" height="136" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="1" y="153" width="288" height="136" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="21" y1="153.6" x2="269" y2="153.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="124" y="171" width="42" height="42" rx="12" fill="#6366f1" fill-opacity="0.12" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(135, 182)"><g transform="scale(0.8333)" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></g></g>
+  <text x="145" y="232" text-anchor="middle" class="tc-h">Cloud &amp; DevOps</text>
+  <text x="145" y="251" text-anchor="middle" class="tc-i">AWS  •  Azure  •  Vercel</text>
+  <text x="145" y="267" text-anchor="middle" class="tc-i">Docker  •  GitHub Actions</text>
+  <text x="145" y="281" text-anchor="middle" class="tc-dim">CI/CD Automation</text>
+<rect x="307" y="157" width="288" height="136" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="307" y="153" width="288" height="136" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="327" y1="153.6" x2="575" y2="153.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="430" y="171" width="42" height="42" rx="12" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(441, 182)"><g transform="scale(0.8333)" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></g></g>
+  <text x="451" y="232" text-anchor="middle" class="tc-h">AI &amp; ML</text>
+  <text x="451" y="251" text-anchor="middle" class="tc-i">Python  •  TensorFlow</text>
+  <text x="451" y="267" text-anchor="middle" class="tc-i">PyTorch  •  scikit-learn</text>
+  <text x="451" y="281" text-anchor="middle" class="tc-dim">OpenCV  •  RAG Agents</text>
+<rect x="613" y="157" width="288" height="136" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="613" y="153" width="288" height="136" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="633" y1="153.6" x2="881" y2="153.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="736" y="171" width="42" height="42" rx="12" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(747, 182)"><g transform="scale(0.8333)" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></g></g>
+  <text x="757" y="232" text-anchor="middle" class="tc-h">Tools</text>
+  <text x="757" y="251" text-anchor="middle" class="tc-i">Git &amp; GitHub  •  Figma</text>
+  <text x="757" y="267" text-anchor="middle" class="tc-i">Postman  •  VS Code</text>
+  <text x="757" y="281" text-anchor="middle" class="tc-dim">Bun / npm  •  Vite</text>
+</svg>

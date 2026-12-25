@@ -1,27 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 144" width="440" height="144" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160" fill="none">
   <style>
-    .name { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-    .desc { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-    .vis { font: 700 10px "Fira Code", Consolas, monospace; fill: #A855F7; letter-spacing: 0.8px; }
-    .meta { font: 600 11.5px "Fira Code", Consolas, monospace; fill: #E2E8F0; }
-    .star { font: 600 12px "Fira Code", Consolas, monospace; fill: #FACC15; }
-    .date { font: 500 11.5px "Fira Code", Consolas, monospace; fill: #94A3B8; }
+    .pname { font: 800 18px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.3px; }
+    .pdesc { font: 400 12.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
+    .pbadge { font: 700 9.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #a78bfa; letter-spacing: 0.9px; }
+    .pstar { font: 600 11.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #fbbf24; }
+    .plang { font: 600 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
+    .pdate { font: 500 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
   </style>
   <defs>
-    <linearGradient id="pbg0" x1="0" y1="0" x2="440" y2="144" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E293B" />
-    </linearGradient>
+    <radialGradient id="pc-gl-0-dark" cx="0.92" cy="0.14" r="0.62">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="1" y="1" width="438" height="142" rx="12" fill="url(#pbg0)" stroke="#334155" stroke-width="1.5" />
-  <rect x="1" y="16" width="4" height="112" rx="2" fill="#A855F7" />
-  <text x="22" y="38" class="name">trinity-hack</text>
-  <rect x="348" y="21" width="74" height="22" rx="6" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.45" />
-  <text x="385" y="36" text-anchor="middle" class="vis">PRIVATE</text>
-  <text x="22" y="68" class="desc">https://trinity-hack.web.app</text>
-  <line x1="22" y1="94" x2="418" y2="94" stroke="#334155" stroke-width="1" />
-  <circle cx="28" cy="118" r="4.5" fill="#3178C6" />
-  <text x="40" y="122" class="meta">TypeScript</text>
-  <text x="200" y="122" class="star">★ 0</text>
-  <text x="418" y="122" text-anchor="end" class="date">Dec 13, 2026</text>
+  
+  <rect x="1" y="1" width="438" height="154" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="23" y1="1.6" x2="417" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="2" y="2" width="436" height="152" rx="21" fill="url(#pc-gl-0-dark)"/>
+  <rect x="22" y="20" width="68" height="22" rx="11" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="56" y="34.5" text-anchor="middle" class="pbadge">PRIVATE</text>
+  <text x="416" y="35" text-anchor="end" class="pstar">★ 0</text>
+
+  <text x="22" y="72" class="pname">trinity-hack</text>
+  <text x="22" y="95" class="pdesc">https://trinity-hack.web.app</text>
+
+  <line x1="22" y1="114" x2="418" y2="114" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <circle cx="29" cy="134" r="4.5" fill="#3178C6"/>
+  <text x="41" y="138" class="plang">TypeScript</text>
+  <text x="418" y="138" text-anchor="end" class="pdate">Dec 13, 2026</text>
 </svg>

@@ -1,149 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 504" width="900" height="504" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 368" width="900" height="368" fill="none">
   <style>
-    .top-lbl { font: 600 12px "Fira Code", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.4px; }
-    .badge-txt { font: 700 11px "Fira Code", Consolas, monospace; fill: #4ADE80; letter-spacing: 0.8px; }
-    .pill { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #E2E8F0; }
-    .big-num { font: 800 30px Georgia, "Times New Roman", serif; font-style: italic; fill: #F8FAFC; }
-    .sub-txt { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-    .dim-txt { font: 500 12px "Fira Code", Consolas, monospace; fill: #64748B; }
-    .stk-lbl { font: 600 11px "Fira Code", Consolas, monospace; fill: #94A3B8; letter-spacing: 1.1px; }
-    .pet { animation: bob 3s ease-in-out infinite; }
-    .star { animation: twinkle 3.2s ease-in-out infinite; }
+    .top { font: 700 10.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; letter-spacing: 1.4px; }
+    .bt { font: 700 10px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #2dd4bf; letter-spacing: 0.9px; }
+    .pill { font: 600 10.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
+    .big { font: 800 30px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.8px; }
+    .sub { font: 500 12.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
+    .dim { font: 500 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
+    .sl { font: 700 10px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; letter-spacing: 1.1px; }
+    .pet { animation: bob 3.2s ease-in-out infinite; }
+    .tw { animation: twinkle 3s ease-in-out infinite; }
+    .zzz { font: 700 13px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
     @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.95; } }
   </style>
   <defs>
-    <linearGradient id="pet-outer" x1="0" y1="0" x2="900" y2="504" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="100%" stop-color="#0F172A" />
+    <radialGradient id="psky-dark" cx="0.5" cy="0.45" r="0.62">
+      <stop offset="0%" stop-color="#0c2330"/>
+      <stop offset="100%" stop-color="#040914"/>
+    </radialGradient>
+    <radialGradient id="ppur-dark" cx="0.82" cy="0.22" r="0.48">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ptea-dark" cx="0.18" cy="0.25" r="0.45">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pbody-dark" cx="440" cy="154" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="58%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </radialGradient>
+    <linearGradient id="pgrad-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
     </linearGradient>
-    <radialGradient id="pet-sky" cx="450" cy="180" r="420" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#132A3E" />
-      <stop offset="100%" stop-color="#070B12" />
-    </radialGradient>
-    <radialGradient id="pet-body" cx="440" cy="194" r="85" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818CF8" />
-      <stop offset="60%" stop-color="#4F46E5" />
-      <stop offset="100%" stop-color="#312E81" />
-    </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="898" height="502" rx="18" fill="url(#pet-outer)" stroke="#1E293B" stroke-width="1.5" />
-  <rect x="18" y="18" width="864" height="396" rx="14" fill="url(#pet-sky)" stroke="#1E293B" stroke-width="1" />
+  
+  <rect x="1" y="1" width="898" height="362" rx="24" fill="#111827" fill-opacity="0.72" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1.2"/>
+  <line x1="25" y1="1.6" x2="875" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
 
-  <!-- Ambient stars -->
-  <circle cx="140" cy="90" r="2" fill="#38BDF8" class="star" />
-  <circle cx="240" cy="145" r="2.5" fill="#FACC15" class="star" />
-  <circle cx="710" cy="95" r="2.2" fill="#4ADE80" class="star" />
-  <circle cx="770" cy="175" r="1.8" fill="#F472B6" class="star" />
-  <circle cx="185" cy="240" r="1.8" fill="#A855F7" class="star" />
-  <circle cx="660" cy="260" r="2.2" fill="#FACC15" class="star" />
-  <text x="40" y="50" class="top-lbl">CODE PET  •  @SAICHARAN-BHUTHKURI</text>
-  <rect x="706" y="32" width="154" height="24" rx="12" fill="#14532D" stroke="#4ADE80" stroke-opacity="0.45" />
-  <text x="783" y="48" text-anchor="middle" class="badge-txt">STREAK 4/13</text>
+  <!-- Ambient Sky Window -->
+  <rect x="18" y="18" width="864" height="266" rx="18" fill="url(#psky-dark)" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <rect x="18" y="18" width="864" height="266" rx="18" fill="url(#ptea-dark)"/>
+  <rect x="18" y="18" width="864" height="266" rx="18" fill="url(#ppur-dark)"/>
 
-  <!-- Ground horizon -->
-  <path d="M18 364 Q450 320 882 364 L882 400 Q882 414 868 414 L32 414 Q18 414 18 400 Z" fill="#0B1220" fill-opacity="0.85" />
-  <ellipse cx="450" cy="276" rx="68" ry="12" fill="#020617" fill-opacity="0.7" />
+  <!-- Subtle Floating Sparks -->
+  <circle cx="132" cy="78" r="2.2" fill="#14b8a6" class="tw"/>
+  <circle cx="242" cy="146" r="2.6" fill="#a78bfa" class="tw"/>
+  <circle cx="712" cy="82" r="2.2" fill="#2dd4bf" class="tw"/>
+  <circle cx="786" cy="154" r="2.4" fill="#7c3aed" class="tw"/>
+  <circle cx="192" cy="202" r="1.8" fill="#fbbf24" class="tw"/>
+  <circle cx="654" cy="204" r="2" fill="#3b82f6" class="tw"/>
 
-  <!-- Animated Pet -->
+  <text x="38" y="46" class="top">SAIVORTEX TELEMETRY  •  @SAICHARAN-BHUTHKURI</text>
+  <rect x="698" y="30" width="166" height="24" rx="12" fill="#14b8a6" fill-opacity="0.14" stroke="#14b8a6" stroke-opacity="0.34" stroke-width="1"/>
+  <text x="781" y="45.5" text-anchor="middle" class="bt">STREAK 4/13 WEEKS</text>
+
+  <!-- Soft Hill Horizon -->
+  <path d="M18 240 Q450 206 882 240 L882 266 Q882 284 864 284 L36 284 Q18 284 18 266 Z" fill="#070d19" fill-opacity="0.88"/>
+  <ellipse cx="450" cy="216" rx="58" ry="8" fill="#020617" fill-opacity="0.55"/>
+
+  <!-- Animated SaiVortex Companion -->
+  <g transform="translate(0, -14)">
   <g class="pet">
-    <circle cx="450" cy="212" r="70" fill="#6366F1" fill-opacity="0.16" stroke="#6366F1" stroke-opacity="0.22" stroke-width="1.5" />
-    <path d="M432 156 Q420 126 406 116" stroke="#4F46E5" stroke-width="4" stroke-linecap="round" />
-    <circle cx="404" cy="114" r="7" fill="#F97316" />
-    <path d="M468 156 Q480 126 494 116" stroke="#4F46E5" stroke-width="4" stroke-linecap="round" />
-    <circle cx="496" cy="114" r="7" fill="#EA580C" />
-    <path d="M506 226 Q536 220 534 196" stroke="#6366F1" stroke-width="11" stroke-linecap="round" />
-    <ellipse cx="412" cy="170" rx="14" ry="20" transform="rotate(-15 412 170)" fill="#6366F1" />
-    <ellipse cx="488" cy="170" rx="14" ry="20" transform="rotate(15 488 170)" fill="#6366F1" />
-    <ellipse cx="450" cy="214" rx="60" ry="54" fill="url(#pet-body)" />
-    <ellipse cx="450" cy="230" rx="40" ry="30" fill="#A5B4FC" fill-opacity="0.28" />
-    <ellipse cx="428" cy="268" rx="13" ry="7" fill="#312E81" />
-    <ellipse cx="472" cy="268" rx="13" ry="7" fill="#312E81" />
-    <ellipse cx="416" cy="219" rx="8" ry="4.5" fill="#F472B6" fill-opacity="0.6" />
-    <ellipse cx="484" cy="219" rx="8" ry="4.5" fill="#F472B6" fill-opacity="0.6" />
-    <path d="M442 218 Q450 226 458 218" stroke="#0F172A" stroke-width="3" stroke-linecap="round" />
-    <circle cx="435" cy="204" r="9" fill="#FFFFFF" /><circle cx="437" cy="204" r="5" fill="#0F172A" /><circle cx="439" cy="202" r="1.8" fill="#FFFFFF" />
-    <circle cx="465" cy="204" r="9" fill="#FFFFFF" /><circle cx="467" cy="204" r="5" fill="#0F172A" /><circle cx="469" cy="202" r="1.8" fill="#FFFFFF" />
+    <circle cx="450" cy="170" r="66" fill="url(#pgrad-dark)" fill-opacity="0.14" stroke="#14b8a6" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M432 118 Q420 90 406 82" stroke="#14b8a6" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="404" cy="80" r="6.5" fill="#2dd4bf"/>
+    <path d="M468 118 Q480 90 494 82" stroke="#7c3aed" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="496" cy="80" r="6.5" fill="#a78bfa"/>
+    <path d="M504 186 Q532 180 530 156" stroke="#0d9488" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="414" cy="132" rx="13" ry="18" transform="rotate(-14 414 132)" fill="#0d9488"/>
+    <ellipse cx="486" cy="132" rx="13" ry="18" transform="rotate(14 486 132)" fill="#6d28d9"/>
+    <ellipse cx="450" cy="172" rx="58" ry="50" fill="url(#pbody-dark)"/>
+    <ellipse cx="450" cy="188" rx="38" ry="26" fill="#ccfbf1" fill-opacity="0.22"/>
+    <ellipse cx="429" cy="222" rx="12" ry="6.5" fill="#0f766e"/>
+    <ellipse cx="471" cy="222" rx="12" ry="6.5" fill="#0f766e"/>
+    <ellipse cx="418" cy="176" rx="7.5" ry="4" fill="#ec4899" fill-opacity="0.45"/>
+    <ellipse cx="482" cy="176" rx="7.5" ry="4" fill="#ec4899" fill-opacity="0.45"/>
+    <path d="M442 175 Q450 182 458 175" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="435" cy="162" r="8.5" fill="#ffffff"/><circle cx="437" cy="162" r="4.5" fill="#0f172a"/><circle cx="439" cy="160" r="1.6" fill="#ffffff"/>
+         <circle cx="465" cy="162" r="8.5" fill="#ffffff"/><circle cx="467" cy="162" r="4.5" fill="#0f172a"/><circle cx="469" cy="160" r="1.6" fill="#ffffff"/>
+  </g>
   </g>
 
-  <!-- ALL Languages Used Across Public & Private Repos -->
-  <rect x="48" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#f1e05a" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="62" cy="316" r="4" fill="#f1e05a" />
-  <text x="108" y="320" text-anchor="middle" class="pill">JavaScript</text>
-  <rect x="164" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3178c6" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="178" cy="316" r="4" fill="#3178c6" />
-  <text x="224" y="320" text-anchor="middle" class="pill">TypeScript</text>
-  <rect x="280" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#4F5D95" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="294" cy="316" r="4" fill="#4F5D95" />
-  <text x="340" y="320" text-anchor="middle" class="pill">PHP</text>
-  <rect x="396" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#663399" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="316" r="4" fill="#663399" />
-  <text x="456" y="320" text-anchor="middle" class="pill">CSS</text>
-  <rect x="512" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#3572A5" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="316" r="4" fill="#3572A5" />
-  <text x="572" y="320" text-anchor="middle" class="pill">Python</text>
-  <rect x="628" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#e34c26" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="316" r="4" fill="#e34c26" />
-  <text x="688" y="320" text-anchor="middle" class="pill">HTML</text>
-  <rect x="744" y="304" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#ff3e00" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="758" cy="316" r="4" fill="#ff3e00" />
-  <text x="804" y="320" text-anchor="middle" class="pill">Svelte</text>
-  <rect x="48" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#c6538c" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="62" cy="348" r="4" fill="#c6538c" />
-  <text x="108" y="352" text-anchor="middle" class="pill">SCSS</text>
-  <rect x="164" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#239dad" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="178" cy="348" r="4" fill="#239dad" />
-  <text x="224" y="352" text-anchor="middle" class="pill">Typst</text>
-  <rect x="280" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#b07219" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="294" cy="348" r="4" fill="#b07219" />
-  <text x="340" y="352" text-anchor="middle" class="pill">Java</text>
-  <rect x="396" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#89e051" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="348" r="4" fill="#89e051" />
-  <text x="456" y="352" text-anchor="middle" class="pill">Shell</text>
-  <rect x="512" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#dea584" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="348" r="4" fill="#dea584" />
-  <text x="572" y="352" text-anchor="middle" class="pill">Rust</text>
-  <rect x="628" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#555555" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="348" r="4" fill="#555555" />
-  <text x="688" y="352" text-anchor="middle" class="pill">C</text>
-  <rect x="744" y="336" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#012456" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="758" cy="348" r="4" fill="#012456" />
-  <text x="804" y="352" text-anchor="middle" class="pill">PowerShell</text>
-  <rect x="164" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#C1F12E" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="178" cy="380" r="4" fill="#C1F12E" />
-  <text x="224" y="384" text-anchor="middle" class="pill">Batchfile</text>
-  <rect x="280" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#000080" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="294" cy="380" r="4" fill="#000080" />
-  <text x="340" y="384" text-anchor="middle" class="pill">Lua</text>
-  <rect x="396" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#878787" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="410" cy="380" r="4" fill="#878787" />
-  <text x="456" y="384" text-anchor="middle" class="pill">Hack</text>
-  <rect x="512" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#384d54" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="526" cy="380" r="4" fill="#384d54" />
-  <text x="572" y="384" text-anchor="middle" class="pill">Dockerfile</text>
-  <rect x="628" y="368" width="108" height="24" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#f34b7d" stroke-opacity="0.75" stroke-width="1.2" />
-  <circle cx="642" cy="380" r="4" fill="#f34b7d" />
-  <text x="688" y="384" text-anchor="middle" class="pill">C++</text>
+  <rect x="62" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#E34F26" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="76" cy="248" r="3.8" fill="#E34F26"/>
+      <text x="120" y="252" text-anchor="middle" class="pill">HTML</text>
+  <rect x="174" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#1572B6" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="188" cy="248" r="3.8" fill="#1572B6"/>
+      <text x="232" y="252" text-anchor="middle" class="pill">CSS</text>
+  <rect x="286" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#F7DF1E" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="300" cy="248" r="3.8" fill="#F7DF1E"/>
+      <text x="344" y="252" text-anchor="middle" class="pill">JavaScript</text>
+  <rect x="398" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#3178C6" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="412" cy="248" r="3.8" fill="#3178C6"/>
+      <text x="456" y="252" text-anchor="middle" class="pill">TypeScript</text>
+  <rect x="510" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#3776AB" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="524" cy="248" r="3.8" fill="#3776AB"/>
+      <text x="568" y="252" text-anchor="middle" class="pill">Python</text>
+  <rect x="622" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="636" cy="248" r="3.8" fill="#38BDF8"/>
+      <text x="680" y="252" text-anchor="middle" class="pill">Batchfile</text>
+  <rect x="734" y="236" width="104" height="24" rx="12" fill="#111827" fill-opacity="0.88" stroke="#FF3E00" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="748" cy="248" r="3.8" fill="#FF3E00"/>
+      <text x="792" y="252" text-anchor="middle" class="pill">Svelte</text>
 
-  <!-- Bottom Telemetry -->
-  <text x="34" y="442" class="big-num">1,135</text>
-  <text x="128" y="441" class="sub-txt">contributions this year • adult</text>
-  <text x="34" y="466" class="dim-txt">43/53 active weeks • 19 languages used</text>
+  <!-- Bottom Telemetry Readout -->
+  <text x="34" y="328" class="big">1,133</text>
+  <text x="116" y="326" class="sub">contributions this year  •  active</text>
+  <text x="34" y="348" class="dim">43/53 active weeks  •  19 languages used</text>
 
-  <text x="584" y="428" class="stk-lbl">STREAK 4/13 WEEKS</text>
-  <rect x="584" y="438" width="18" height="14" rx="3.5" fill="#6366F1" stroke="#818CF8" stroke-width="1" />
-  <rect x="606" y="438" width="18" height="14" rx="3.5" fill="#6366F1" stroke="#818CF8" stroke-width="1" />
-  <rect x="628" y="438" width="18" height="14" rx="3.5" fill="#6366F1" stroke="#818CF8" stroke-width="1" />
-  <rect x="650" y="438" width="18" height="14" rx="3.5" fill="#6366F1" stroke="#818CF8" stroke-width="1" />
-  <rect x="672" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="694" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="716" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="738" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="760" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="782" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="804" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="826" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <rect x="848" y="438" width="18" height="14" rx="3.5" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <text x="866" y="468" text-anchor="end" class="dim-txt">github-actions • live</text>
+  <text x="582" y="308" class="sl">STREAK 4/13 WEEKS</text>
+  <rect x="582" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#2dd4bf" stroke-width="1"/>
+  <rect x="604" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#2dd4bf" stroke-width="1"/>
+  <rect x="626" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#2dd4bf" stroke-width="1"/>
+  <rect x="648" y="316" width="17" height="14" rx="4" fill="#14b8a6" stroke="#2dd4bf" stroke-width="1"/>
+  <rect x="670" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="692" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="714" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="736" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="758" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="780" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="802" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="824" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <rect x="846" y="316" width="17" height="14" rx="4" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="866" y="348" text-anchor="end" class="dim">Auto-synced via GitHub Actions</text>
 </svg>
