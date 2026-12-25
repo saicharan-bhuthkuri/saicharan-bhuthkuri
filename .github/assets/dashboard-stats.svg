@@ -4,25 +4,13 @@
     .kv { font: 800 22px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
     .ks { font: 500 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
   </style>
-  
   <rect x="1" y="1" width="898" height="114" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="23" y1="1.6" x2="877" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
-  <text x="28" y="34" class="kl">TOTAL REPOS</text>
-  <text x="28" y="66" class="kv">77</text>
-  <text x="28" y="88" class="ks">56 public • 21 private</text>
+  <text x="28" y="34" class="kl">TOTAL REPOS</text><text x="28" y="66" class="kv">30</text><text x="28" y="88" class="ks">27 public • 3 private</text>
   <line x1="226" y1="22" x2="226" y2="96" stroke="#ffffff" stroke-opacity="0.09"/>
-
-  <text x="252" y="34" class="kl">VISIBILITY SPLIT</text>
-  <text x="252" y="66" class="kv">73% / 27%</text>
-  <text x="252" y="88" class="ks">public vs private</text>
+  <text x="252" y="34" class="kl">VISIBILITY SPLIT</text><text x="252" y="66" class="kv">90% / 10%</text><text x="252" y="88" class="ks">public vs private</text>
   <line x1="450" y1="22" x2="450" y2="96" stroke="#ffffff" stroke-opacity="0.09"/>
-
-  <text x="476" y="34" class="kl">TOTAL STARS</text>
-  <text x="476" y="66" class="kv" style="fill:#fbbf24">★ 13</text>
-  <text x="476" y="88" class="ks">across all repos</text>
+  <text x="476" y="34" class="kl">TOTAL STARS</text><text x="476" y="66" class="kv" style="fill:#fbbf24">★ 0</text><text x="476" y="88" class="ks">across all repos</text>
   <line x1="674" y1="22" x2="674" y2="96" stroke="#ffffff" stroke-opacity="0.09"/>
-
-  <text x="700" y="34" class="kl">TOP LANGUAGE</text>
-  <text x="700" y="66" class="kv" style="fill:#14b8a6">HTML</text>
-  <text x="700" y="88" class="ks">54 repositories</text>
+  <text x="700" y="34" class="kl">TOP LANGUAGE</text><text x="700" y="66" class="kv" style="fill:#14b8a6">JavaScript</text><text x="700" y="88" class="ks">16 repositories</text>
 </svg>

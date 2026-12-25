@@ -4,32 +4,13 @@
     .sd { font: 400 12px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
   </style>
   <defs>
-  <radialGradient id="sv-gl-0-dark" cx="0.16" cy="0.2" r="0.65">
-    <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="sv-gl-1-dark" cx="0.16" cy="0.2" r="0.65">
-    <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="sv-gl-2-dark" cx="0.16" cy="0.2" r="0.65">
-    <stop offset="0%" stop-color="#ec4899" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="sv-gl-3-dark" cx="0.16" cy="0.2" r="0.65">
-    <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="sv-gl-4-dark" cx="0.16" cy="0.2" r="0.65">
-    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="sv-gl-5-dark" cx="0.16" cy="0.2" r="0.65">
-    <stop offset="0%" stop-color="#6366f1" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
-  </radialGradient>
+    <radialGradient id="sv-gl-0-dark" cx="0.16" cy="0.2" r="0.65"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.16"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sv-gl-1-dark" cx="0.16" cy="0.2" r="0.65"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.16"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sv-gl-2-dark" cx="0.16" cy="0.2" r="0.65"><stop offset="0%" stop-color="#ec4899" stop-opacity="0.16"/><stop offset="100%" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sv-gl-3-dark" cx="0.16" cy="0.2" r="0.65"><stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sv-gl-4-dark" cx="0.16" cy="0.2" r="0.65"><stop offset="0%" stop-color="#3b82f6" stop-opacity="0.16"/><stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sv-gl-5-dark" cx="0.16" cy="0.2" r="0.65"><stop offset="0%" stop-color="#6366f1" stop-opacity="0.16"/><stop offset="100%" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
   </defs>
-  
   <rect x="1" y="1" width="288" height="128" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="23" y1="1.6" x2="267" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="2" y="2" width="286" height="126" rx="21" fill="url(#sv-gl-0-dark)"/>
@@ -38,7 +19,6 @@
   <text x="77" y="48" class="st">Software Development</text>
   <text x="23" y="89" class="sd">High-performance web, mobile &amp;</text>
   <text x="23" y="107" class="sd">enterprise software architectures.</text>
-
   <rect x="307" y="1" width="288" height="128" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="329" y1="1.6" x2="573" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="308" y="2" width="286" height="126" rx="21" fill="url(#sv-gl-1-dark)"/>
@@ -47,7 +27,6 @@
   <text x="383" y="48" class="st">Hardware Solutions</text>
   <text x="329" y="89" class="sd">Embedded systems, IoT projects,</text>
   <text x="329" y="107" class="sd">ESP32 firmware &amp; custom PCBs.</text>
-
   <rect x="613" y="1" width="288" height="128" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="635" y1="1.6" x2="879" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="614" y="2" width="286" height="126" rx="21" fill="url(#sv-gl-2-dark)"/>
@@ -56,7 +35,6 @@
   <text x="689" y="48" class="st">Graphic Designing</text>
   <text x="635" y="89" class="sd">Brand identity, logos &amp; UI/UX</text>
   <text x="635" y="107" class="sd">design systems built to scale.</text>
-
   <rect x="1" y="145" width="288" height="128" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="23" y1="145.6" x2="267" y2="145.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="2" y="146" width="286" height="126" rx="21" fill="url(#sv-gl-3-dark)"/>
@@ -65,7 +43,6 @@
   <text x="77" y="192" class="st">AI &amp; Machine Learning</text>
   <text x="23" y="233" class="sd">Predictive analytics, RAG agents</text>
   <text x="23" y="251" class="sd">&amp; intelligent automation flows.</text>
-
   <rect x="307" y="145" width="288" height="128" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="329" y1="145.6" x2="573" y2="145.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="308" y="146" width="286" height="126" rx="21" fill="url(#sv-gl-4-dark)"/>
@@ -74,7 +51,6 @@
   <text x="383" y="192" class="st">Web Development</text>
   <text x="329" y="233" class="sd">Responsive, SEO-tuned websites,</text>
   <text x="329" y="251" class="sd">storefronts &amp; modern web apps.</text>
-
   <rect x="613" y="145" width="288" height="128" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="635" y1="145.6" x2="879" y2="145.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="614" y="146" width="286" height="126" rx="21" fill="url(#sv-gl-5-dark)"/>

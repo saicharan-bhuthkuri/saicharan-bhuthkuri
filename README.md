@@ -84,34 +84,40 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-1.svg" />
         <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-1-light.svg" />
-        <img src=".github/assets/project-1.svg" width="100%" alt="trinity-hack" />
+        <img src=".github/assets/project-1.svg" width="100%" alt="RiddleNote" />
       </picture>
+      </a>
     </td>
     <td width="50%" align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-2.svg" />
         <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-2-light.svg" />
-        <img src=".github/assets/project-2.svg" width="100%" alt="cadence" />
+        <img src=".github/assets/project-2.svg" width="100%" alt="riddlenote-labs" />
       </picture>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-3.svg" />
         <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-3-light.svg" />
-        <img src=".github/assets/project-3.svg" width="100%" alt="Brain_Storm" />
+        <img src=".github/assets/project-3.svg" width="100%" alt="DMA-Mini-Project" />
       </picture>
+      </a>
     </td>
     <td width="50%" align="center">
+      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-4.svg" />
         <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-4-light.svg" />
-        <img src=".github/assets/project-4.svg" width="100%" alt="Google-Calendar-MCP-Server" />
+        <img src=".github/assets/project-4.svg" width="100%" alt="LightPhishAI" />
       </picture>
+      </a>
     </td>
   </tr>
 </table>
@@ -177,13 +183,13 @@
 
 <!-- REPO_LIST:START -->
 <details>
-  <summary><b>🌐 Public Repositories (56)</b></summary>
+  <summary><b>🌐 Public Repositories (27)</b></summary>
   <br />
   <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-light.svg" />
-      <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (56)" />
+      <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (27)" />
     </picture>
   </a>
 </details>
@@ -191,12 +197,12 @@
 <br />
 
 <details>
-  <summary><b>🔐 Private Repositories (21)</b></summary>
+  <summary><b>🔐 Private Repositories (3)</b></summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/private-repos.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/private-repos-light.svg" />
-    <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (21)" />
+    <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (3)" />
   </picture>
 </details>
 <!-- REPO_LIST:END -->
