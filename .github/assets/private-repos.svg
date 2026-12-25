@@ -18,7 +18,6 @@
     <text x="587" y="28" text-anchor="middle" class="th">LANGUAGE</text>
     <text x="726" y="28" text-anchor="middle" class="th">STARS</text>
     <text x="830" y="28" text-anchor="middle" class="th">LAST ACTIVE</text>
-    
     <line x1="20" y1="84" x2="880" y2="84" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9"/>
     <text x="24" y="70" class="rn">🔒 riddlenote-labs</text>
     <rect x="520" y="54" width="134" height="22" rx="11" fill="#111827" fill-opacity="0.85" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
@@ -26,7 +25,7 @@
     <text x="593" y="69" text-anchor="middle" class="rl">Code</text>
     <text x="726" y="70" text-anchor="middle" class="rs">★ 0</text>
     <text x="830" y="70" text-anchor="middle" class="rt">Dec 25, 2026</text>
-<rect x="4" y="84" width="892" height="38" fill="#111827" fill-opacity="0.52"/>
+    <rect x="4" y="84" width="892" height="38" fill="#111827" fill-opacity="0.52"/>
     <line x1="20" y1="122" x2="880" y2="122" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9"/>
     <text x="24" y="108" class="rn">🔒 Brain_Storm</text>
     <rect x="520" y="92" width="134" height="22" rx="11" fill="#111827" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
@@ -34,8 +33,6 @@
     <text x="593" y="107" text-anchor="middle" class="rl">Python</text>
     <text x="726" y="108" text-anchor="middle" class="rs">★ 0</text>
     <text x="830" y="108" text-anchor="middle" class="rt">Dec 18, 2026</text>
-
-    
     <text x="24" y="146" class="rn">🔒 JNTUH-Result-Incident-Story</text>
     <rect x="520" y="130" width="134" height="22" rx="11" fill="#111827" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
     <circle cx="534" cy="141" r="3.5" fill="#3572A5"/>

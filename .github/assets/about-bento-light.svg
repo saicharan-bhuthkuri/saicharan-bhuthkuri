@@ -31,17 +31,17 @@
   <text x="28" y="144" class="body">hardware — turning ideas from raw sketches into shipped products</text>
   <text x="28" y="162" class="body">under my personal repos and SaiVortex.</text>
   <rect x="28" y="178" width="94" height="23" rx="11.5" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="75" y="193" text-anchor="middle" class="sk">Full-Stack Dev</text>
+  <text x="75.0" y="193" text-anchor="middle" class="sk">Full-Stack Dev</text>
   <rect x="130" y="178" width="68" height="23" rx="11.5" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="164" y="193" text-anchor="middle" class="sk">AI &amp; ML</text>
+  <text x="164.0" y="193" text-anchor="middle" class="sk">AI &amp; ML</text>
   <rect x="206" y="178" width="94" height="23" rx="11.5" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="253" y="193" text-anchor="middle" class="sk">Embedded IoT</text>
+  <text x="253.0" y="193" text-anchor="middle" class="sk">Embedded IoT</text>
   <rect x="308" y="178" width="88" height="23" rx="11.5" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="352" y="193" text-anchor="middle" class="sk">UI/UX Design</text>
+  <text x="352.0" y="193" text-anchor="middle" class="sk">UI/UX Design</text>
   <rect x="28" y="208" width="88" height="23" rx="11.5" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="72" y="223" text-anchor="middle" class="sk">Open Source</text>
+  <text x="72.0" y="223" text-anchor="middle" class="sk">Open Source</text>
   <rect x="124" y="208" width="102" height="23" rx="11.5" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="175" y="223" text-anchor="middle" class="sk">Cloud &amp; DevOps</text>
+  <text x="175.0" y="223" text-anchor="middle" class="sk">Cloud &amp; DevOps</text>
   <rect x="472" y="5" width="205" height="118" rx="20" fill="#0f172a" fill-opacity="0.045"/>
   <rect x="472" y="1" width="205" height="118" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="492" y1="1.6" x2="657" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
