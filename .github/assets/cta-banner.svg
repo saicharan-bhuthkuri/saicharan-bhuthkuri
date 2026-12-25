@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" fill="none">
   <style>
     .ch { font: 800 23px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.4px; }
-    .cd { font: 400 12.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
+    .cd { font: 400 12.8px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
     .bp { font: 700 12.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
     .bs { font: 600 12.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
   </style>

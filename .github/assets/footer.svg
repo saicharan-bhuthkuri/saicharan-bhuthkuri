@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" fill="none">
   <style>
     .fw { font: 800 13.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 0.6px; fill: #f9fafb; }
-    .fd { font: 400 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
-    .fc { font: 500 10.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
+    .fd { font: 400 11.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
+    .fc { font: 500 10.8px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
   </style>
   <defs>
     <linearGradient id="ft-sai-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#14b8a6"/></linearGradient>
@@ -40,7 +40,7 @@
   <text x="84" y="38" class="fw">Saicharan Bhuthkuri  <tspan fill="#6b7280" font-weight="500">(He/Him • @saicharan-bhuthkuri)</tspan></text>
   <text x="84" y="55" class="fd">Web Developer  •  Graphic Designer  •  Freelancer  •  Founder @ <tspan fill="url(#ft-sai-dark)" font-weight="700">SaiVortex</tspan></text>
   <text x="872" y="38" text-anchor="end" class="fc">Hyderabad, IN  •  saivortex.dev@gmail.com</text>
-  <text x="872" y="55" text-anchor="end" class="fc">Auto-synced via GitHub Actions  •  Dec 25, 2026 14:08 UTC</text>
+  <text x="872" y="55" text-anchor="end" class="fc">Auto-synced via GitHub Actions  •  Dec 25, 2026 14:13 UTC</text>
   <line x1="28" y1="68" x2="872" y2="68" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
   <text x="28" y="85" class="fc">Innovate  •  Build  •  Design  •  Elevate</text>
   <text x="872" y="85" text-anchor="end" class="fc">linkedin.com/in/saicharan-bhuthkuri</text>
