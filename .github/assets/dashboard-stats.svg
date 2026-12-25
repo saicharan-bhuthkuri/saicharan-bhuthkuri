@@ -8,11 +8,11 @@
   <rect x="1" y="1" width="898" height="146" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
   <rect x="16" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="32" y="34" class="k-lbl">TOTAL REPOS</text>
-  <text x="32" y="64" class="k-val">28</text>
-  <text x="32" y="79" class="k-sub">26 pub • 2 priv</text>
+  <text x="32" y="64" class="k-val">30</text>
+  <text x="32" y="79" class="k-sub">27 pub • 3 priv</text>
   <rect x="236" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="252" y="34" class="k-lbl">VISIBILITY SPLIT</text>
-  <text x="252" y="64" class="k-val">93% / 7%</text>
+  <text x="252" y="64" class="k-val">90% / 10%</text>
   <text x="252" y="79" class="k-sub">public vs private</text>
   <rect x="456" y="14" width="206" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="472" y="34" class="k-lbl">TOTAL STARS</text>
@@ -20,22 +20,22 @@
   <text x="472" y="79" class="k-sub">across all repos</text>
   <rect x="676" y="14" width="208" height="72" rx="9" fill="#1E293B" stroke="#334155" stroke-width="1" />
   <text x="692" y="34" class="k-lbl">TOP LANGUAGE</text>
-  <text x="692" y="64" class="k-val" style="fill:#38BDF8">PHP</text>
-  <text x="692" y="79" class="k-sub">4 repositories</text>
+  <text x="692" y="64" class="k-val" style="fill:#38BDF8">JavaScript</text>
+  <text x="692" y="79" class="k-sub">16 repositories</text>
   <rect x="24" y="102" width="852" height="8" rx="4" fill="#1E293B" />
-  <rect x="24" y="102" width="215" height="8" rx="3" fill="#4F5D95" />
-  <rect x="241" y="102" width="210" height="8" rx="3" fill="#3178c6" />
-  <rect x="453" y="102" width="97" height="8" rx="3" fill="#e34c26" />
-  <rect x="552" y="102" width="92" height="8" rx="3" fill="#663399" />
-  <rect x="646" y="102" width="59" height="8" rx="3" fill="#DA5B0B" />
-  <circle cx="24" cy="126" r="4" fill="#4F5D95" />
-  <text x="34" y="130" class="leg">PHP 25%</text>
+  <rect x="24" y="102" width="336" height="8" rx="3" fill="#f1e05a" />
+  <rect x="362" y="102" width="141" height="8" rx="3" fill="#3178c6" />
+  <rect x="505" y="102" width="109" height="8" rx="3" fill="#4F5D95" />
+  <rect x="616" y="102" width="56" height="8" rx="3" fill="#663399" />
+  <rect x="674" y="102" width="56" height="8" rx="3" fill="#ff3e00" />
+  <circle cx="24" cy="126" r="4" fill="#f1e05a" />
+  <text x="34" y="130" class="leg">JavaScript 39%</text>
   <circle cx="189" cy="126" r="4" fill="#3178c6" />
-  <text x="199" y="130" class="leg">TypeScript 25%</text>
-  <circle cx="354" cy="126" r="4" fill="#e34c26" />
-  <text x="364" y="130" class="leg">HTML 11%</text>
+  <text x="199" y="130" class="leg">TypeScript 17%</text>
+  <circle cx="354" cy="126" r="4" fill="#4F5D95" />
+  <text x="364" y="130" class="leg">PHP 13%</text>
   <circle cx="519" cy="126" r="4" fill="#663399" />
-  <text x="529" y="130" class="leg">CSS 11%</text>
-  <circle cx="684" cy="126" r="4" fill="#DA5B0B" />
-  <text x="694" y="130" class="leg">Jupyter Not… 7%</text>
+  <text x="529" y="130" class="leg">CSS 7%</text>
+  <circle cx="684" cy="126" r="4" fill="#ff3e00" />
+  <text x="694" y="130" class="leg">Svelte 7%</text>
 </svg>

@@ -20,8 +20,8 @@
 <!-- AUTO-UPDATED LIVE REPO & STAR COUNTS -->
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repos-26-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Private%20Repos-2-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/Public%20Repos-27-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Private%20Repos-3-0F172A?style=for-the-badge&logo=git&logoColor=A855F7" />
   <img src="https://img.shields.io/badge/Total%20Stars-0-0F172A?style=for-the-badge&logo=starship&logoColor=FACC15" />
 </p>
 <!-- STATS:END -->
@@ -65,18 +65,18 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project"><img src=".github/assets/project-1.svg" width="100%" alt="DMA-Mini-Project" /></a>
+      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote"><img src=".github/assets/project-1.svg" width="100%" alt="RiddleNote" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI"><img src=".github/assets/project-2.svg" width="100%" alt="LightPhishAI" /></a>
+      <img src=".github/assets/project-2.svg" width="100%" alt="riddlenote-labs" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/MedPhishGuard"><img src=".github/assets/project-3.svg" width="100%" alt="MedPhishGuard" /></a>
+      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project"><img src=".github/assets/project-3.svg" width="100%" alt="DMA-Mini-Project" /></a>
     </td>
     <td width="50%" align="center">
-      <img src=".github/assets/project-4.svg" width="100%" alt="Brain_Storm" />
+      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI"><img src=".github/assets/project-4.svg" width="100%" alt="LightPhishAI" /></a>
     </td>
   </tr>
 </table>
@@ -89,19 +89,19 @@
 <!-- AUTO-UPDATED PUBLIC & PRIVATE REPO TABLES -->
 <!-- REPO_LIST:START -->
 <details open>
-  <summary><b>🌐 Public Repositories (26)</b></summary>
+  <summary><b>🌐 Public Repositories (27)</b></summary>
   <br />
   <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
-    <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (26)" />
+    <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (27)" />
   </a>
 </details>
 
 <br />
 
 <details>
-  <summary><b>🔐 Private Repositories (2)</b></summary>
+  <summary><b>🔐 Private Repositories (3)</b></summary>
   <br />
-  <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (2)" />
+  <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (3)" />
 </details>
 <!-- REPO_LIST:END -->
 
@@ -111,17 +111,17 @@
 
 <!-- TECH_STACK:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML%20%2817%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS%20%2816%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript%20%2815%29-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML%20%2818%29-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS%20%2817%29-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript%20%2816%29-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python%20%288%29-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript%20%287%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/TypeScript%20%288%29-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Batchfile%20%285%29-0F172A?style=for-the-badge&logo=batchfile&logoColor=38BDF8" alt="Batchfile" />
   <img src="https://img.shields.io/badge/PHP%20%284%29-0F172A?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
   <img src="https://img.shields.io/badge/PowerShell%20%284%29-0F172A?style=for-the-badge&logo=powershell&logoColor=38BDF8" alt="PowerShell" />
   <img src="https://img.shields.io/badge/Typst%20%284%29-0F172A?style=for-the-badge&logo=typst&logoColor=239DAD" alt="Typst" />
+  <img src="https://img.shields.io/badge/Svelte%20%283%29-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
   <img src="https://img.shields.io/badge/C%20%282%29-0F172A?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
-  <img src="https://img.shields.io/badge/Svelte%20%282%29-0F172A?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
   <img src="https://img.shields.io/badge/Java%20%282%29-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
   <img src="https://img.shields.io/badge/TeX%20%282%29-0F172A?style=for-the-badge&logo=tex&logoColor=38BDF8" alt="TeX" />
   <img src="https://img.shields.io/badge/SCSS%20%281%29-0F172A?style=for-the-badge&logo=scss&logoColor=38BDF8" alt="SCSS" />
@@ -130,6 +130,8 @@
   <img src="https://img.shields.io/badge/Hack%20%281%29-0F172A?style=for-the-badge&logo=hack&logoColor=38BDF8" alt="Hack" />
   <img src="https://img.shields.io/badge/Dockerfile%20%281%29-0F172A?style=for-the-badge&logo=dockerfile&logoColor=38BDF8" alt="Dockerfile" />
   <img src="https://img.shields.io/badge/Jupyter%20Notebook%20%281%29-0F172A?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/Rust%20%281%29-0F172A?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin%20%281%29-0F172A?style=for-the-badge&logo=kotlin&logoColor=38BDF8" alt="Kotlin" />
 </p>
 <!-- TECH_STACK:END -->
 
