@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 34" width="110" height="34" fill="none">
+  <style>.lbl { font: 600 11.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; letter-spacing: 0.1px; }</style>
+  <rect x="0.75" y="0.75" width="108.5" height="32.5" rx="17" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.32" stroke-width="1.1"/>
+  <rect x="1.5" y="1.5" width="107" height="31" rx="16" fill="#ec4899" fill-opacity="0.05"/>
+  <g transform="translate(13, 9.5)"><g transform="scale(0.625)" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></g></g>
+  <text x="35" y="21" class="lbl">Instagram</text>
+</svg>

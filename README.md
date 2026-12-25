@@ -1,34 +1,34 @@
 <!-- Profile Navigation Bar -->
 <!-- HEADER_LINKS:START -->
 <p align="center">
-  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
-  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;
-  <a href="#archive"><b>Archive</b></a> &nbsp;·&nbsp;
-  <a href="#stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;
-  <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp;
-  <a href="https://saivortex.web.app"><b>saivortex.web.app ↗</b></a>
+  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-about.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-about-light.svg" /><img src=".github/assets/nav-about.svg" height="30" alt="About" /></picture></a>&nbsp;
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-projects.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-projects-light.svg" /><img src=".github/assets/nav-projects.svg" height="30" alt="Projects" /></picture></a>&nbsp;
+  <a href="#archive"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-archive.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-archive-light.svg" /><img src=".github/assets/nav-archive.svg" height="30" alt="Archive" /></picture></a>&nbsp;
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-stack.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-stack-light.svg" /><img src=".github/assets/nav-stack.svg" height="30" alt="Tech Stack" /></picture></a>&nbsp;
+  <a href="#connect"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-connect.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-connect-light.svg" /><img src=".github/assets/nav-connect.svg" height="30" alt="Connect" /></picture></a>&nbsp;
+  <a href="https://saivortex.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-site.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-site-light.svg" /><img src=".github/assets/nav-site.svg" height="30" alt="saivortex.web.app" /></picture></a>
 </p>
 <!-- HEADER_LINKS:END -->
 
-<!-- Hero Intro -->
+<!-- Hero Intro (display-only — clicking does not navigate away) -->
 <div align="center">
-  <a href="https://saivortex.web.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header.svg" />
-      <source media="(prefers-color-scheme: light)" srcset=".github/assets/header-light.svg" />
-      <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Web Developer, Graphic Designer, Freelancer &amp; Founder of SaiVortex" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/header-light.svg" />
+    <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Web Developer, Graphic Designer, Freelancer &amp; Founder of SaiVortex" />
+  </picture>
 </div>
 
-<!-- Quick Social & Contact Links (Above the Fold) -->
+<br />
+
+<!-- Styled Social & Contact Pill Buttons -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/saicharan-bhuthkuri/"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/saicharan-bhuthkuri"><b>GitHub ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://saivortex.web.app"><b>SaiVortex ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://saicharan-portfolio-v-2.vercel.app"><b>Portfolio ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/charan.life"><b>Instagram ↗</b></a> &nbsp;·&nbsp;
-  <a href="mailto:saivortex.dev@gmail.com"><b>saivortex.dev@gmail.com</b></a>
+  <a href="https://www.linkedin.com/in/saicharan-bhuthkuri/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/social-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/social-linkedin-light.svg" /><img src=".github/assets/social-linkedin.svg" height="32" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="https://github.com/saicharan-bhuthkuri"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/social-github.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/social-github-light.svg" /><img src=".github/assets/social-github.svg" height="32" alt="GitHub" /></picture></a>&nbsp;
+  <a href="https://saivortex.web.app"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/social-saivortex.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/social-saivortex-light.svg" /><img src=".github/assets/social-saivortex.svg" height="32" alt="SaiVortex" /></picture></a>&nbsp;
+  <a href="https://saicharan-portfolio-v-2.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/social-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/social-portfolio-light.svg" /><img src=".github/assets/social-portfolio.svg" height="32" alt="Portfolio" /></picture></a>&nbsp;
+  <a href="https://www.instagram.com/charan.life"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/social-instagram.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/social-instagram-light.svg" /><img src=".github/assets/social-instagram.svg" height="32" alt="Instagram" /></picture></a>&nbsp;
+  <a href="mailto:saivortex.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/social-email.svg" /><source media="(prefers-color-scheme: light)" srcset=".github/assets/social-email-light.svg" /><img src=".github/assets/social-email.svg" height="32" alt="saivortex.dev@gmail.com" /></picture></a>
 </p>
 
 <br />
@@ -141,13 +141,11 @@
 <details>
   <summary><b>🌐 Public Repositories (27)</b></summary>
   <br />
-  <a href="https://github.com/saicharan-bhuthkuri?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos.svg" />
-      <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-light.svg" />
-      <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (27)" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-light.svg" />
+    <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (27)" />
+  </picture>
 </details>
 
 <br />
@@ -194,26 +192,22 @@
 
 <br />
 
-<!-- Connect CTA & Footer -->
+<!-- Connect CTA & Footer (display-only — clicking does not navigate away) -->
 <a id="connect"></a>
 <div align="center">
-  <a href="https://www.linkedin.com/in/saicharan-bhuthkuri/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/cta-banner.svg" />
-      <source media="(prefers-color-scheme: light)" srcset=".github/assets/cta-banner-light.svg" />
-      <img src=".github/assets/cta-banner.svg" width="100%" alt="Open to Freelance, Ideas &amp; Internships — Connect on LinkedIn" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/cta-banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/cta-banner-light.svg" />
+    <img src=".github/assets/cta-banner.svg" width="100%" alt="Open to Freelance, Ideas &amp; Internships" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://github.com/saicharan-bhuthkuri">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/footer.svg" />
-      <source media="(prefers-color-scheme: light)" srcset=".github/assets/footer-light.svg" />
-      <img src=".github/assets/footer.svg" width="100%" alt="Saicharan Bhuthkuri (He/Him · @saicharan-bhuthkuri) — Founder @ SaiVortex" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/footer.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/footer-light.svg" />
+    <img src=".github/assets/footer.svg" width="100%" alt="Saicharan Bhuthkuri (He/Him · @saicharan-bhuthkuri) — Founder @ SaiVortex" />
+  </picture>
 </div>

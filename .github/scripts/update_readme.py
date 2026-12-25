@@ -1056,6 +1056,16 @@ def picture_tag(base: str, alt: str, indent: str = "") -> str:
     )
 
 
+def nav_pill_link(href: str, base: str, alt: str) -> str:
+    return (
+        f'  <a href="{esc(href)}"><picture>'
+        f'<source media="(prefers-color-scheme: dark)" srcset=".github/assets/{base}.svg" />'
+        f'<source media="(prefers-color-scheme: light)" srcset=".github/assets/{base}-light.svg" />'
+        f'<img src=".github/assets/{base}.svg" height="30" alt="{esc(alt)}" />'
+        f'</picture></a>'
+    )
+
+
 def build_header_links_md(user: str, profile: dict) -> str:
     blog = (profile.get("blog") or "").strip()
     href = blog if blog.startswith(("http://", "https://")) else (f"https://{blog}" if blog else f"https://github.com/{user}")
@@ -1063,12 +1073,12 @@ def build_header_links_md(user: str, profile: dict) -> str:
     return (
         "<!-- HEADER_LINKS:START -->\n"
         '<p align="center">\n'
-        '  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#archive"><b>Archive</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp;\n'
-        f'  <a href="{esc(href)}"><b>{esc(blog_label)} ↗</b></a>\n'
+        + nav_pill_link("#about", "nav-about", "About") + "&nbsp;\n"
+        + nav_pill_link("#projects", "nav-projects", "Projects") + "&nbsp;\n"
+        + nav_pill_link("#archive", "nav-archive", "Archive") + "&nbsp;\n"
+        + nav_pill_link("#stack", "nav-stack", "Tech Stack") + "&nbsp;\n"
+        + nav_pill_link("#connect", "nav-connect", "Connect") + "&nbsp;\n"
+        + nav_pill_link(href, "nav-site", blog_label) + "\n"
         "</p>\n"
         "<!-- HEADER_LINKS:END -->"
     )
@@ -1182,16 +1192,14 @@ def main() -> None:
         "<!-- PRIVATE_PROJECTS:END -->"
     )
 
-    pub_table_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="    ")
+    pub_table_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="  ")
     priv_table_pic = picture_tag("private-repos", f"Private Repositories ({len(private_repos)})", indent="  ")
     repo_list_md = (
         "<!-- REPO_LIST:START -->\n"
         "<details>\n"
         f"  <summary><b>🌐 Public Repositories ({len(public_repos)})</b></summary>\n"
         "  <br />\n"
-        f'  <a href="https://github.com/{user}?tab=repositories">\n'
         f"{pub_table_pic}\n"
-        "  </a>\n"
         "</details>\n\n"
         "<br />\n\n"
         "<details>\n"

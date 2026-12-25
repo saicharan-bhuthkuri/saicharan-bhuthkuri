@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" fill="none">
+  <style>.lbl { font: 600 11.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #ffffff; letter-spacing: 0.1px; }</style>
+  <defs><linearGradient id="np-nav-site-light" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0d9488"/></linearGradient></defs>
+  <rect x="0.75" y="0.75" width="148.5" height="30.5" rx="16" fill="url(#np-nav-site-light)" stroke="none" stroke-opacity="0" stroke-width="1.1"/>
+  <text x="68" y="20" text-anchor="middle" class="lbl">saivortex.web.app</text>
+  <g transform="translate(128, 10.5)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9L9 2M3.5 2H9v5.5"/></g>
+</svg>
