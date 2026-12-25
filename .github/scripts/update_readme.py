@@ -151,18 +151,10 @@ ICON_PATHS = {
     "cloud": '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
     "folder": '<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/>',
     "activity": '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+    "lock": '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
     "star": '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>',
-    "layers": '<path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.5-9.17 4.16a2 2 0 0 1-1.66 0L2 12.5"/><path d="m22 17.5-9.17 4.16a2 2 0 0 1-1.66 0L2 17.5"/>',
-    "target": '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
-    "compass": '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
-    "layout": '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
-    "server": '<rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/>',
-    "database": '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>',
-    "wrench": '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
-    "search": '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
-    "file": '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/>',
-    "shield": '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
     "sparkles": '<path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/>',
+    "git": '<circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/>',
 }
 
 
@@ -374,85 +366,99 @@ def fetch_all_repo_languages_graphql(user: str, headers: dict):
     return byte_totals, repo_counts, gh_colors
 
 
-def render_header(theme_key: str, profile: dict) -> None:
+def render_header(
+    theme_key: str,
+    user: str,
+    profile: dict,
+    total_repos: int,
+    pub_count: int,
+    priv_count: int,
+    contrib: dict,
+    langs_count: int,
+) -> None:
     t = THEMES[theme_key]
     followers = profile.get("followers", 0)
     blog = re.sub(r"^https?://", "", (profile.get("blog") or "saivortex.web.app").strip()).rstrip("/")
     sai_end = "#14b8a6" if t["name"] == "dark" else "#0f766e"
     glow_op = "0.20" if t["name"] == "dark" else "0.07"
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" width="900" height="398" fill="none">
+    streak = min(13, contrib["streak_weeks"])
+    contrib_str = f'{contrib["total"]:,}'
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 364" width="900" height="364" fill="none">
   <style>
-    .nav-word {{ font: 800 13px {FONT_HEAD}; letter-spacing: 1.6px; }}
-    .nav-link {{ font: 500 12px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .nav-active {{ font: 600 12px {FONT_BODY}; fill: {t["teal"]}; }}
-    .nav-cta {{ font: 600 11.5px {FONT_HEAD}; fill: #ffffff; }}
+    .nav-id {{ font: 700 12.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: 0.3px; }}
+    .nav-sub {{ font: 500 11.5px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .status {{ font: 700 10px {FONT_HEAD}; fill: {t["green"]}; letter-spacing: 1px; }}
     .badge {{ font: 700 10px {FONT_HEAD}; fill: {t["teal"]}; letter-spacing: 1.2px; }}
-    .h1 {{ font: 800 35px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.9px; }}
-    .sub {{ font: 400 13.5px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .h1 {{ font: 800 38px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -1px; }}
+    .role {{ font: 600 14.5px {FONT_HEAD}; fill: {t["text_muted"]}; }}
+    .bio {{ font: 400 13px {FONT_BODY}; fill: {t["text_muted"]}; }}
     .btn-pri {{ font: 700 12.5px {FONT_HEAD}; fill: #ffffff; }}
     .btn-sec {{ font: 600 12.5px {FONT_HEAD}; fill: {t["text_main"]}; }}
     .meta {{ font: 500 11.5px {FONT_BODY}; fill: {t["text_dim"]}; }}
-    .word-v {{ font: 800 20px {FONT_HEAD}; letter-spacing: 3.6px; }}
-    .word-tag {{ font: 700 8px {FONT_HEAD}; letter-spacing: 1.8px; }}
-    .tab-on {{ font: 700 9.5px {FONT_HEAD}; fill: #ffffff; letter-spacing: 0.6px; }}
-    .tab-off {{ font: 700 9.5px {FONT_HEAD}; fill: {t["text_muted"]}; letter-spacing: 0.6px; }}
+    .gc-name {{ font: 800 14px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: 1.2px; }}
+    .gc-handle {{ font: 500 11px {FONT_BODY}; fill: {t["teal"]}; }}
+    .gk {{ font: 700 9px {FONT_HEAD}; fill: {t["text_dim"]}; letter-spacing: 0.9px; }}
+    .gv {{ font: 800 17px {FONT_HEAD}; fill: {t["text_main"]}; }}
+    .gs {{ font: 500 9.5px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .pulse {{ animation: blink 2.6s ease-in-out infinite; }}
     .float {{ animation: floatLogo 6s ease-in-out infinite; }}
-    @keyframes floatLogo {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-6px); }} }}
+    @keyframes blink {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
+    @keyframes floatLogo {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-4px); }} }}
   </style>
   <defs>
-    <clipPath id="hdr-clip-{t["name"]}"><rect x="1" y="1" width="898" height="396" rx="24"/></clipPath>
+    <clipPath id="hdr-clip-{t["name"]}"><rect x="1" y="1" width="898" height="362" rx="24"/></clipPath>
     <linearGradient id="hdr-teal-{t["name"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["teal_sec"]}"/></linearGradient>
-    <linearGradient id="hdr-purple-{t["name"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{t["purple"]}"/><stop offset="100%" stop-color="{t["purple_sec"]}"/></linearGradient>
+    <linearGradient id="hdr-hybrid-{t["name"]}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["purple"]}"/></linearGradient>
     <linearGradient id="hdr-sai-{t["name"]}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{t["teal_sec"]}"/><stop offset="100%" stop-color="{sai_end}"/></linearGradient>
-    <radialGradient id="blob-tl-{t["name"]}" cx="0.14" cy="0.15" r="0.48"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{t["blob_teal_op"]}"/><stop offset="55%" stop-color="{t["teal"]}" stop-opacity="0.06"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blob-tl-{t["name"]}" cx="0.14" cy="0.16" r="0.48"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{t["blob_teal_op"]}"/><stop offset="55%" stop-color="{t["teal"]}" stop-opacity="0.06"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
     <radialGradient id="blob-br-{t["name"]}" cx="0.86" cy="0.78" r="0.50"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{t["blob_purple_op"]}"/><stop offset="55%" stop-color="{t["purple"]}" stop-opacity="0.07"/><stop offset="100%" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient>
     <radialGradient id="blob-mid-{t["name"]}" cx="0.52" cy="0.52" r="0.44"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{t["blob_center_op"]}"/><stop offset="100%" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="showcase-glow-{t["name"]}" cx="0.5" cy="0.42" r="0.55"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{glow_op}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="card-glow-{t["name"]}" cx="0.5" cy="0.30" r="0.58"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{glow_op}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
   </defs>
   <g clip-path="url(#hdr-clip-{t["name"]})">
-    <rect x="1" y="1" width="898" height="396" rx="24" fill="{t["bg"]}"/>
-    <rect x="1" y="1" width="898" height="396" fill="url(#blob-tl-{t["name"]})"/>
-    <rect x="1" y="1" width="898" height="396" fill="url(#blob-br-{t["name"]})"/>
-    <rect x="1" y="1" width="898" height="396" fill="url(#blob-mid-{t["name"]})"/>
-    <rect x="1" y="1" width="898" height="58" fill="{t["bg_header"]}" fill-opacity="0.82"/>
-    <line x1="1" y1="59" x2="899" y2="59" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-    {emblem_svg("nav-em-" + t["name"], 30, 14, 0.21)}
-    <text x="88" y="35" class="nav-word"><tspan fill="url(#hdr-sai-{t["name"]})">SAI</tspan><tspan fill="{t["wordmark_dark"]}">VORTEX</tspan></text>
-    <text x="372" y="35" class="nav-active">Home</text>
-    <text x="424" y="35" class="nav-link">About</text>
-    <text x="478" y="35" class="nav-link">Services</text>
-    <text x="546" y="35" class="nav-link">Portfolio</text>
-    <text x="614" y="35" class="nav-link">Why Us</text>
-    <text x="676" y="35" class="nav-link">Contact</text>
-    <rect x="756" y="15" width="116" height="30" rx="15" fill="url(#hdr-teal-{t["name"]})"/>
-    <text x="814" y="34" text-anchor="middle" class="nav-cta">Get in Touch</text>
+    <rect x="1" y="1" width="898" height="362" rx="24" fill="{t["bg"]}"/>
+    <rect x="1" y="1" width="898" height="362" fill="url(#blob-tl-{t["name"]})"/>
+    <rect x="1" y="1" width="898" height="362" fill="url(#blob-br-{t["name"]})"/>
+    <rect x="1" y="1" width="898" height="362" fill="url(#blob-mid-{t["name"]})"/>
+    <rect x="1" y="1" width="898" height="52" fill="{t["bg_header"]}" fill-opacity="0.80"/>
+    <line x1="1" y1="53" x2="899" y2="53" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+    {emblem_svg("nav-em-" + t["name"], 26, 12, 0.19)}
+    <text x="78" y="32" class="nav-id">@{esc(user)}</text>
+    <text x="238" y="32" class="nav-sub">•  Founder @ <tspan fill="url(#hdr-sai-{t["name"]})" font-weight="700">SaiVortex</tspan></text>
+    <rect x="734" y="14" width="142" height="25" rx="12.5" fill="{t["green"]}" fill-opacity="0.12" stroke="{t["green"]}" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="750" cy="26.5" r="3.5" fill="{t["green"]}" class="pulse"/>
+    <text x="812" y="30" text-anchor="middle" class="status">OPEN TO COLLAB</text>
   </g>
-  <rect x="1" y="1" width="898" height="396" rx="24" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="362" rx="24" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <line x1="28" y1="1.5" x2="872" y2="1.5" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.9"/>
-  <rect x="44" y="88" width="268" height="26" rx="13" fill="{t["teal"]}" fill-opacity="{t["pill_bg_op"]}" stroke="{t["teal"]}" stroke-opacity="{t["pill_stroke_op"]}" stroke-width="1"/>
-  <text x="178" y="105" text-anchor="middle" class="badge">INNOVATE  •  BUILD  •  DESIGN  •  ELEVATE</text>
-  <text x="44" y="160" class="h1">Building Software,</text>
-  <text x="44" y="201" class="h1">Hardware &amp; Creative</text>
-  <text x="44" y="242" class="h1">Solutions for <tspan fill="url(#hdr-purple-{t["name"]})">Tomorrow</tspan></text>
-  <text x="44" y="274" class="sub">Saicharan Bhuthkuri — Software Engineer, AI &amp; ML Undergraduate &amp;</text>
-  <text x="44" y="294" class="sub">Founder of SaiVortex. Turning ideas into intelligent digital systems.</text>
-  <rect x="44" y="316" width="212" height="42" rx="21" fill="url(#hdr-teal-{t["name"]})"/>
-  <text x="150" y="341" text-anchor="middle" class="btn-pri">Visit {esc(trunc(blog, 17))}  ↗</text>
-  <rect x="268" y="316" width="152" height="42" rx="21" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
-  <text x="344" y="341" text-anchor="middle" class="btn-sec">Explore Work  ↓</text>
-  <circle cx="49" cy="376" r="3" fill="{t["teal"]}"/>
-  <text x="59" y="380" class="meta">Hyderabad, India  •  B.Tech AI &amp; ML  •  {followers} GitHub followers</text>
-  {card_rect(t, 540, 82, 326, 250, 24, True)}
-  <rect x="541" y="83" width="324" height="248" rx="23" fill="url(#showcase-glow-{t["name"]})"/>
-  <g class="float">{emblem_svg("hero-em-" + t["name"], 583, 108, 1.0)}</g>
-  <text x="703" y="284" text-anchor="middle" class="word-v"><tspan fill="url(#hdr-sai-{t["name"]})">SAI</tspan><tspan fill="{t["wordmark_dark"]}">VORTEX</tspan></text>
-  <text x="703" y="308" text-anchor="middle" class="word-tag"><tspan fill="{t["teal"]}">INNOVATE</tspan><tspan fill="{t["teal"]}">  •  </tspan><tspan fill="{t["text_main"]}">BUILD</tspan><tspan fill="{t["purple"]}">  •  </tspan><tspan fill="{t["purple"]}">DESIGN</tspan><tspan fill="{t["purple"]}">  •  </tspan><tspan fill="{t["text_main"]}">ELEVATE</tspan></text>
-  <rect x="565" y="344" width="90" height="26" rx="10" fill="{t["purple"]}"/>
-  <text x="610" y="361" text-anchor="middle" class="tab-on">BRAND LOGO</text>
-  <rect x="663" y="344" width="76" height="26" rx="10" fill="{t["card"]}" fill-opacity="{t["card_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-  <text x="701" y="361" text-anchor="middle" class="tab-off">EMBLEM</text>
-  <rect x="747" y="344" width="96" height="26" rx="10" fill="{t["card"]}" fill-opacity="{t["card_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-  <text x="795" y="361" text-anchor="middle" class="tab-off">SQUARE ED.</text>
+  <rect x="44" y="82" width="276" height="26" rx="13" fill="{t["teal"]}" fill-opacity="{t["pill_bg_op"]}" stroke="{t["teal"]}" stroke-opacity="{t["pill_stroke_op"]}" stroke-width="1"/>
+  <text x="182" y="99" text-anchor="middle" class="badge">FULL-STACK  •  AI &amp; ML  •  IOT  •  UI/UX</text>
+  <text x="44" y="156" class="h1">Hi, I&#39;m Saicharan</text>
+  <text x="44" y="199" class="h1"><tspan fill="url(#hdr-hybrid-{t["name"]})">Bhuthkuri</tspan></text>
+  <text x="44" y="230" class="role">Software Engineer  •  AI &amp; ML Undergraduate</text>
+  <text x="44" y="254" class="bio">Building full-stack web apps, AI/ML experiments, and embedded IoT</text>
+  <text x="44" y="273" class="bio">systems — where clean logic meets refined visual aesthetics.</text>
+  <rect x="44" y="294" width="206" height="40" rx="20" fill="url(#hdr-teal-{t["name"]})"/>
+  <text x="147" y="318.5" text-anchor="middle" class="btn-pri">Visit {esc(trunc(blog, 17))}  ↗</text>
+  <rect x="262" y="294" width="150" height="40" rx="20" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
+  <text x="337" y="318.5" text-anchor="middle" class="btn-sec">Explore Repos  ↓</text>
+  <circle cx="49" cy="348" r="2.8" fill="{t["teal"]}"/>
+  <text x="58" y="352" class="meta">Hyderabad, India  •  B.Tech AI &amp; ML (Trinity College)  •  {followers} followers</text>
+  {card_rect(t, 558, 76, 308, 258, 24, True)}
+  <rect x="559" y="77" width="306" height="256" rx="23" fill="url(#card-glow-{t["name"]})"/>
+  <g class="float">{emblem_svg("hero-em-" + t["name"], 632, 90, 0.67)}</g>
+  <text x="712" y="204" text-anchor="middle" class="gc-name"><tspan fill="url(#hdr-sai-{t["name"]})">SAI</tspan><tspan fill="{t["wordmark_dark"]}">VORTEX</tspan></text>
+  <text x="712" y="220" text-anchor="middle" class="gc-handle">github.com/{esc(user)}</text>
+  <line x1="582" y1="234" x2="842" y2="234" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+  <line x1="712" y1="244" x2="712" y2="320" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+  <text x="592" y="258" class="gk">REPOSITORIES</text>
+  <text x="592" y="279" class="gv">{total_repos} <tspan class="gs">({pub_count} pub • {priv_count} priv)</tspan></text>
+  <text x="728" y="258" class="gk">CONTRIBUTIONS</text>
+  <text x="728" y="279" class="gv" style="fill:{t["teal"]}">{contrib_str}</text>
+  <text x="592" y="298" class="gk">LANGUAGES</text>
+  <text x="592" y="317" class="gv" style="fill:{t["purple_sec"]}">{langs_count}</text>
+  <text x="728" y="298" class="gk">STREAK</text>
+  <text x="728" y="317" class="gv" style="fill:{t["green"]}">{streak}/13 wks</text>
 </svg>"""
     write_svg("header", theme_key, svg)
 
@@ -463,16 +469,20 @@ def render_stats_bar(
     pub_count: int,
     priv_count: int,
     total_stars: int,
-    contrib_total: int,
-    langs_count: int,
+    contrib: dict,
 ) -> None:
     t = THEMES[theme_key]
+    fifth = (
+        (str(total_stars), "Total Stars", "star", t["star"])
+        if total_stars > 0
+        else (f'{contrib["active_weeks"]}/{contrib["total_weeks"] or 52}', "Active Weeks", "activity", t["green"])
+    )
     items = [
-        (f"{total_repos}+", "Repositories", "folder", t["teal"]),
-        (f"{contrib_total:,}", "Contributions", "activity", t["purple"]),
-        (str(langs_count), "Languages", "code", t["blue"]),
-        (str(total_stars), "Total Stars", "star", t["indigo"]),
-        (f"{pub_count} / {priv_count}", "Public / Private", "layers", t["pink"]),
+        (str(total_repos), "Total Repos", "folder", t["teal"]),
+        (f'{contrib["total"]:,}', "Contributions", "git", t["purple"]),
+        (str(pub_count), "Public Repos", "globe", t["blue"]),
+        (str(priv_count), "Private Repos", "lock", t["pink"]),
+        fifth,
     ]
     parts = []
     for i, (val, label, icon, col) in enumerate(items):
@@ -500,12 +510,11 @@ def render_stats_bar(
 
 
 SECTIONS = [
-    ("section-01", "ABOUT & LEADERSHIP", "About SaiVortex & The Founder", "Bridging hardware prototyping, cloud architecture, and refined digital aesthetics."),
-    ("section-02", "WHAT WE DO", "Core Capabilities", "Modern digital engineering, embedded electronics, AI pipelines, and visual branding."),
-    ("section-03", "OUR WORK", "Featured Projects", "Latest active public and private repositories, auto-synced via GitHub Actions."),
-    ("section-04", "OUR TOOLS", "Technologies & Telemetry", "Languages, frameworks, cloud utilities, and live contribution activity."),
-    ("section-05", "METHODOLOGY", "How I Work", "A structured engineering pipeline translating raw ideas into production systems."),
-    ("section-06", "ARCHIVE", "Repository Index", "Complete auto-synced directory of public and private builds."),
+    ("section-01", "PROFILE & BIO", "About Me", "Developer, AI & ML student, and creator of SaiVortex — building in public & private."),
+    ("section-02", "OPEN SOURCE", "Public Projects", "Most recently updated public repositories — click any card to inspect the code."),
+    ("section-03", "PRIVATE LABS", "Private Projects", "Active private builds and experiments tracked privately on GitHub."),
+    ("section-04", "TECH STACK", "Languages & Git Activity", "Real language usage across all repositories and live yearly contributions."),
+    ("section-05", "REPOSITORY INDEX", "All Public & Private Repos", "Expand either drawer below to browse the complete auto-synced directory."),
 ]
 
 
@@ -516,7 +525,7 @@ def render_sections(theme_key: str) -> None:
         tag_w = max(120, int(len(tag) * 8.4 + 34))
         tag_x = (900 - tag_w) // 2
         glow_col = t["teal"] if idx % 2 == 0 else t["purple"]
-        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="900" height="96" fill="none">
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 94" width="900" height="94" fill="none">
   <style>
     .stag {{ font: 700 10px {FONT_HEAD}; letter-spacing: 1.5px; }}
     .stitle {{ font: 800 25px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.5px; }}
@@ -526,228 +535,201 @@ def render_sections(theme_key: str) -> None:
     <linearGradient id="sg-{idx}-{t["name"]}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["purple"]}"/></linearGradient>
     <radialGradient id="sgl-{idx}-{t["name"]}" cx="0.5" cy="0.5" r="0.35"><stop offset="0%" stop-color="{glow_col}" stop-opacity="{gl_op}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect x="0" y="0" width="900" height="96" fill="url(#sgl-{idx}-{t["name"]})"/>
+  <rect x="0" y="0" width="900" height="94" fill="url(#sgl-{idx}-{t["name"]})"/>
   <rect x="{tag_x}" y="8" width="{tag_w}" height="24" rx="12" fill="{t["tag_bg"]}" fill-opacity="{t["tag_bg_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1"/>
   <text x="450" y="23.5" text-anchor="middle" class="stag" fill="url(#sg-{idx}-{t["name"]})">{esc(tag)}</text>
-  <text x="450" y="61" text-anchor="middle" class="stitle">{esc(title)}</text>
-  <text x="450" y="83" text-anchor="middle" class="sdesc">{esc(desc)}</text>
+  <text x="450" y="60" text-anchor="middle" class="stitle">{esc(title)}</text>
+  <text x="450" y="82" text-anchor="middle" class="sdesc">{esc(desc)}</text>
 </svg>"""
         write_svg(fname, theme_key, svg)
 
 
-def render_about_bento(theme_key: str) -> None:
+def render_about_bento(theme_key: str, user: str, profile: dict) -> None:
     t = THEMES[theme_key]
     gl_l = "0.14" if t["name"] == "dark" else "0.09"
-    gl_r = "0.14" if t["name"] == "dark" else "0.08"
-    skills = [
-        ("Full-Stack Dev", 96),
-        ("Machine Learning", 112),
-        ("Embedded Systems", 118),
-        ("IoT Integration", 98),
+    display_name = profile.get("name") or "Saicharan Bhuthkuri"
+    tags = [
+        ("Full-Stack Dev", 94),
+        ("AI & ML", 68),
+        ("Embedded IoT", 94),
         ("UI/UX Design", 88),
-        ("System Architecture", 120),
+        ("Open Source", 88),
+        ("Cloud & DevOps", 102),
     ]
-    sx, sy = 28, 196
-    sk_parts = []
-    for label, w in skills:
-        if sx + w > 474:
-            sx = 28
-            sy += 31
-        sk_parts.append(
-            f'  <rect x="{sx}" y="{sy}" width="{w}" height="24" rx="12" fill="{t["inner_cell"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1"/>'
+    tx, ty = 28, 178
+    tag_parts = []
+    for label, w in tags:
+        if tx + w > 448:
+            tx = 28
+            ty += 30
+        tag_parts.append(
+            f'  <rect x="{tx}" y="{ty}" width="{w}" height="23" rx="11.5" fill="{t["inner_cell"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1"/>'
         )
-        sk_parts.append(
-            f'  <text x="{sx + w / 2:.1f}" y="{sy + 15.5}" text-anchor="middle" class="sk">{esc(label)}</text>'
+        tag_parts.append(
+            f'  <text x="{tx + w / 2:.1f}" y="{ty + 15}" text-anchor="middle" class="sk">{esc(label)}</text>'
         )
-        sx += w + 8
+        tx += w + 8
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 278" width="900" height="278" fill="none">
+    focus = [
+        (472, 1, "Web & Software", t["teal"], "code", "React, Next.js, Svelte,", "TypeScript, Node & PHP"),
+        (694, 1, "AI & ML Systems", t["purple"], "brain", "Python, RAG pipelines,", "ML detectors & agents"),
+        (472, 132, "UI/UX & Branding", t["pink"], "palette", "Figma, design systems,", "Tailwind & visual craft"),
+        (694, 132, "IoT & Cloud Ops", t["blue"], "cloud", "ESP32, hardware builds,", "Docker, Actions & Vercel"),
+    ]
+    focus_parts = []
+    for x, y, title, col, icon, d1, d2 in focus:
+        focus_parts.append(
+            f'  {card_rect(t, x, y, 205, 118, 20, False)}\n'
+            f'  <rect x="{x + 18}" y="{y + 18}" width="36" height="36" rx="11" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-opacity="0.28" stroke-width="1"/>\n'
+            f'  <g transform="translate({x + 27}, {y + 27})">{icon_svg(icon, col, 18)}</g>\n'
+            f'  <text x="{x + 64}" y="{y + 41}" class="ct">{esc(title)}</text>\n'
+            f'  <text x="{x + 18}" y="{y + 78}" class="cb">{esc(d1)}</text>\n'
+            f'  <text x="{x + 18}" y="{y + 96}" class="cb">{esc(d2)}</text>'
+        )
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 254" width="900" height="254" fill="none">
   <style>
     .eyebrow {{ font: 700 10px {FONT_HEAD}; fill: {t["purple_sec"]}; letter-spacing: 1.2px; }}
-    .fname {{ font: 800 19px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.3px; }}
-    .frole {{ font: 600 12px {FONT_HEAD}; fill: {t["teal"]}; }}
-    .fmeta {{ font: 500 11px {FONT_BODY}; fill: {t["text_dim"]}; }}
-    .body {{ font: 400 12.2px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .mono {{ font: 800 20px {FONT_HEAD}; fill: #ffffff; letter-spacing: -0.5px; }}
-    .sk {{ font: 600 10.5px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .ct {{ font: 700 14px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .cb {{ font: 400 11.4px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .yr {{ font: 800 13px {FONT_HEAD}; fill: {t["teal"]}; }}
-    .mt {{ font: 700 11.5px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .md {{ font: 400 10.5px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .fname {{ font: 800 18.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.3px; }}
+    .frole {{ font: 600 11.5px {FONT_HEAD}; fill: {t["teal"]}; }}
+    .fmeta {{ font: 500 10.8px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .body {{ font: 400 12px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .mono {{ font: 800 19px {FONT_HEAD}; fill: #ffffff; letter-spacing: -0.5px; }}
+    .sk {{ font: 600 10.2px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .ct {{ font: 700 13px {FONT_HEAD}; fill: {t["text_main"]}; }}
+    .cb {{ font: 400 11px {FONT_BODY}; fill: {t["text_muted"]}; }}
   </style>
   <defs>
     <linearGradient id="ab-ring-{t["name"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["purple"]}"/></linearGradient>
     <radialGradient id="ab-gl-{t["name"]}" cx="0.12" cy="0.12" r="0.55"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{gl_l}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="ab-gr-{t["name"]}" cx="0.9" cy="0.88" r="0.5"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{gl_r}"/><stop offset="100%" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient>
   </defs>
-  {card_rect(t, 1, 1, 492, 272, 24, True)}
-  <rect x="2" y="2" width="490" height="270" rx="23" fill="url(#ab-gl-{t["name"]})"/>
-  <circle cx="62" cy="60" r="32" fill="url(#ab-ring-{t["name"]})"/>
-  <circle cx="62" cy="60" r="29" fill="{t["card_solid"]}"/>
-  <circle cx="62" cy="60" r="25" fill="url(#ab-ring-{t["name"]})" fill-opacity="0.92"/>
-  <text x="62" y="67" text-anchor="middle" class="mono">SB</text>
-  <text x="110" y="39" class="eyebrow">ABOUT THE FOUNDER</text>
-  <text x="110" y="62" class="fname">Saicharan Bhuthkuri</text>
-  <text x="110" y="81" class="frole">Software Engineer  •  Founder of SaiVortex</text>
-  <text x="110" y="97" class="fmeta">B.Tech AI &amp; ML (Trinity College)  •  Hyderabad, India</text>
-  <line x1="28" y1="112" x2="466" y2="112" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-  <text x="28" y="136" class="body">Passionate about building scalable software, innovative hardware</text>
-  <text x="28" y="154" class="body">solutions, and creative digital experiences. Founded SaiVortex to</text>
-  <text x="28" y="172" class="body">unite embedded engineering, cloud backends, and clean UI design.</text>
-{chr(10).join(sk_parts)}
-  {card_rect(t, 509, 1, 188, 134, 20, False)}
-  <rect x="527" y="20" width="34" height="34" rx="10" fill="{t["teal"]}" fill-opacity="0.12" stroke="{t["teal"]}" stroke-opacity="0.28" stroke-width="1"/>
-  <g transform="translate(535, 28)">{icon_svg("target", t["teal"], 18)}</g>
-  <text x="571" y="42" class="ct">Mission</text>
-  <text x="527" y="76" class="cb">Empower teams with</text>
-  <text x="527" y="94" class="cb">robust software pipelines</text>
-  <text x="527" y="112" class="cb">&amp; custom electronics.</text>
-  {card_rect(t, 711, 1, 188, 134, 20, False)}
-  <rect x="729" y="20" width="34" height="34" rx="10" fill="{t["purple"]}" fill-opacity="0.12" stroke="{t["purple"]}" stroke-opacity="0.28" stroke-width="1"/>
-  <g transform="translate(737, 28)">{icon_svg("compass", t["purple_sec"], 18)}</g>
-  <text x="773" y="42" class="ct">Vision</text>
-  <text x="729" y="76" class="cb">Launchpad for integrated</text>
-  <text x="729" y="94" class="cb">IoT ecosystems, AI agents</text>
-  <text x="729" y="112" class="cb">&amp; refined interfaces.</text>
-  {card_rect(t, 509, 151, 390, 122, 20, False)}
-  <rect x="510" y="152" width="388" height="120" rx="19" fill="url(#ab-gr-{t["name"]})"/>
-  <text x="529" y="177" class="eyebrow" style="fill:{t["teal"]}">SAIVORTEX MILESTONES</text>
-  <line x1="546" y1="201" x2="848" y2="201" stroke="url(#ab-ring-{t["name"]})" stroke-width="2" stroke-opacity="0.45"/>
-  <circle cx="546" cy="201" r="6" fill="{t["teal"]}" stroke="{t["bg"]}" stroke-width="2.5"/>
-  <text x="536" y="226" class="yr">2024</text>
-  <text x="536" y="242" class="mt">Founding &amp; IoT</text>
-  <text x="536" y="257" class="md">PCB &amp; lab setup</text>
-  <circle cx="670" cy="201" r="6" fill="{t["teal"]}" stroke="{t["bg"]}" stroke-width="2.5"/>
-  <text x="660" y="226" class="yr">2025</text>
-  <text x="660" y="242" class="mt">Cloud &amp; AI</text>
-  <text x="660" y="257" class="md">ML &amp; cloud APIs</text>
-  <circle cx="794" cy="201" r="6" fill="url(#ab-ring-{t["name"]})" stroke="{t["bg"]}" stroke-width="2.5"/>
-  <text x="784" y="226" class="yr" style="fill:{t["purple_sec"]}">2026</text>
-  <text x="784" y="242" class="mt">Ecosystems</text>
-  <text x="784" y="257" class="md">IoT + Web + AI</text>
+  {card_rect(t, 1, 1, 455, 249, 24, True)}
+  <rect x="2" y="2" width="453" height="247" rx="23" fill="url(#ab-gl-{t["name"]})"/>
+  <circle cx="58" cy="56" r="29" fill="url(#ab-ring-{t["name"]})"/>
+  <circle cx="58" cy="56" r="26" fill="{t["card_solid"]}"/>
+  <circle cx="58" cy="56" r="22.5" fill="url(#ab-ring-{t["name"]})" fill-opacity="0.92"/>
+  <text x="58" y="62.5" text-anchor="middle" class="mono">SB</text>
+  <text x="102" y="36" class="eyebrow">DEVELOPER PROFILE</text>
+  <text x="102" y="57" class="fname">{esc(trunc(display_name, 26))}</text>
+  <text x="102" y="75" class="frole">@{esc(user)}  •  Founder of SaiVortex</text>
+  <text x="102" y="91" class="fmeta">B.Tech AI &amp; ML (Trinity College)  •  Hyderabad, India</text>
+  <line x1="28" y1="104" x2="430" y2="104" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+  <text x="28" y="126" class="body">I build scalable web apps, practical AI/ML tools, and custom IoT</text>
+  <text x="28" y="144" class="body">hardware — turning ideas from raw sketches into shipped products</text>
+  <text x="28" y="162" class="body">under my personal repos and SaiVortex.</text>
+{chr(10).join(tag_parts)}
+{chr(10).join(focus_parts)}
 </svg>"""
     write_svg("about-bento", theme_key, svg)
 
 
-def render_services(theme_key: str) -> None:
+def render_public_card(r: dict, idx: int, theme_key: str, gh_colors: dict) -> None:
     t = THEMES[theme_key]
-    gl_op = "0.16" if t["name"] == "dark" else "0.09"
-    cards = [
-        ("Software Development", t["teal"], "code", "High-performance web, mobile &", "enterprise software architectures."),
-        ("Hardware Solutions", t["purple"], "cpu", "Embedded systems, IoT projects,", "ESP32 firmware & custom PCBs."),
-        ("Graphic Designing", t["pink"], "palette", "Brand identity, logos & UI/UX", "design systems built to scale."),
-        ("AI & Machine Learning", t["green"], "brain", "Predictive analytics, RAG agents", "& intelligent automation flows."),
-        ("Web Development", t["blue"], "globe", "Responsive, SEO-tuned websites,", "storefronts & modern web apps."),
-        ("Cloud & DevOps", t["indigo"], "cloud", "Containerized deploys, CI/CD", "pipelines & AWS/Azure infra."),
-    ]
-    cw, ch, gx, gy = 288, 128, 18, 16
-    defs, bodies = [], []
-    for i, (title, col, icon, d1, d2) in enumerate(cards):
-        r, c = divmod(i, 3)
-        x = c * (cw + gx) + 1
-        y = r * (ch + gy) + 1
-        defs.append(
-            f'    <radialGradient id="sv-gl-{i}-{t["name"]}" cx="0.16" cy="0.2" r="0.65">'
-            f'<stop offset="0%" stop-color="{col}" stop-opacity="{gl_op}"/>'
-            f'<stop offset="100%" stop-color="{col}" stop-opacity="0"/></radialGradient>'
-        )
-        bodies.append(
-            f'  {card_rect(t, x, y, cw, ch, 22, False)}\n'
-            f'  <rect x="{x + 1}" y="{y + 1}" width="{cw - 2}" height="{ch - 2}" rx="21" fill="url(#sv-gl-{i}-{t["name"]})"/>\n'
-            f'  <rect x="{x + 22}" y="{y + 22}" width="40" height="40" rx="12" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-opacity="0.28" stroke-width="1"/>\n'
-            f'  <g transform="translate({x + 32}, {y + 32})">{icon_svg(icon, col, 20)}</g>\n'
-            f'  <text x="{x + 76}" y="{y + 47}" class="st">{esc(title)}</text>\n'
-            f'  <text x="{x + 22}" y="{y + 88}" class="sd">{esc(d1)}</text>\n'
-            f'  <text x="{x + 22}" y="{y + 106}" class="sd">{esc(d2)}</text>'
-        )
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" fill="none">
-  <style>
-    .st {{ font: 700 14px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.2px; }}
-    .sd {{ font: 400 12px {FONT_BODY}; fill: {t["text_muted"]}; }}
-  </style>
-  <defs>
-{chr(10).join(defs)}
-  </defs>
-{chr(10).join(bodies)}
-</svg>"""
-    write_svg("services", theme_key, svg)
-
-
-def render_project_card(r: dict, idx: int, theme_key: str, gh_colors: dict) -> None:
-    t = THEMES[theme_key]
-    is_priv = bool(r.get("private"))
-    accent = t["purple"] if is_priv else t["teal"]
-    accent_txt = t["purple_sec"] if is_priv else t["teal_sec"]
-    badge = "PRIVATE" if is_priv else "PUBLIC"
-    gl_op = "0.20" if t["name"] == "dark" else "0.10"
-    desc = trunc(r.get("description") or ("Active private build • SaiVortex Lab" if is_priv else "Open-source project on GitHub"), 54)
-    lang = r.get("language") or ("Code" if is_priv else "Markdown")
+    gl_op = "0.18" if t["name"] == "dark" else "0.09"
+    lang = r.get("language") or "Markdown"
     lcol = lang_color(lang, gh_colors)
     stars = r.get("stargazers_count", 0)
     dt = format_date_plain(r.get("pushed_at", ""))
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160" fill="none">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 130" width="440" height="130" fill="none">
   <style>
-    .pname {{ font: 800 18px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.3px; }}
-    .pdesc {{ font: 400 12.2px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .pbadge {{ font: 700 9.5px {FONT_HEAD}; fill: {accent_txt}; letter-spacing: 0.9px; }}
+    .pname {{ font: 800 19px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.35px; }}
+    .pbadge {{ font: 700 9.5px {FONT_HEAD}; fill: {t["teal_sec"]}; letter-spacing: 0.9px; }}
     .pstar {{ font: 600 11.5px {FONT_BODY}; fill: {t["star"]}; }}
     .plang {{ font: 600 11px {FONT_BODY}; fill: {t["text_main"]}; }}
     .pdate {{ font: 500 11px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .pgo {{ font: 700 11px {FONT_HEAD}; fill: {t["teal"]}; }}
   </style>
   <defs>
-    <radialGradient id="pc-gl-{idx}-{t["name"]}" cx="0.92" cy="0.14" r="0.62"><stop offset="0%" stop-color="{accent}" stop-opacity="{gl_op}"/><stop offset="100%" stop-color="{accent}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pub-gl-{idx}-{t["name"]}" cx="0.92" cy="0.14" r="0.62"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{gl_op}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
   </defs>
-  {card_rect(t, 1, 1, 438, 154, 22, False)}
-  <rect x="2" y="2" width="436" height="152" rx="21" fill="url(#pc-gl-{idx}-{t["name"]})"/>
-  <rect x="22" y="20" width="68" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.32" stroke-width="1"/>
-  <text x="56" y="34.5" text-anchor="middle" class="pbadge">{badge}</text>
-  <text x="416" y="35" text-anchor="end" class="pstar">★ {stars}</text>
+  {card_rect(t, 1, 1, 438, 124, 22, False)}
+  <rect x="2" y="2" width="436" height="122" rx="21" fill="url(#pub-gl-{idx}-{t["name"]})"/>
+  <rect x="22" y="18" width="66" height="22" rx="11" fill="{t["teal"]}" fill-opacity="0.13" stroke="{t["teal"]}" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="55" y="32.5" text-anchor="middle" class="pbadge">PUBLIC</text>
+  <text x="394" y="33" text-anchor="end" class="pstar">★ {stars}</text>
+  <text x="416" y="33" text-anchor="end" class="pgo">↗</text>
   <text x="22" y="72" class="pname">{esc(trunc(r.get("name", "Project"), 26))}</text>
-  <text x="22" y="95" class="pdesc">{esc(desc)}</text>
-  <line x1="22" y1="114" x2="418" y2="114" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-  <circle cx="29" cy="134" r="4.5" fill="{lcol}"/>
-  <text x="41" y="138" class="plang">{esc(trunc(lang, 16))}</text>
-  <text x="418" y="138" text-anchor="end" class="pdate">{esc(dt)}</text>
+  <line x1="22" y1="88" x2="418" y2="88" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+  <circle cx="29" cy="107" r="4.5" fill="{lcol}"/>
+  <text x="41" y="111" class="plang">{esc(trunc(lang, 18))}</text>
+  <text x="418" y="111" text-anchor="end" class="pdate">{esc(dt)}</text>
 </svg>"""
-    write_svg(f"project-{idx + 1}", theme_key, svg)
+    write_svg(f"pub-project-{idx + 1}", theme_key, svg)
 
 
-def render_tech_categories(theme_key: str) -> None:
+def render_private_projects(private_repos: list, theme_key: str, gh_colors: dict) -> None:
     t = THEMES[theme_key]
-    cats = [
-        ("Frontend", "layout", t["teal"], ("React  •  Next.js", "TypeScript  •  HTML5 & CSS3", "Redux / Zustand")),
-        ("Backend", "server", t["purple"], ("Node.js  •  Express", "RESTful APIs  •  GraphQL", "Websockets")),
-        ("Database", "database", t["blue"], ("PostgreSQL  •  MongoDB", "Redis  •  SQL Server", "Prisma ORM")),
-        ("Cloud & DevOps", "cloud", t["indigo"], ("AWS  •  Azure  •  Vercel", "Docker  •  GitHub Actions", "CI/CD Automation")),
-        ("AI & ML", "brain", t["green"], ("Python  •  TensorFlow", "PyTorch  •  scikit-learn", "OpenCV  •  RAG Agents")),
-        ("Tools", "wrench", t["pink"], ("Git & GitHub  •  Figma", "Postman  •  VS Code", "Bun / npm  •  Vite")),
-    ]
-    cw, ch, gx, gy = 288, 136, 18, 16
-    bodies = []
-    for i, (name, icon, col, items) in enumerate(cats):
-        r, c = divmod(i, 3)
-        x = c * (cw + gx) + 1
-        y = r * (ch + gy) + 1
-        cx = x + cw // 2
-        bodies.append(
-            f'  {card_rect(t, x, y, cw, ch, 20, False)}\n'
-            f'  <rect x="{cx - 21}" y="{y + 18}" width="42" height="42" rx="12" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-opacity="0.28" stroke-width="1"/>\n'
-            f'  <g transform="translate({cx - 10}, {y + 29})">{icon_svg(icon, col, 20)}</g>\n'
-            f'  <text x="{cx}" y="{y + 79}" text-anchor="middle" class="tc-h">{esc(name)}</text>\n'
-            f'  <text x="{cx}" y="{y + 98}" text-anchor="middle" class="tc-i">{esc(items[0])}</text>\n'
-            f'  <text x="{cx}" y="{y + 114}" text-anchor="middle" class="tc-i">{esc(items[1])}</text>\n'
-            f'  <text x="{cx}" y="{y + 128}" text-anchor="middle" class="tc-dim">{esc(items[2])}</text>'
-        )
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" fill="none">
+    items = private_repos[:4]
+    if not items:
+        items = [{"name": "No private repos", "language": "Code", "stargazers_count": 0, "pushed_at": ""}]
+    count = len(items)
+    gl_op = "0.20" if t["name"] == "dark" else "0.10"
+    gap = 16
+    parts = []
+    if count <= 3:
+        total_h = 132
+        cols = max(1, count)
+        cw = (896 - (cols - 1) * gap) // cols
+        name_max = 28 if cols == 3 else 34
+        for i, r in enumerate(items):
+            x = 2 + i * (cw + gap)
+            rname = r.get("name", "Project")
+            name_size = "14.5px" if len(rname) > 20 else "16.5px"
+            lang = r.get("language") or "Code"
+            lcol = lang_color(lang, gh_colors)
+            dt = format_date_plain(r.get("pushed_at", ""))
+            stars = r.get("stargazers_count", 0)
+            parts.append(
+                f'  <defs><radialGradient id="pr-gl-{i}-{t["name"]}" cx="0.90" cy="0.16" r="0.65"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{gl_op}"/><stop offset="100%" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient></defs>\n'
+                f'  {card_rect(t, x, 1, cw, 124, 22, False)}\n'
+                f'  <rect x="{x + 1}" y="2" width="{cw - 2}" height="122" rx="21" fill="url(#pr-gl-{i}-{t["name"]})"/>\n'
+                f'  <rect x="{x + 20}" y="18" width="76" height="22" rx="11" fill="{t["purple"]}" fill-opacity="0.14" stroke="{t["purple"]}" stroke-opacity="0.36" stroke-width="1"/>\n'
+                f'  <g transform="translate({x + 29}, 23.5)">{icon_svg("lock", t["purple_sec"], 11)}</g>\n'
+                f'  <text x="{x + 64}" y="32.5" text-anchor="middle" class="pbadge">PRIVATE</text>\n'
+                f'  <text x="{x + cw - 20}" y="33" text-anchor="end" class="pstar">★ {stars}</text>\n'
+                f'  <text x="{x + 20}" y="72" class="pname" style="font-size:{name_size}">{esc(trunc(rname, name_max))}</text>\n'
+                f'  <line x1="{x + 20}" y1="88" x2="{x + cw - 20}" y2="88" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>\n'
+                f'  <circle cx="{x + 27}" cy="107" r="4.5" fill="{lcol}"/>\n'
+                f'  <text x="{x + 39}" y="111" class="plang">{esc(trunc(lang, 14))}</text>\n'
+                f'  <text x="{x + cw - 20}" y="111" text-anchor="end" class="pdate">{esc(dt)}</text>'
+            )
+    else:
+        total_h = 268
+        cw = 440
+        for i, r in enumerate(items):
+            row, col = divmod(i, 2)
+            x = 2 + col * (cw + gap)
+            y = 1 + row * 136
+            lang = r.get("language") or "Code"
+            lcol = lang_color(lang, gh_colors)
+            dt = format_date_plain(r.get("pushed_at", ""))
+            stars = r.get("stargazers_count", 0)
+            parts.append(
+                f'  <defs><radialGradient id="pr-gl-{i}-{t["name"]}" cx="0.90" cy="0.16" r="0.65"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{gl_op}"/><stop offset="100%" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient></defs>\n'
+                f'  {card_rect(t, x, y, cw, 124, 22, False)}\n'
+                f'  <rect x="{x + 1}" y="{y + 1}" width="{cw - 2}" height="122" rx="21" fill="url(#pr-gl-{i}-{t["name"]})"/>\n'
+                f'  <rect x="{x + 20}" y="{y + 17}" width="76" height="22" rx="11" fill="{t["purple"]}" fill-opacity="0.14" stroke="{t["purple"]}" stroke-opacity="0.36" stroke-width="1"/>\n'
+                f'  <g transform="translate({x + 29}, {y + 22.5})">{icon_svg("lock", t["purple_sec"], 11)}</g>\n'
+                f'  <text x="{x + 64}" y="{y + 31.5}" text-anchor="middle" class="pbadge">PRIVATE</text>\n'
+                f'  <text x="{x + cw - 20}" y="{y + 32}" text-anchor="end" class="pstar">★ {stars}</text>\n'
+                f'  <text x="{x + 20}" y="{y + 71}" class="pname">{esc(trunc(r.get("name", "Project"), 28))}</text>\n'
+                f'  <line x1="{x + 20}" y1="{y + 87}" x2="{x + cw - 20}" y2="{y + 87}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>\n'
+                f'  <circle cx="{x + 27}" cy="{y + 106}" r="4.5" fill="{lcol}"/>\n'
+                f'  <text x="{x + 39}" y="{y + 110}" class="plang">{esc(trunc(lang, 16))}</text>\n'
+                f'  <text x="{x + cw - 20}" y="{y + 110}" text-anchor="end" class="pdate">{esc(dt)}</text>'
+            )
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {total_h}" width="900" height="{total_h}" fill="none">
   <style>
-    .tc-h {{ font: 700 14px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .tc-i {{ font: 500 11.2px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .tc-dim {{ font: 500 10.6px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .pname {{ font: 800 16.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.3px; }}
+    .pbadge {{ font: 700 9px {FONT_HEAD}; fill: {t["purple_sec"]}; letter-spacing: 0.9px; }}
+    .pstar {{ font: 600 11.5px {FONT_BODY}; fill: {t["star"]}; }}
+    .plang {{ font: 600 11px {FONT_BODY}; fill: {t["text_main"]}; }}
+    .pdate {{ font: 500 10.8px {FONT_BODY}; fill: {t["text_dim"]}; }}
   </style>
-{chr(10).join(bodies)}
+{chr(10).join(parts)}
 </svg>"""
-    write_svg("tech-categories", theme_key, svg)
+    write_svg("private-projects", theme_key, svg)
 
 
 def render_tech_stack(
@@ -817,39 +799,6 @@ def render_tech_stack(
 {chr(10).join(pills)}
 </svg>"""
     write_svg("tech-stack", theme_key, svg)
-
-
-def render_dashboard_stats(
-    theme_key: str,
-    total_repos: int,
-    pub_count: int,
-    priv_count: int,
-    total_stars: int,
-    top_langs: list,
-    lang_repo_counts: Counter,
-) -> None:
-    t = THEMES[theme_key]
-    top_name = top_langs[0][0] if top_langs else "Code"
-    top_n = lang_repo_counts.get(top_name, 0)
-    tot = total_repos or 1
-    pub_pct = round((pub_count / tot) * 100)
-    priv_pct = 100 - pub_pct
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" fill="none">
-  <style>
-    .kl {{ font: 700 10px {FONT_HEAD}; fill: {t["text_dim"]}; letter-spacing: 1px; }}
-    .kv {{ font: 800 22px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .ks {{ font: 500 11px {FONT_BODY}; fill: {t["text_muted"]}; }}
-  </style>
-  {card_rect(t, 1, 1, 898, 114, 22, False)}
-  <text x="28" y="34" class="kl">TOTAL REPOS</text><text x="28" y="66" class="kv">{total_repos}</text><text x="28" y="88" class="ks">{pub_count} public • {priv_count} private</text>
-  <line x1="226" y1="22" x2="226" y2="96" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}"/>
-  <text x="252" y="34" class="kl">VISIBILITY SPLIT</text><text x="252" y="66" class="kv">{pub_pct}% / {priv_pct}%</text><text x="252" y="88" class="ks">public vs private</text>
-  <line x1="450" y1="22" x2="450" y2="96" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}"/>
-  <text x="476" y="34" class="kl">TOTAL STARS</text><text x="476" y="66" class="kv" style="fill:{t["star"]}">★ {total_stars}</text><text x="476" y="88" class="ks">across all repos</text>
-  <line x1="674" y1="22" x2="674" y2="96" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}"/>
-  <text x="700" y="34" class="kl">TOP LANGUAGE</text><text x="700" y="66" class="kv" style="fill:{t["teal"]}">{esc(trunc(top_name, 12))}</text><text x="700" y="88" class="ks">{top_n} repositories</text>
-</svg>"""
-    write_svg("dashboard-stats", theme_key, svg)
 
 
 def render_code_pet(
@@ -967,54 +916,12 @@ def render_code_pet(
     write_svg("code-pet", theme_key, svg)
 
 
-def render_process(theme_key: str) -> None:
-    t = THEMES[theme_key]
-    steps = [
-        ("01", "Discover", "Requirements & audit", "search", t["teal"]),
-        ("02", "Plan", "Architecture & scope", "file", t["purple"]),
-        ("03", "Design", "UI/UX & schematics", "palette", t["pink"]),
-        ("04", "Develop", "Code & firmware", "code", t["blue"]),
-        ("05", "Test", "UAT & diagnostics", "shield", t["green"]),
-        ("06", "Deploy", "Cloud & CI/CD", "cloud", t["indigo"]),
-        ("07", "Support", "Monitor & scale", "activity", t["teal"]),
-    ]
-    cw, gap = 114, 16
-    parts = []
-    for i, (num, name, desc, icon, col) in enumerate(steps):
-        x = 3 + i * (cw + gap)
-        cx = x + cw // 2
-        arrow = ""
-        if i < len(steps) - 1:
-            arrow = (
-                f'\n  <path d="M{x + cw + 5} 62 L{x + cw + 11} 68 L{x + cw + 5} 74" '
-                f'fill="none" stroke="{t["text_dim"]}" stroke-opacity="0.55" '
-                f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
-            )
-        parts.append(
-            f'  {card_rect(t, x, 2, cw, 134, 18, False)}\n'
-            f'  <text x="{x + cw - 12}" y="22" text-anchor="end" class="sn">{num}</text>\n'
-            f'  <circle cx="{cx}" cy="52" r="21" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-opacity="0.28" stroke-width="1"/>\n'
-            f'  <g transform="translate({cx - 9}, 43)">{icon_svg(icon, col, 18)}</g>\n'
-            f'  <text x="{cx}" y="94" text-anchor="middle" class="st">{esc(name)}</text>\n'
-            f'  <text x="{cx}" y="114" text-anchor="middle" class="sd">{esc(desc)}</text>{arrow}'
-        )
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 142" width="900" height="142" fill="none">
-  <style>
-    .sn {{ font: 800 10px {FONT_HEAD}; fill: {t["text_dim"]}; opacity: 0.65; }}
-    .st {{ font: 700 13px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .sd {{ font: 400 10px {FONT_BODY}; fill: {t["text_muted"]}; }}
-  </style>
-{chr(10).join(parts)}
-</svg>"""
-    write_svg("process", theme_key, svg)
-
-
 def render_repo_table(
     items: list, base_name: str, theme_key: str, gh_colors: dict, is_private: bool = False
 ) -> None:
     t = THEMES[theme_key]
     rows = items or [
-        {"name": "None", "description": "No repositories found", "language": "—", "stargazers_count": 0, "pushed_at": ""}
+        {"name": "None", "language": "—", "stargazers_count": 0, "pushed_at": ""}
     ]
     header_h, row_h = 46, 38
     total_h = header_h + len(rows) * row_h + 10
@@ -1027,31 +934,28 @@ def render_repo_table(
             )
         if idx < len(rows) - 1:
             lines.append(
-                f'    <line x1="18" y1="{y + row_h}" x2="882" y2="{y + row_h}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="0.9"/>'
+                f'    <line x1="20" y1="{y + row_h}" x2="880" y2="{y + row_h}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="0.9"/>'
             )
         prefix = "🔒 " if is_private else ""
-        name = trunc(prefix + (r.get("name") or "repo"), 31)
-        desc = trunc(r.get("description") or ("Private project • SaiVortex" if is_private else "—"), 44)
+        name = trunc(prefix + (r.get("name") or "repo"), 52)
         lang = r.get("language") or ("Code" if is_private else "Markdown")
         lcol = lang_color(lang, gh_colors)
         stars = r.get("stargazers_count", 0)
         dt = format_date_plain(r.get("pushed_at", ""))
         ty = y + 24
-        lines.append(f'    <text x="22" y="{ty}" class="rn">{esc(name)}</text>')
-        lines.append(f'    <text x="278" y="{ty}" class="rd">{esc(desc)}</text>')
+        lines.append(f'    <text x="24" y="{ty}" class="rn">{esc(name)}</text>')
         lines.append(
-            f'    <rect x="596" y="{y + 8}" width="106" height="22" rx="11" fill="{t["chip_bg"]}" fill-opacity="{t["chip_bg_op"]}" stroke="{lcol}" stroke-opacity="0.45" stroke-width="1"/>'
+            f'    <rect x="520" y="{y + 8}" width="134" height="22" rx="11" fill="{t["chip_bg"]}" fill-opacity="{t["chip_bg_op"]}" stroke="{lcol}" stroke-opacity="0.45" stroke-width="1"/>'
         )
-        lines.append(f'    <circle cx="609" cy="{y + 19}" r="3.5" fill="{lcol}"/>')
-        lines.append(f'    <text x="653" y="{y + 23}" text-anchor="middle" class="rl">{esc(trunc(lang, 12))}</text>')
-        lines.append(f'    <text x="752" y="{ty}" text-anchor="middle" class="rs">★ {stars}</text>')
-        lines.append(f'    <text x="838" y="{ty}" text-anchor="middle" class="rt">{esc(dt)}</text>')
+        lines.append(f'    <circle cx="534" cy="{y + 19}" r="3.5" fill="{lcol}"/>')
+        lines.append(f'    <text x="593" y="{y + 23}" text-anchor="middle" class="rl">{esc(trunc(lang, 16))}</text>')
+        lines.append(f'    <text x="726" y="{ty}" text-anchor="middle" class="rs">★ {stars}</text>')
+        lines.append(f'    <text x="830" y="{ty}" text-anchor="middle" class="rt">{esc(dt)}</text>')
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {total_h}" width="900" height="{total_h}" fill="none">
   <style>
     .th {{ font: 700 10.5px {FONT_HEAD}; fill: {t["teal"]}; letter-spacing: 1px; }}
-    .rn {{ font: 700 12.5px {FONT_HEAD}; fill: {t["text_main"]}; }}
-    .rd {{ font: 400 11.8px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .rn {{ font: 700 12.8px {FONT_HEAD}; fill: {t["text_main"]}; }}
     .rl {{ font: 600 10.5px {FONT_BODY}; fill: {t["text_main"]}; }}
     .rs {{ font: 600 11.5px {FONT_BODY}; fill: {t["star"]}; }}
     .rt {{ font: 500 11px {FONT_BODY}; fill: {t["text_dim"]}; }}
@@ -1064,11 +968,10 @@ def render_repo_table(
     <rect x="1" y="1" width="898" height="{total_h - 2}" rx="20" fill="{t["card_solid"]}"/>
     <rect x="1" y="1" width="898" height="{header_h - 1}" fill="{t["bg_alt"]}"/>
     <line x1="1" y1="{header_h}" x2="899" y2="{header_h}" stroke="url(#rt-line-{base_name}-{t["name"]})" stroke-width="1.5" stroke-opacity="0.7"/>
-    <text x="22" y="28" class="th">REPOSITORY</text>
-    <text x="278" y="28" class="th">DESCRIPTION</text>
-    <text x="649" y="28" text-anchor="middle" class="th">LANGUAGE</text>
-    <text x="752" y="28" text-anchor="middle" class="th">STARS</text>
-    <text x="838" y="28" text-anchor="middle" class="th">LAST ACTIVE</text>
+    <text x="24" y="28" class="th">REPOSITORY</text>
+    <text x="587" y="28" text-anchor="middle" class="th">LANGUAGE</text>
+    <text x="726" y="28" text-anchor="middle" class="th">STARS</text>
+    <text x="830" y="28" text-anchor="middle" class="th">LAST ACTIVE</text>
 {chr(10).join(lines)}
   </g>
   <rect x="1" y="1" width="898" height="{total_h - 2}" rx="20" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
@@ -1076,65 +979,67 @@ def render_repo_table(
     write_svg(base_name, theme_key, svg)
 
 
-def render_cta_banner(theme_key: str) -> None:
+def render_cta_banner(theme_key: str, profile: dict) -> None:
     t = THEMES[theme_key]
+    blog = re.sub(r"^https?://", "", (profile.get("blog") or "saivortex.web.app").strip()).rstrip("/")
     gl1 = "0.20" if t["name"] == "dark" else "0.12"
     gl2 = "0.20" if t["name"] == "dark" else "0.11"
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" fill="none">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" fill="none">
   <style>
-    .ch {{ font: 800 24px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.4px; }}
-    .cd {{ font: 400 13px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .ch {{ font: 800 23px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.4px; }}
+    .cd {{ font: 400 12.8px {FONT_BODY}; fill: {t["text_muted"]}; }}
     .bp {{ font: 700 12.5px {FONT_HEAD}; fill: #ffffff; }}
     .bs {{ font: 600 12.5px {FONT_HEAD}; fill: {t["text_main"]}; }}
   </style>
   <defs>
-    <clipPath id="cta-clip-{t["name"]}"><rect x="1" y="1" width="898" height="178" rx="24"/></clipPath>
+    <clipPath id="cta-clip-{t["name"]}"><rect x="1" y="1" width="898" height="170" rx="24"/></clipPath>
     <linearGradient id="cta-teal-{t["name"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["teal_sec"]}"/></linearGradient>
     <radialGradient id="cta-gl1-{t["name"]}" cx="0.18" cy="0.5" r="0.45"><stop offset="0%" stop-color="{t["teal"]}" stop-opacity="{gl1}"/><stop offset="100%" stop-color="{t["teal"]}" stop-opacity="0"/></radialGradient>
     <radialGradient id="cta-gl2-{t["name"]}" cx="0.82" cy="0.5" r="0.45"><stop offset="0%" stop-color="{t["purple"]}" stop-opacity="{gl2}"/><stop offset="100%" stop-color="{t["purple"]}" stop-opacity="0"/></radialGradient>
   </defs>
   <g clip-path="url(#cta-clip-{t["name"]})">
-    <rect x="1" y="1" width="898" height="178" rx="24" fill="{t["card"]}" fill-opacity="{t["card_op"]}"/>
-    <rect x="1" y="1" width="898" height="178" fill="url(#cta-gl1-{t["name"]})"/>
-    <rect x="1" y="1" width="898" height="178" fill="url(#cta-gl2-{t["name"]})"/>
-    <rect x="428" y="20" width="44" height="44" rx="14" fill="{t["teal"]}" fill-opacity="0.13" stroke="{t["teal"]}" stroke-opacity="0.30" stroke-width="1"/>
-    <g transform="translate(439, 31)">{icon_svg("sparkles", t["teal"], 22)}</g>
-    <text x="450" y="92" text-anchor="middle" class="ch">Have a Tech Project in Mind?</text>
-    <text x="450" y="114" text-anchor="middle" class="cd">Let&#39;s bridge creative visual design, cloud software pipelines, and embedded hardware.</text>
-    <rect x="284" y="128" width="166" height="38" rx="19" fill="url(#cta-teal-{t["name"]})"/>
-    <text x="367" y="151.5" text-anchor="middle" class="bp">Get in Touch  →</text>
-    <rect x="462" y="128" width="154" height="38" rx="19" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
-    <text x="539" y="151.5" text-anchor="middle" class="bs">saivortex.web.app ↗</text>
+    <rect x="1" y="1" width="898" height="170" rx="24" fill="{t["card"]}" fill-opacity="{t["card_op"]}"/>
+    <rect x="1" y="1" width="898" height="170" fill="url(#cta-gl1-{t["name"]})"/>
+    <rect x="1" y="1" width="898" height="170" fill="url(#cta-gl2-{t["name"]})"/>
+    <rect x="429" y="18" width="42" height="42" rx="13" fill="{t["teal"]}" fill-opacity="0.13" stroke="{t["teal"]}" stroke-opacity="0.30" stroke-width="1"/>
+    <g transform="translate(440, 29)">{icon_svg("sparkles", t["teal"], 20)}</g>
+    <text x="450" y="88" text-anchor="middle" class="ch">Let&#39;s Build Something Together</text>
+    <text x="450" y="109" text-anchor="middle" class="cd">Open to open-source collaboration, AI/ML experiments, and full-stack builds.</text>
+    <rect x="284" y="124" width="160" height="36" rx="18" fill="url(#cta-teal-{t["name"]})"/>
+    <text x="364" y="146.5" text-anchor="middle" class="bp">Email Me  →</text>
+    <rect x="456" y="124" width="160" height="36" rx="18" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
+    <text x="536" y="146.5" text-anchor="middle" class="bs">{esc(trunc(blog, 19))} ↗</text>
   </g>
-  <rect x="1" y="1" width="898" height="178" rx="24" fill="none" stroke="{t["border_glow"]}" stroke-opacity="{t["border_glow_op"]}" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="170" rx="24" fill="none" stroke="{t["border_glow"]}" stroke-opacity="{t["border_glow_op"]}" stroke-width="1.2"/>
   <line x1="28" y1="1.6" x2="872" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.9"/>
 </svg>"""
     write_svg("cta-banner", theme_key, svg)
 
 
-def render_footer(theme_key: str, synced_at: str) -> None:
+def render_footer(theme_key: str, user: str, profile: dict, synced_at: str) -> None:
     t = THEMES[theme_key]
+    display_name = profile.get("name") or "Saicharan Bhuthkuri"
     sai_end = "#14b8a6" if t["name"] == "dark" else "#0f766e"
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" fill="none">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" fill="none">
   <style>
-    .fw {{ font: 800 14px {FONT_HEAD}; letter-spacing: 1.8px; }}
-    .fd {{ font: 400 11.5px {FONT_BODY}; fill: {t["text_muted"]}; }}
-    .fc {{ font: 500 11px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .fw {{ font: 800 13.5px {FONT_HEAD}; letter-spacing: 0.6px; fill: {t["text_main"]}; }}
+    .fd {{ font: 400 11.2px {FONT_BODY}; fill: {t["text_muted"]}; }}
+    .fc {{ font: 500 10.8px {FONT_BODY}; fill: {t["text_dim"]}; }}
   </style>
   <defs>
     <linearGradient id="ft-sai-{t["name"]}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{t["teal_sec"]}"/><stop offset="100%" stop-color="{sai_end}"/></linearGradient>
     <linearGradient id="ft-bar-{t["name"]}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{t["teal"]}"/><stop offset="100%" stop-color="{t["purple"]}"/></linearGradient>
   </defs>
-  <rect x="1" y="1" width="898" height="106" rx="22" fill="{t["bg_alt"]}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="98" rx="22" fill="{t["bg_alt"]}" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <rect x="28" y="1" width="844" height="2" rx="1" fill="url(#ft-bar-{t["name"]})" fill-opacity="0.75"/>
-  {emblem_svg("ft-em-" + t["name"], 28, 24, 0.22)}
-  <text x="88" y="42" class="fw"><tspan fill="url(#ft-sai-{t["name"]})">SAI</tspan><tspan fill="{t["wordmark_dark"]}">VORTEX</tspan></text>
-  <text x="88" y="60" class="fd">Innovating the future through software, hardware, and creative solutions.</text>
-  <text x="872" y="42" text-anchor="end" class="fc">saivortex.dev@gmail.com  •  Hyderabad, IN</text>
-  <text x="872" y="60" text-anchor="end" class="fc">Auto-synced via GitHub Actions  •  {esc(synced_at)}</text>
-  <line x1="28" y1="74" x2="872" y2="74" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
-  <text x="28" y="92" class="fc">SaiVortex © 2026. All rights reserved.</text>
-  <text x="872" y="92" text-anchor="end" class="fc">Innovate  •  Build  •  Design  •  Elevate</text>
+  {emblem_svg("ft-em-" + t["name"], 28, 19, 0.21)}
+  <text x="84" y="38" class="fw">{esc(trunc(display_name, 26))}  <tspan fill="{t["text_dim"]}" font-weight="500">(@{esc(user)})</tspan></text>
+  <text x="84" y="55" class="fd">Full-Stack Developer  •  AI &amp; ML Undergraduate  •  Founder @ <tspan fill="url(#ft-sai-{t["name"]})" font-weight="700">SaiVortex</tspan></text>
+  <text x="872" y="38" text-anchor="end" class="fc">Hyderabad, IN  •  saivortex.dev@gmail.com</text>
+  <text x="872" y="55" text-anchor="end" class="fc">Auto-synced via GitHub Actions  •  {esc(synced_at)}</text>
+  <line x1="28" y1="68" x2="872" y2="68" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1"/>
+  <text x="28" y="85" class="fc">Innovate  •  Build  •  Design  •  Elevate</text>
+  <text x="872" y="85" text-anchor="end" class="fc">github.com/{esc(user)}</text>
 </svg>"""
     write_svg("footer", theme_key, svg)
 
@@ -1157,12 +1062,11 @@ def build_header_links_md(user: str, profile: dict) -> str:
         "<!-- HEADER_LINKS:START -->\n"
         '<p align="center">\n'
         '  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#capabilities"><b>Capabilities</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;\n'
+        '  <a href="#public-projects"><b>Public Projects</b></a> &nbsp;·&nbsp;\n'
+        '  <a href="#private-projects"><b>Private Projects</b></a> &nbsp;·&nbsp;\n'
         '  <a href="#stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#process"><b>Process</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#repositories"><b>Archive</b></a> &nbsp;·&nbsp;\n'
-        '  <a href="#contact"><b>Contact</b></a> &nbsp;·&nbsp;\n'
+        '  <a href="#repositories"><b>All Repos</b></a> &nbsp;·&nbsp;\n'
+        '  <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp;\n'
         f'  <a href="{esc(href)}"><b>{esc(blog_label)} ↗</b></a>\n'
         "</p>\n"
         "<!-- HEADER_LINKS:END -->"
@@ -1220,78 +1124,79 @@ def main() -> None:
             "quiet_days": 0,
         }
 
-    top_all = all_owned[:4]
-    while len(top_all) < 4:
-        top_all.append(
-            {"name": user, "private": False, "description": "", "language": "Markdown", "stargazers_count": 0, "pushed_at": ""}
+    pub_top = list(public_repos[:4])
+    while len(pub_top) < 4:
+        pub_top.append(
+            {"name": user, "private": False, "description": "Explore more repositories on GitHub", "language": "Markdown", "stargazers_count": 0, "pushed_at": ""}
         )
 
     synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
     for theme_key in ("dark", "light"):
-        render_header(theme_key, profile)
-        render_stats_bar(
-            theme_key, len(all_owned), len(public_repos), len(private_repos), total_stars, contrib["total"], active_langs_count
+        render_header(
+            theme_key, user, profile, len(all_owned), len(public_repos), len(private_repos), contrib, active_langs_count
         )
+        render_stats_bar(theme_key, len(all_owned), len(public_repos), len(private_repos), total_stars, contrib)
         render_sections(theme_key)
-        render_about_bento(theme_key)
-        render_services(theme_key)
-        for idx, r in enumerate(top_all):
-            render_project_card(r, idx, theme_key, gh_colors)
-        render_tech_categories(theme_key)
+        render_about_bento(theme_key, user, profile)
+        for idx, r in enumerate(pub_top):
+            render_public_card(r, idx, theme_key, gh_colors)
+        render_private_projects(private_repos, theme_key, gh_colors)
         render_tech_stack(theme_key, top_langs, lang_repo_counts, gh_colors, len(all_owned))
-        render_dashboard_stats(
-            theme_key, len(all_owned), len(public_repos), len(private_repos), total_stars, top_langs, lang_repo_counts
-        )
         render_code_pet(theme_key, user, contrib, top_langs, gh_colors)
-        render_process(theme_key)
         render_repo_table(public_repos, "public-repos", theme_key, gh_colors, is_private=False)
         render_repo_table(private_repos, "private-repos", theme_key, gh_colors, is_private=True)
-        render_cta_banner(theme_key)
-        render_footer(theme_key, synced_at)
+        render_cta_banner(theme_key, profile)
+        render_footer(theme_key, user, profile, synced_at)
 
     header_links_md = build_header_links_md(user, profile)
 
-    cards = []
-    for idx, r in enumerate(top_all):
+    pub_cards = []
+    for idx, r in enumerate(pub_top):
         name = r["name"]
-        pic = picture_tag(f"project-{idx + 1}", name, indent="      ")
-        if r.get("private"):
-            inner = pic
-        else:
-            inner = f'      <a href="https://github.com/{user}/{name}">\n{pic}\n      </a>'
-        cards.append(f'    <td width="50%" align="center">\n{inner}\n    </td>')
+        pic = picture_tag(f"pub-project-{idx + 1}", name, indent="        ")
+        href = f"https://github.com/{user}" if name == user else f"https://github.com/{user}/{name}"
+        pub_cards.append(f'    <td width="50%" align="center">\n      <a href="{href}">\n{pic}\n      </a>\n    </td>')
 
-    projects_md = (
-        "<!-- PROJECTS:START -->\n"
+    pub_projects_md = (
+        "<!-- PUBLIC_PROJECTS:START -->\n"
         '<table width="100%">\n'
         "  <tr>\n"
-        f"{cards[0]}\n"
-        f"{cards[1]}\n"
+        f"{pub_cards[0]}\n"
+        f"{pub_cards[1]}\n"
         "  </tr>\n"
         "  <tr>\n"
-        f"{cards[2]}\n"
-        f"{cards[3]}\n"
+        f"{pub_cards[2]}\n"
+        f"{pub_cards[3]}\n"
         "  </tr>\n"
         "</table>\n"
-        "<!-- PROJECTS:END -->"
+        "<!-- PUBLIC_PROJECTS:END -->"
     )
 
-    pub_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="    ")
-    priv_pic = picture_tag("private-repos", f"Private Repositories ({len(private_repos)})", indent="  ")
+    priv_pic = picture_tag("private-projects", f"Private Projects ({len(private_repos)})", indent="  ")
+    priv_projects_md = (
+        "<!-- PRIVATE_PROJECTS:START -->\n"
+        '<div align="center">\n'
+        f"{priv_pic}\n"
+        "</div>\n"
+        "<!-- PRIVATE_PROJECTS:END -->"
+    )
+
+    pub_table_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="    ")
+    priv_table_pic = picture_tag("private-repos", f"Private Repositories ({len(private_repos)})", indent="  ")
     repo_list_md = (
         "<!-- REPO_LIST:START -->\n"
         "<details>\n"
         f"  <summary><b>🌐 Public Repositories ({len(public_repos)})</b></summary>\n"
         "  <br />\n"
         f'  <a href="https://github.com/{user}?tab=repositories">\n'
-        f"{pub_pic}\n"
+        f"{pub_table_pic}\n"
         "  </a>\n"
         "</details>\n\n"
         "<br />\n\n"
         "<details>\n"
         f"  <summary><b>🔐 Private Repositories ({len(private_repos)})</b></summary>\n"
         "  <br />\n"
-        f"{priv_pic}\n"
+        f"{priv_table_pic}\n"
         "</details>\n"
         "<!-- REPO_LIST:END -->"
     )
@@ -1306,8 +1211,14 @@ def main() -> None:
         flags=re.S,
     )
     content = re.sub(
-        r"<!-- PROJECTS:START -->.*?<!-- PROJECTS:END -->",
-        projects_md,
+        r"<!-- PUBLIC_PROJECTS:START -->.*?<!-- PUBLIC_PROJECTS:END -->",
+        pub_projects_md,
+        content,
+        flags=re.S,
+    )
+    content = re.sub(
+        r"<!-- PRIVATE_PROJECTS:START -->.*?<!-- PRIVATE_PROJECTS:END -->",
+        priv_projects_md,
         content,
         flags=re.S,
     )

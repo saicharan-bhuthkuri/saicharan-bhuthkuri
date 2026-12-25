@@ -1,144 +1,144 @@
-<!-- Website Navigation Bar -->
+<!-- Profile Navigation Bar -->
 <!-- HEADER_LINKS:START -->
 <p align="center">
   <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
-  <a href="#capabilities"><b>Capabilities</b></a> &nbsp;·&nbsp;
-  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#public-projects"><b>Public Projects</b></a> &nbsp;·&nbsp;
+  <a href="#private-projects"><b>Private Projects</b></a> &nbsp;·&nbsp;
   <a href="#stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;
-  <a href="#process"><b>Process</b></a> &nbsp;·&nbsp;
-  <a href="#repositories"><b>Archive</b></a> &nbsp;·&nbsp;
-  <a href="#contact"><b>Contact</b></a> &nbsp;·&nbsp;
+  <a href="#repositories"><b>All Repos</b></a> &nbsp;·&nbsp;
+  <a href="#connect"><b>Connect</b></a> &nbsp;·&nbsp;
   <a href="https://saivortex.web.app"><b>saivortex.web.app ↗</b></a>
 </p>
 <!-- HEADER_LINKS:END -->
 
-<!-- Hero Section (Navbar + Headline + SaiVortex Emblem Showcase) -->
+<!-- Personal Profile & Git Intro Hero -->
 <div align="center">
   <a href="https://saivortex.web.app">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/header-light.svg" />
-      <img src=".github/assets/header.svg" width="100%" alt="SAIVORTEX — Building Software, Hardware &amp; Creative Solutions for Tomorrow" />
+      <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Software Engineer, AI &amp; ML Undergraduate &amp; Founder of SaiVortex" />
     </picture>
   </a>
 </div>
 
 <br />
 
-<!-- Unified 5-Column Stats Bar -->
+<!-- Live Git Telemetry Strip -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/stats-bar.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/stats-bar-light.svg" />
-    <img src=".github/assets/stats-bar.svg" width="100%" alt="Repositories, Contributions, Languages, Stars &amp; Visibility Split" />
+    <img src=".github/assets/stats-bar.svg" width="100%" alt="Total Repos, Contributions, Public Repos, Private Repos &amp; Activity" />
   </picture>
 </div>
 
 <br />
 
-<!-- 01 / About SaiVortex & The Founder -->
+<!-- 01 / About Me -->
 <a id="about"></a>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-01.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-01-light.svg" />
-    <img src=".github/assets/section-01.svg" width="100%" alt="About &amp; Leadership — About SaiVortex &amp; The Founder" />
+    <img src=".github/assets/section-01.svg" width="100%" alt="Profile &amp; Bio — About Me" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/about-bento.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/about-bento-light.svg" />
-    <img src=".github/assets/about-bento.svg" width="100%" alt="Saicharan Bhuthkuri — Mission, Vision &amp; SaiVortex Milestones" />
+    <img src=".github/assets/about-bento.svg" width="100%" alt="Saicharan Bhuthkuri Developer Profile &amp; Focus Areas" />
   </picture>
 </div>
 
 <br />
 
-<!-- 02 / Core Capabilities (Services) -->
-<a id="capabilities"></a>
+<!-- 02 / Public Projects (Auto-Synced Top 4 Recently Updated Public Repos) -->
+<a id="public-projects"></a>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-02.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-02-light.svg" />
-    <img src=".github/assets/section-02.svg" width="100%" alt="What We Do — Core Capabilities" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/services.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/services-light.svg" />
-    <img src=".github/assets/services.svg" width="100%" alt="Software Development, Hardware Solutions, Graphic Designing, AI &amp; ML, Web Development, Cloud &amp; DevOps" />
+    <img src=".github/assets/section-02.svg" width="100%" alt="Open Source — Public Projects" />
   </picture>
 </div>
 
-<br />
-
-<!-- 03 / Featured Projects (Auto-Synced Top 4 Recently Pushed Repos) -->
-<a id="projects"></a>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-03.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-03-light.svg" />
-    <img src=".github/assets/section-03.svg" width="100%" alt="Our Work — Featured Projects" />
-  </picture>
-</div>
-
-<!-- PROJECTS:START -->
+<!-- PUBLIC_PROJECTS:START -->
 <table width="100%">
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-1.svg" />
-        <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-1-light.svg" />
-        <img src=".github/assets/project-1.svg" width="100%" alt="RiddleNote" />
-      </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-1.svg" />
+          <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-1-light.svg" />
+          <img src=".github/assets/pub-project-1.svg" width="100%" alt="RiddleNote" />
+        </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-2.svg" />
-        <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-2-light.svg" />
-        <img src=".github/assets/project-2.svg" width="100%" alt="riddlenote-labs" />
-      </picture>
+      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-2.svg" />
+          <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-2-light.svg" />
+          <img src=".github/assets/pub-project-2.svg" width="100%" alt="DMA-Mini-Project" />
+        </picture>
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-3.svg" />
-        <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-3-light.svg" />
-        <img src=".github/assets/project-3.svg" width="100%" alt="DMA-Mini-Project" />
-      </picture>
+      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-3.svg" />
+          <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-3-light.svg" />
+          <img src=".github/assets/pub-project-3.svg" width="100%" alt="LightPhishAI" />
+        </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/project-4.svg" />
-        <source media="(prefers-color-scheme: light)" srcset=".github/assets/project-4-light.svg" />
-        <img src=".github/assets/project-4.svg" width="100%" alt="LightPhishAI" />
-      </picture>
+      <a href="https://github.com/saicharan-bhuthkuri/MedPhishGuard">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-4.svg" />
+          <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-4-light.svg" />
+          <img src=".github/assets/pub-project-4.svg" width="100%" alt="MedPhishGuard" />
+        </picture>
       </a>
     </td>
   </tr>
 </table>
-<!-- PROJECTS:END -->
+<!-- PUBLIC_PROJECTS:END -->
 
 <br />
 
-<!-- 04 / Technologies & Live Telemetry -->
+<!-- 03 / Private Projects (Auto-Synced Private Builds) -->
+<a id="private-projects"></a>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-03.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-03-light.svg" />
+    <img src=".github/assets/section-03.svg" width="100%" alt="Private Labs — Private Projects" />
+  </picture>
+</div>
+
+<!-- PRIVATE_PROJECTS:START -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/private-projects.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/private-projects-light.svg" />
+    <img src=".github/assets/private-projects.svg" width="100%" alt="Private Projects (3)" />
+  </picture>
+</div>
+<!-- PRIVATE_PROJECTS:END -->
+
+<br />
+
+<!-- 04 / Tech Stack & Live Git Activity -->
 <a id="stack"></a>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-04.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-04-light.svg" />
-    <img src=".github/assets/section-04.svg" width="100%" alt="Our Tools — Technologies &amp; Telemetry" />
+    <img src=".github/assets/section-04.svg" width="100%" alt="Tech Stack — Languages &amp; Git Activity" />
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/tech-categories.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/tech-categories-light.svg" />
-    <img src=".github/assets/tech-categories.svg" width="100%" alt="Frontend, Backend, Database, Cloud &amp; DevOps, AI &amp; ML, Tools" />
-  </picture>
-  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/tech-stack.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/tech-stack-light.svg" />
@@ -148,36 +148,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/code-pet.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/code-pet-light.svg" />
-    <img src=".github/assets/code-pet.svg" width="100%" alt="SaiVortex Live Telemetry &amp; Contribution Companion" />
+    <img src=".github/assets/code-pet.svg" width="100%" alt="Live Contribution Companion &amp; Streak Telemetry" />
   </picture>
 </div>
 
 <br />
 
-<!-- 05 / How I Work (7-Stage Methodology) -->
-<a id="process"></a>
+<!-- 05 / Complete Repository Index (Public & Private Drawers) -->
+<a id="repositories"></a>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-05.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-05-light.svg" />
-    <img src=".github/assets/section-05.svg" width="100%" alt="Methodology — How I Work" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/process.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/process-light.svg" />
-    <img src=".github/assets/process.svg" width="100%" alt="Discover, Plan, Design, Develop, Test, Deploy, Support" />
-  </picture>
-</div>
-
-<br />
-
-<!-- 06 / Repository Archive (Auto-Synced Public & Private Index) -->
-<a id="repositories"></a>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-06.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-06-light.svg" />
-    <img src=".github/assets/section-06.svg" width="100%" alt="Archive — Repository Index" />
+    <img src=".github/assets/section-05.svg" width="100%" alt="Repository Index — All Public &amp; Private Repos" />
   </picture>
 </div>
 
@@ -209,34 +192,34 @@
 
 <br />
 
-<!-- Contact Call-to-Action & Links -->
-<a id="contact"></a>
+<!-- Connect & Social Links -->
+<a id="connect"></a>
 <div align="center">
   <a href="mailto:saivortex.dev@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/cta-banner.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/cta-banner-light.svg" />
-      <img src=".github/assets/cta-banner.svg" width="100%" alt="Have a Tech Project in Mind? Get in Touch" />
+      <img src=".github/assets/cta-banner.svg" width="100%" alt="Let's Build Something Together — Connect with Saicharan Bhuthkuri" />
     </picture>
   </a>
 </div>
 
 <p align="center">
+  <a href="https://github.com/saicharan-bhuthkuri"><b>GitHub ↗</b></a> &nbsp;·&nbsp;
   <a href="https://saivortex.web.app"><b>SaiVortex ↗</b></a> &nbsp;·&nbsp;
   <a href="https://saicharan-portfolio-v-2.vercel.app"><b>Portfolio ↗</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/company/saivortex/"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/saicharan-bhuthkuri"><b>GitHub ↗</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/charan.life"><b>Instagram ↗</b></a> &nbsp;·&nbsp;
   <a href="mailto:saivortex.dev@gmail.com"><b>saivortex.dev@gmail.com</b></a>
 </p>
 
-<!-- Website Footer -->
+<!-- Minimal Branded Footer -->
 <div align="center">
-  <a href="https://saivortex.web.app">
+  <a href="https://github.com/saicharan-bhuthkuri">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/footer.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/footer-light.svg" />
-      <img src=".github/assets/footer.svg" width="100%" alt="SAIVORTEX — Innovate • Build • Design • Elevate" />
+      <img src=".github/assets/footer.svg" width="100%" alt="Saicharan Bhuthkuri (@saicharan-bhuthkuri) — Founder @ SaiVortex" />
     </picture>
   </a>
 </div>

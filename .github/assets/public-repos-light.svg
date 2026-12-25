@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1082" width="900" height="1082" fill="none">
   <style>
     .th { font: 700 10.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; letter-spacing: 1px; }
-    .rn { font: 700 12.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
-    .rd { font: 400 11.8px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .rn { font: 700 12.8px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
     .rl { font: 600 10.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
     .rs { font: 600 11.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f59e0b; }
     .rt { font: 500 11px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
@@ -15,239 +14,226 @@
     <rect x="1" y="1" width="898" height="1080" rx="20" fill="#ffffff"/>
     <rect x="1" y="1" width="898" height="45" fill="#f1f5f9"/>
     <line x1="1" y1="46" x2="899" y2="46" stroke="url(#rt-line-public-repos-light)" stroke-width="1.5" stroke-opacity="0.7"/>
-    <text x="22" y="28" class="th">REPOSITORY</text>
-    <text x="278" y="28" class="th">DESCRIPTION</text>
-    <text x="649" y="28" text-anchor="middle" class="th">LANGUAGE</text>
-    <text x="752" y="28" text-anchor="middle" class="th">STARS</text>
-    <text x="838" y="28" text-anchor="middle" class="th">LAST ACTIVE</text>
-    <line x1="18" y1="84" x2="882" y2="84" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="70" class="rn">RiddleNote</text>
-    <text x="278" y="70" class="rd">—</text>
-    <rect x="596" y="54" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#f1e05a" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="65" r="3.5" fill="#f1e05a"/>
-    <text x="653" y="69" text-anchor="middle" class="rl">JavaScript</text>
-    <text x="752" y="70" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="70" text-anchor="middle" class="rt">Dec 25, 2026</text>
-    <rect x="4" y="84" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="122" x2="882" y2="122" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="108" class="rn">DMA-Mini-Project</text>
-    <text x="278" y="108" class="rd">—</text>
-    <rect x="596" y="92" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#ff3e00" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="103" r="3.5" fill="#ff3e00"/>
-    <text x="653" y="107" text-anchor="middle" class="rl">Svelte</text>
-    <text x="752" y="108" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="108" text-anchor="middle" class="rt">Dec 24, 2026</text>
-    <line x1="18" y1="160" x2="882" y2="160" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="146" class="rn">LightPhishAI</text>
-    <text x="278" y="146" class="rd">—</text>
-    <rect x="596" y="130" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="141" r="3.5" fill="#3572A5"/>
-    <text x="653" y="145" text-anchor="middle" class="rl">Python</text>
-    <text x="752" y="146" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="146" text-anchor="middle" class="rt">Dec 23, 2026</text>
-    <rect x="4" y="160" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="198" x2="882" y2="198" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="184" class="rn">MedPhishGuard</text>
-    <text x="278" y="184" class="rd">—</text>
-    <rect x="596" y="168" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#DA5B0B" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="179" r="3.5" fill="#DA5B0B"/>
-    <text x="653" y="183" text-anchor="middle" class="rl">Jupyter Not…</text>
-    <text x="752" y="184" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="184" text-anchor="middle" class="rt">Dec 21, 2026</text>
-    <line x1="18" y1="236" x2="882" y2="236" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="222" class="rn">rd</text>
-    <text x="278" y="222" class="rd">—</text>
-    <rect x="596" y="206" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="217" r="3.5" fill="#3178c6"/>
-    <text x="653" y="221" text-anchor="middle" class="rl">TypeScript</text>
-    <text x="752" y="222" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="222" text-anchor="middle" class="rt">Nov 11, 2026</text>
-    <rect x="4" y="236" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="274" x2="882" y2="274" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="260" class="rn">MutationHunter</text>
-    <text x="278" y="260" class="rd">—</text>
-    <rect x="596" y="244" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="255" r="3.5" fill="#3572A5"/>
-    <text x="653" y="259" text-anchor="middle" class="rl">Python</text>
-    <text x="752" y="260" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="260" text-anchor="middle" class="rt">Oct 29, 2026</text>
-    <line x1="18" y1="312" x2="882" y2="312" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="298" class="rn">tcek-website</text>
-    <text x="278" y="298" class="rd">—</text>
-    <rect x="596" y="282" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#4F5D95" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="293" r="3.5" fill="#4F5D95"/>
-    <text x="653" y="297" text-anchor="middle" class="rl">PHP</text>
-    <text x="752" y="298" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="298" text-anchor="middle" class="rt">Oct 27, 2026</text>
-    <rect x="4" y="312" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="350" x2="882" y2="350" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="336" class="rn">chx-art</text>
-    <text x="278" y="336" class="rd">CHX.ARTS — High-Performance Editorial Art P…</text>
-    <rect x="596" y="320" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="331" r="3.5" fill="#3178c6"/>
-    <text x="653" y="335" text-anchor="middle" class="rl">TypeScript</text>
-    <text x="752" y="336" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="336" text-anchor="middle" class="rt">Oct 23, 2026</text>
-    <line x1="18" y1="388" x2="882" y2="388" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="374" class="rn">cheery-v1</text>
-    <text x="278" y="374" class="rd">—</text>
-    <rect x="596" y="358" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#4F5D95" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="369" r="3.5" fill="#4F5D95"/>
-    <text x="653" y="373" text-anchor="middle" class="rl">PHP</text>
-    <text x="752" y="374" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="374" text-anchor="middle" class="rt">Oct 18, 2026</text>
-    <rect x="4" y="388" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="426" x2="882" y2="426" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="412" class="rn">Engiverse</text>
-    <text x="278" y="412" class="rd">—</text>
-    <rect x="596" y="396" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="407" r="3.5" fill="#3178c6"/>
-    <text x="653" y="411" text-anchor="middle" class="rl">TypeScript</text>
-    <text x="752" y="412" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="412" text-anchor="middle" class="rt">Oct 05, 2026</text>
-    <line x1="18" y1="464" x2="882" y2="464" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="450" class="rn">debugging_cour</text>
-    <text x="278" y="450" class="rd">—</text>
-    <rect x="596" y="434" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#ff3e00" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="445" r="3.5" fill="#ff3e00"/>
-    <text x="653" y="449" text-anchor="middle" class="rl">Svelte</text>
-    <text x="752" y="450" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="450" text-anchor="middle" class="rt">Sep 28, 2026</text>
-    <rect x="4" y="464" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="502" x2="882" y2="502" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="488" class="rn">r25-java-programming-lab</text>
-    <text x="278" y="488" class="rd">—</text>
-    <rect x="596" y="472" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#239dad" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="483" r="3.5" fill="#239dad"/>
-    <text x="653" y="487" text-anchor="middle" class="rl">Typst</text>
-    <text x="752" y="488" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="488" text-anchor="middle" class="rt">Sep 05, 2026</text>
-    <line x1="18" y1="540" x2="882" y2="540" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="526" class="rn">sent-offer-cer</text>
-    <text x="278" y="526" class="rd">—</text>
-    <rect x="596" y="510" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#f1e05a" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="521" r="3.5" fill="#f1e05a"/>
-    <text x="653" y="525" text-anchor="middle" class="rl">JavaScript</text>
-    <text x="752" y="526" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="526" text-anchor="middle" class="rt">Aug 06, 2026</text>
-    <rect x="4" y="540" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="578" x2="882" y2="578" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="564" class="rn">Tcek-exam-branch</text>
-    <text x="278" y="564" class="rd">—</text>
-    <rect x="596" y="548" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="559" r="3.5" fill="#e34c26"/>
-    <text x="653" y="563" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="564" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="564" text-anchor="middle" class="rt">Aug 05, 2026</text>
-    <line x1="18" y1="616" x2="882" y2="616" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="602" class="rn">charan.sketches</text>
-    <text x="278" y="602" class="rd">—</text>
-    <rect x="596" y="586" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="597" r="3.5" fill="#3178c6"/>
-    <text x="653" y="601" text-anchor="middle" class="rl">TypeScript</text>
-    <text x="752" y="602" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="602" text-anchor="middle" class="rt">Jul 07, 2026</text>
-    <rect x="4" y="616" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="654" x2="882" y2="654" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="640" class="rn">tcek.in-php</text>
-    <text x="278" y="640" class="rd">—</text>
-    <rect x="596" y="624" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#4F5D95" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="635" r="3.5" fill="#4F5D95"/>
-    <text x="653" y="639" text-anchor="middle" class="rl">PHP</text>
-    <text x="752" y="640" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="640" text-anchor="middle" class="rt">Jul 01, 2026</text>
-    <line x1="18" y1="692" x2="882" y2="692" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="678" class="rn">portfolio-v.2</text>
-    <text x="278" y="678" class="rd">—</text>
-    <rect x="596" y="662" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#663399" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="673" r="3.5" fill="#663399"/>
-    <text x="653" y="677" text-anchor="middle" class="rl">CSS</text>
-    <text x="752" y="678" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="678" text-anchor="middle" class="rt">Jun 29, 2026</text>
-    <rect x="4" y="692" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="730" x2="882" y2="730" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="716" class="rn">research-py</text>
-    <text x="278" y="716" class="rd">—</text>
-    <rect x="596" y="700" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="711" r="3.5" fill="#14B8A6"/>
-    <text x="653" y="715" text-anchor="middle" class="rl">Markdown</text>
-    <text x="752" y="716" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="716" text-anchor="middle" class="rt">Jan 29, 2026</text>
-    <line x1="18" y1="768" x2="882" y2="768" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="754" class="rn">tcek.in</text>
-    <text x="278" y="754" class="rd">—</text>
-    <rect x="596" y="738" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="749" r="3.5" fill="#e34c26"/>
-    <text x="653" y="753" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="754" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="754" text-anchor="middle" class="rt">Jan 25, 2026</text>
-    <rect x="4" y="768" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="806" x2="882" y2="806" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="792" class="rn">trinity-exam-branch-main</text>
-    <text x="278" y="792" class="rd">—</text>
-    <rect x="596" y="776" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="787" r="3.5" fill="#e34c26"/>
-    <text x="653" y="791" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="792" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="792" text-anchor="middle" class="rt">Jan 02, 2026</text>
-    <line x1="18" y1="844" x2="882" y2="844" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="830" class="rn">miraiarxr</text>
-    <text x="278" y="830" class="rd">—</text>
-    <rect x="596" y="814" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="825" r="3.5" fill="#e34c26"/>
-    <text x="653" y="829" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="830" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="830" text-anchor="middle" class="rt">Dec 27, 2025</text>
-    <rect x="4" y="844" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="882" x2="882" y2="882" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="868" class="rn">website-SaiElite</text>
-    <text x="278" y="868" class="rd">—</text>
-    <rect x="596" y="852" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="863" r="3.5" fill="#e34c26"/>
-    <text x="653" y="867" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="868" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="868" text-anchor="middle" class="rt">Mar 11, 2025</text>
-    <line x1="18" y1="920" x2="882" y2="920" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="906" class="rn">Wishes</text>
-    <text x="278" y="906" class="rd">—</text>
-    <rect x="596" y="890" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="901" r="3.5" fill="#e34c26"/>
-    <text x="653" y="905" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="906" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="906" text-anchor="middle" class="rt">Mar 11, 2025</text>
-    <rect x="4" y="920" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="958" x2="882" y2="958" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="944" class="rn">SaiOrganix</text>
-    <text x="278" y="944" class="rd">—</text>
-    <rect x="596" y="928" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="939" r="3.5" fill="#e34c26"/>
-    <text x="653" y="943" text-anchor="middle" class="rl">HTML</text>
-    <text x="752" y="944" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="944" text-anchor="middle" class="rt">Mar 11, 2025</text>
-    <line x1="18" y1="996" x2="882" y2="996" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="982" class="rn">termux-setup</text>
-    <text x="278" y="982" class="rd">—</text>
-    <rect x="596" y="966" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#000080" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="977" r="3.5" fill="#000080"/>
-    <text x="653" y="981" text-anchor="middle" class="rl">Lua</text>
-    <text x="752" y="982" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="982" text-anchor="middle" class="rt">Jan 28, 2025</text>
-    <rect x="4" y="996" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
-    <line x1="18" y1="1034" x2="882" y2="1034" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
-    <text x="22" y="1020" class="rn">python-lab</text>
-    <text x="278" y="1020" class="rd">R22 regulations python lab programs</text>
-    <rect x="596" y="1004" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="1015" r="3.5" fill="#3572A5"/>
-    <text x="653" y="1019" text-anchor="middle" class="rl">Python</text>
-    <text x="752" y="1020" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="1020" text-anchor="middle" class="rt">Aug 06, 2024</text>
-    <text x="22" y="1058" class="rn">pps-lab</text>
-    <text x="278" y="1058" class="rd">R22 pps lab programs</text>
-    <rect x="596" y="1042" width="106" height="22" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#555555" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="609" cy="1053" r="3.5" fill="#555555"/>
-    <text x="653" y="1057" text-anchor="middle" class="rl">C</text>
-    <text x="752" y="1058" text-anchor="middle" class="rs">★ 0</text>
-    <text x="838" y="1058" text-anchor="middle" class="rt">Jul 31, 2024</text>
+    <text x="24" y="28" class="th">REPOSITORY</text>
+    <text x="587" y="28" text-anchor="middle" class="th">LANGUAGE</text>
+    <text x="726" y="28" text-anchor="middle" class="th">STARS</text>
+    <text x="830" y="28" text-anchor="middle" class="th">LAST ACTIVE</text>
+    
+    <line x1="20" y1="84" x2="880" y2="84" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="70" class="rn">RiddleNote</text>
+    <rect x="520" y="54" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#f1e05a" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="65" r="3.5" fill="#f1e05a"/>
+    <text x="593" y="69" text-anchor="middle" class="rl">JavaScript</text>
+    <text x="726" y="70" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="70" text-anchor="middle" class="rt">Dec 25, 2026</text>
+<rect x="4" y="84" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="122" x2="880" y2="122" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="108" class="rn">DMA-Mini-Project</text>
+    <rect x="520" y="92" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#ff3e00" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="103" r="3.5" fill="#ff3e00"/>
+    <text x="593" y="107" text-anchor="middle" class="rl">Svelte</text>
+    <text x="726" y="108" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="108" text-anchor="middle" class="rt">Dec 24, 2026</text>
+
+    <line x1="20" y1="160" x2="880" y2="160" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="146" class="rn">LightPhishAI</text>
+    <rect x="520" y="130" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="141" r="3.5" fill="#3572A5"/>
+    <text x="593" y="145" text-anchor="middle" class="rl">Python</text>
+    <text x="726" y="146" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="146" text-anchor="middle" class="rt">Dec 23, 2026</text>
+<rect x="4" y="160" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="198" x2="880" y2="198" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="184" class="rn">MedPhishGuard</text>
+    <rect x="520" y="168" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#DA5B0B" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="179" r="3.5" fill="#DA5B0B"/>
+    <text x="593" y="183" text-anchor="middle" class="rl">Jupyter Not…</text>
+    <text x="726" y="184" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="184" text-anchor="middle" class="rt">Dec 21, 2026</text>
+
+    <line x1="20" y1="236" x2="880" y2="236" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="222" class="rn">rd</text>
+    <rect x="520" y="206" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="217" r="3.5" fill="#3178c6"/>
+    <text x="593" y="221" text-anchor="middle" class="rl">TypeScript</text>
+    <text x="726" y="222" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="222" text-anchor="middle" class="rt">Nov 11, 2026</text>
+<rect x="4" y="236" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="274" x2="880" y2="274" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="260" class="rn">MutationHunter</text>
+    <rect x="520" y="244" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="255" r="3.5" fill="#3572A5"/>
+    <text x="593" y="259" text-anchor="middle" class="rl">Python</text>
+    <text x="726" y="260" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="260" text-anchor="middle" class="rt">Oct 29, 2026</text>
+
+    <line x1="20" y1="312" x2="880" y2="312" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="298" class="rn">tcek-website</text>
+    <rect x="520" y="282" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#4F5D95" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="293" r="3.5" fill="#4F5D95"/>
+    <text x="593" y="297" text-anchor="middle" class="rl">PHP</text>
+    <text x="726" y="298" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="298" text-anchor="middle" class="rt">Oct 27, 2026</text>
+<rect x="4" y="312" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="350" x2="880" y2="350" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="336" class="rn">chx-art</text>
+    <rect x="520" y="320" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="331" r="3.5" fill="#3178c6"/>
+    <text x="593" y="335" text-anchor="middle" class="rl">TypeScript</text>
+    <text x="726" y="336" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="336" text-anchor="middle" class="rt">Oct 23, 2026</text>
+
+    <line x1="20" y1="388" x2="880" y2="388" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="374" class="rn">cheery-v1</text>
+    <rect x="520" y="358" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#4F5D95" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="369" r="3.5" fill="#4F5D95"/>
+    <text x="593" y="373" text-anchor="middle" class="rl">PHP</text>
+    <text x="726" y="374" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="374" text-anchor="middle" class="rt">Oct 18, 2026</text>
+<rect x="4" y="388" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="426" x2="880" y2="426" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="412" class="rn">Engiverse</text>
+    <rect x="520" y="396" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="407" r="3.5" fill="#3178c6"/>
+    <text x="593" y="411" text-anchor="middle" class="rl">TypeScript</text>
+    <text x="726" y="412" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="412" text-anchor="middle" class="rt">Oct 05, 2026</text>
+
+    <line x1="20" y1="464" x2="880" y2="464" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="450" class="rn">debugging_cour</text>
+    <rect x="520" y="434" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#ff3e00" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="445" r="3.5" fill="#ff3e00"/>
+    <text x="593" y="449" text-anchor="middle" class="rl">Svelte</text>
+    <text x="726" y="450" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="450" text-anchor="middle" class="rt">Sep 28, 2026</text>
+<rect x="4" y="464" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="502" x2="880" y2="502" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="488" class="rn">r25-java-programming-lab</text>
+    <rect x="520" y="472" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#239dad" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="483" r="3.5" fill="#239dad"/>
+    <text x="593" y="487" text-anchor="middle" class="rl">Typst</text>
+    <text x="726" y="488" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="488" text-anchor="middle" class="rt">Sep 05, 2026</text>
+
+    <line x1="20" y1="540" x2="880" y2="540" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="526" class="rn">sent-offer-cer</text>
+    <rect x="520" y="510" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#f1e05a" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="521" r="3.5" fill="#f1e05a"/>
+    <text x="593" y="525" text-anchor="middle" class="rl">JavaScript</text>
+    <text x="726" y="526" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="526" text-anchor="middle" class="rt">Aug 06, 2026</text>
+<rect x="4" y="540" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="578" x2="880" y2="578" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="564" class="rn">Tcek-exam-branch</text>
+    <rect x="520" y="548" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="559" r="3.5" fill="#e34c26"/>
+    <text x="593" y="563" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="564" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="564" text-anchor="middle" class="rt">Aug 05, 2026</text>
+
+    <line x1="20" y1="616" x2="880" y2="616" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="602" class="rn">charan.sketches</text>
+    <rect x="520" y="586" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3178c6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="597" r="3.5" fill="#3178c6"/>
+    <text x="593" y="601" text-anchor="middle" class="rl">TypeScript</text>
+    <text x="726" y="602" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="602" text-anchor="middle" class="rt">Jul 07, 2026</text>
+<rect x="4" y="616" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="654" x2="880" y2="654" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="640" class="rn">tcek.in-php</text>
+    <rect x="520" y="624" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#4F5D95" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="635" r="3.5" fill="#4F5D95"/>
+    <text x="593" y="639" text-anchor="middle" class="rl">PHP</text>
+    <text x="726" y="640" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="640" text-anchor="middle" class="rt">Jul 01, 2026</text>
+
+    <line x1="20" y1="692" x2="880" y2="692" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="678" class="rn">portfolio-v.2</text>
+    <rect x="520" y="662" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#663399" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="673" r="3.5" fill="#663399"/>
+    <text x="593" y="677" text-anchor="middle" class="rl">CSS</text>
+    <text x="726" y="678" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="678" text-anchor="middle" class="rt">Jun 29, 2026</text>
+<rect x="4" y="692" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="730" x2="880" y2="730" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="716" class="rn">research-py</text>
+    <rect x="520" y="700" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="711" r="3.5" fill="#14B8A6"/>
+    <text x="593" y="715" text-anchor="middle" class="rl">Markdown</text>
+    <text x="726" y="716" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="716" text-anchor="middle" class="rt">Jan 29, 2026</text>
+
+    <line x1="20" y1="768" x2="880" y2="768" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="754" class="rn">tcek.in</text>
+    <rect x="520" y="738" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="749" r="3.5" fill="#e34c26"/>
+    <text x="593" y="753" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="754" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="754" text-anchor="middle" class="rt">Jan 25, 2026</text>
+<rect x="4" y="768" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="806" x2="880" y2="806" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="792" class="rn">trinity-exam-branch-main</text>
+    <rect x="520" y="776" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="787" r="3.5" fill="#e34c26"/>
+    <text x="593" y="791" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="792" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="792" text-anchor="middle" class="rt">Jan 02, 2026</text>
+
+    <line x1="20" y1="844" x2="880" y2="844" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="830" class="rn">miraiarxr</text>
+    <rect x="520" y="814" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="825" r="3.5" fill="#e34c26"/>
+    <text x="593" y="829" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="830" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="830" text-anchor="middle" class="rt">Dec 27, 2025</text>
+<rect x="4" y="844" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="882" x2="880" y2="882" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="868" class="rn">website-SaiElite</text>
+    <rect x="520" y="852" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="863" r="3.5" fill="#e34c26"/>
+    <text x="593" y="867" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="868" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="868" text-anchor="middle" class="rt">Mar 11, 2025</text>
+
+    <line x1="20" y1="920" x2="880" y2="920" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="906" class="rn">Wishes</text>
+    <rect x="520" y="890" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="901" r="3.5" fill="#e34c26"/>
+    <text x="593" y="905" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="906" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="906" text-anchor="middle" class="rt">Mar 11, 2025</text>
+<rect x="4" y="920" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="958" x2="880" y2="958" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="944" class="rn">SaiOrganix</text>
+    <rect x="520" y="928" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#e34c26" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="939" r="3.5" fill="#e34c26"/>
+    <text x="593" y="943" text-anchor="middle" class="rl">HTML</text>
+    <text x="726" y="944" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="944" text-anchor="middle" class="rt">Mar 11, 2025</text>
+
+    <line x1="20" y1="996" x2="880" y2="996" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="982" class="rn">termux-setup</text>
+    <rect x="520" y="966" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#000080" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="977" r="3.5" fill="#000080"/>
+    <text x="593" y="981" text-anchor="middle" class="rl">Lua</text>
+    <text x="726" y="982" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="982" text-anchor="middle" class="rt">Jan 28, 2025</text>
+<rect x="4" y="996" width="892" height="38" fill="#f1f5f9" fill-opacity="0.68"/>
+    <line x1="20" y1="1034" x2="880" y2="1034" stroke="#0f172a" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="24" y="1020" class="rn">python-lab</text>
+    <rect x="520" y="1004" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="1015" r="3.5" fill="#3572A5"/>
+    <text x="593" y="1019" text-anchor="middle" class="rl">Python</text>
+    <text x="726" y="1020" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="1020" text-anchor="middle" class="rt">Aug 06, 2024</text>
+
+    
+    <text x="24" y="1058" class="rn">pps-lab</text>
+    <rect x="520" y="1042" width="134" height="22" rx="11" fill="#ffffff" fill-opacity="0.85" stroke="#555555" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="534" cy="1053" r="3.5" fill="#555555"/>
+    <text x="593" y="1057" text-anchor="middle" class="rl">C</text>
+    <text x="726" y="1058" text-anchor="middle" class="rs">★ 0</text>
+    <text x="830" y="1058" text-anchor="middle" class="rt">Jul 31, 2024</text>
   </g>
   <rect x="1" y="1" width="898" height="1080" rx="20" fill="none" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
 </svg>
