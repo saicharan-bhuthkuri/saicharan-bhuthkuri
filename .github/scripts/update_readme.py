@@ -377,7 +377,7 @@ def render_header(
     priv_count: int,
     contrib: dict,
     langs_count: int,
-    linkedin_followers: str = "4,461",
+    linkedin_followers: str = "4500+",
 ) -> None:
     t = THEMES[theme_key]
     followers = profile.get("followers", 0)
@@ -1203,7 +1203,7 @@ def main() -> None:
             {"name": user, "private": False, "description": "Explore more repositories on GitHub", "language": "Markdown", "stargazers_count": 0, "pushed_at": ""}
         )
 
-    linkedin_followers = (os.environ.get("LINKEDIN_FOLLOWERS") or "4,461").strip()
+    linkedin_followers = (os.environ.get("LINKEDIN_FOLLOWERS") or "4500+").strip()
     synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
     for theme_key in ("dark", "light"):
         render_header(
