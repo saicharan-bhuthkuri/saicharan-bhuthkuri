@@ -15,7 +15,7 @@
   <line x1="234" y1="2.6" x2="400" y2="2.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
   <rect x="230" y="22" width="44" height="44" rx="13" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.28" stroke-width="1"/>
   <g transform="translate(242, 34)"><g transform="scale(0.8333)" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></g></g>
-  <text x="286" y="42" class="sv">1,028</text>
+  <text x="286" y="42" class="sv">1,029</text>
   <text x="286" y="60" class="sl">Contributions</text>
   <rect x="2" y="100" width="202" height="84" rx="18" fill="#0f172a" fill-opacity="0.045"/>
   <rect x="2" y="96" width="202" height="84" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
