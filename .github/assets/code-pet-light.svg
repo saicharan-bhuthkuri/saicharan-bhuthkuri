@@ -72,7 +72,7 @@
   <rect x="734" y="236" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#dea584" stroke-opacity="0.55" stroke-width="1"/>
   <circle cx="748" cy="248" r="3.8" fill="#dea584"/>
   <text x="792" y="252" text-anchor="middle" class="pill">Rust</text>
-  <text x="34" y="328" class="big">1,030</text>
+  <text x="34" y="328" class="big">1,031</text>
   <text x="116" y="326" class="sub">contributions this year  •  active</text>
   <text x="34" y="348" class="dim">40/53 active weeks  •  21 languages used</text>
   <text x="582" y="308" class="sl">STREAK 5/13 WEEKS</text>
