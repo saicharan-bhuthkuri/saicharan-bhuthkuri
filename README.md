@@ -49,18 +49,21 @@
 </div>
 
 <details>
-  <summary><b>Read full bio</b></summary>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-bio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-bio-light.svg" />
+      <img src=".github/assets/summary-bio.svg" width="96%" align="middle" alt="Read Full Bio" />
+    </picture>
+  </summary>
   <br />
-
-  > *"Most websites look good—or work well. Very few do both."*
-
-  I'm **Saicharan Bhuthkuri** (He/Him), a **Web Developer**, **Graphic Designer**, **Freelancer**, and **Digital Creator** helping startups &amp; businesses turn ideas into high-performance websites by combining clean development with thoughtful design.
-
-  Currently pursuing a **B.Tech in Artificial Intelligence &amp; Machine Learning (AI &amp; ML)**, I'm building a strong technical foundation while applying what I learn to real projects. My work spans modern web development, UI/UX design, branding, graphic design, and digital content creation.
-
-  I enjoy turning ideas into products that are fast, user-friendly, and visually engaging — functional, scalable, and centered around real user needs. I believe the best digital products are created where technology, creativity, and user experience come together.
-
-  Always open to collaborating on **freelance projects, innovative ideas, internships**, and opportunities to create something impactful together. Let's connect on [LinkedIn](https://www.linkedin.com/in/saicharan-bhuthkuri/).
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/full-bio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/full-bio-light.svg" />
+      <img src=".github/assets/full-bio.svg" width="100%" alt="Saicharan Bhuthkuri — Full Bio" />
+    </picture>
+  </div>
 </details>
 
 <br />
@@ -75,7 +78,11 @@
   </picture>
 </div>
 
-<p align="left"><sub><b>OPEN SOURCE · PUBLIC</b></sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/label-public.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/label-public-light.svg" />
+  <img src=".github/assets/label-public.svg" width="100%" alt="Open Source • Public" />
+</picture>
 
 <!-- PUBLIC_PROJECTS:START -->
 <table width="100%">
@@ -122,7 +129,11 @@
 </table>
 <!-- PUBLIC_PROJECTS:END -->
 
-<p align="left"><sub><b>PRIVATE LABS · PRIVATE</b></sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/label-private.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/label-private-light.svg" />
+  <img src=".github/assets/label-private.svg" width="100%" alt="Private Labs • Private" />
+</picture>
 
 <!-- PRIVATE_PROJECTS:START -->
 <div align="center">
@@ -139,7 +150,13 @@
 
 <!-- REPO_LIST:START -->
 <details>
-  <summary><b>🌐 Public Repositories (27)</b></summary>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-public.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-public-light.svg" />
+      <img src=".github/assets/summary-public.svg" width="96%" align="middle" alt="Public Repositories (27)" />
+    </picture>
+  </summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos.svg" />
@@ -151,7 +168,13 @@
 <br />
 
 <details>
-  <summary><b>🔐 Private Repositories (3)</b></summary>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-private.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-private-light.svg" />
+      <img src=".github/assets/summary-private.svg" width="96%" align="middle" alt="Private Repositories (3)" />
+    </picture>
+  </summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/private-repos.svg" />

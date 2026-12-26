@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" width="900" height="302" fill="none">
+  <style>
+    .ey { font: 700 9.8px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; letter-spacing: 1.3px; }
+    .qt { font: 700 14px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .bd { font: 400 12.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .em { font-weight: 700; fill: #0f172a; }
+    .tg { font: 600 10.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0d9488; }
+  </style>
+  <defs>
+    <clipPath id="fb-cl-light"><rect x="1" y="1" width="898" height="292" rx="22"/></clipPath>
+    <linearGradient id="fb-bar-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <radialGradient id="fb-gl1-light" cx="0.1" cy="0.12" r="0.45"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.08"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fb-gl2-light" cx="0.92" cy="0.90" r="0.42"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.08"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="5" width="898" height="292" rx="22" fill="#0f172a" fill-opacity="0.04"/>
+  <g clip-path="url(#fb-cl-light)">
+    <rect x="1" y="1" width="898" height="292" rx="22" fill="#ffffff" fill-opacity="0.92"/>
+    <rect x="1" y="1" width="898" height="292" fill="url(#fb-gl1-light)"/>
+    <rect x="1" y="1" width="898" height="292" fill="url(#fb-gl2-light)"/>
+    <rect x="28" y="24" width="844" height="46" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="28" y="24" width="4" height="46" rx="2" fill="url(#fb-bar-light)"/>
+    <text x="48" y="52" class="qt">&quot;Most websites look good—or work well. Very few do both.&quot;</text>
+    <text x="854" y="51" text-anchor="end" class="ey">SAICHARAN BHUTHKURI  •  HE/HIM</text>
+    <text x="28" y="102" class="bd">I&#39;m <tspan class="em">Saicharan Bhuthkuri</tspan>, a <tspan class="em">Web Developer</tspan>, <tspan class="em">Graphic Designer</tspan>, <tspan class="em">Freelancer</tspan>, and <tspan class="em">Digital Creator</tspan> helping startups &amp;</text>
+    <text x="28" y="122" class="bd">businesses turn ideas into high-performance websites by combining clean development with thoughtful design.</text>
+    <text x="28" y="152" class="bd">Currently pursuing a <tspan class="em">B.Tech in Artificial Intelligence &amp; Machine Learning (AI &amp; ML)</tspan>, I&#39;m building a strong technical</text>
+    <text x="28" y="172" class="bd">foundation while applying what I learn to real projects — spanning web development, UI/UX design, branding,</text>
+    <text x="28" y="192" class="bd">graphic design, and digital content creation.</text>
+    <text x="28" y="222" class="bd">I believe the best digital products are created where <tspan class="em">technology, creativity, and user experience</tspan> come together.</text>
+    <line x1="28" y1="242" x2="872" y2="242" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="28" y="268" class="bd">Open to collaborating on:</text>
+    <rect x="196" y="252" width="124" height="23" rx="11.5" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="258" y="267" text-anchor="middle" class="tg">Freelance Projects</text>
+    <rect x="330" y="252" width="118" height="23" rx="11.5" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="389" y="267" text-anchor="middle" class="tg" style="fill:#6d28d9">Innovative Ideas</text>
+    <rect x="458" y="252" width="96" height="23" rx="11.5" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="506" y="267" text-anchor="middle" class="tg">Internships</text>
+  </g>
+  <rect x="1" y="1" width="898" height="292" rx="22" fill="none" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="24" y1="1.6" x2="876" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.9"/>
+</svg>

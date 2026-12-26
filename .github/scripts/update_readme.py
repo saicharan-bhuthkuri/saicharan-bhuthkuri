@@ -155,6 +155,7 @@ ICON_PATHS = {
     "star": '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>',
     "sparkles": '<path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/>',
     "layout": '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
+    "file": '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/>',
     "git": '<circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/>',
 }
 
@@ -981,6 +982,49 @@ def render_repo_table(
     write_svg(base_name, theme_key, svg)
 
 
+def render_summary_bar(
+    base: str, theme_key: str, title: str, subtitle: str, badge_text: str, icon_name: str, accent_key: str
+) -> None:
+    t = THEMES[theme_key]
+    accent = t["purple"] if accent_key == "purple" else t["teal"]
+    accent_txt = t["purple_sec"] if accent_key == "purple" else t["teal_sec"]
+    gl_op = "0.14" if t["name"] == "dark" else "0.08"
+    w, h = 868, 54
+    badge_w = max(82, int(len(badge_text) * 7.6 + 26))
+    badge_x = w - 48 - badge_w
+    shadow = (
+        f'<rect x="1" y="4" width="{w - 2}" height="{h - 4}" rx="16" fill="#0f172a" fill-opacity="{t["shadow_op"]}"/>\n  '
+        if t["name"] == "light"
+        else ""
+    )
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" fill="none">
+  <style>
+    .st {{ font: 700 13.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: -0.2px; }}
+    .ss {{ font: 400 11.2px {FONT_BODY}; fill: {t["text_dim"]}; }}
+    .sb {{ font: 700 9.6px {FONT_HEAD}; fill: {accent_txt}; letter-spacing: 0.9px; }}
+  </style>
+  <defs>
+    <clipPath id="sm-cl-{base}-{t["name"]}"><rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16"/></clipPath>
+    <radialGradient id="sm-gl-{base}-{t["name"]}" cx="0.06" cy="0.5" r="0.34"><stop offset="0%" stop-color="{accent}" stop-opacity="{gl_op}"/><stop offset="100%" stop-color="{accent}" stop-opacity="0"/></radialGradient>
+  </defs>
+  {shadow}<g clip-path="url(#sm-cl-{base}-{t["name"]})">
+    <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="{t["card"]}" fill-opacity="{t["card_op"]}"/>
+    <rect x="1" y="1" width="{w - 2}" height="{h - 4}" fill="url(#sm-gl-{base}-{t["name"]})"/>
+    <rect x="1" y="12" width="3.5" height="{h - 26}" rx="1.75" fill="{accent}"/>
+    <rect x="18" y="10" width="32" height="32" rx="10" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
+    <g transform="translate(26, 18) scale(0.6667)" fill="none" stroke="{accent_txt}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">{ICON_PATHS.get(icon_name, "")}</g>
+    <text x="62" y="25" class="st">{esc(title)}</text>
+    <text x="62" y="40" class="ss">{esc(subtitle)}</text>
+    <rect x="{badge_x}" y="15" width="{badge_w}" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="{badge_x + badge_w / 2:.1f}" y="29.5" text-anchor="middle" class="sb">{esc(badge_text)}</text>
+    <path d="M{w - 30} 23 L{w - 24} 29 L{w - 18} 23" fill="none" stroke="{t["text_muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
+  <line x1="18" y1="1.6" x2="{w - 18}" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.8"/>
+</svg>"""
+    write_svg(base, theme_key, svg)
+
+
 def render_cta_banner(theme_key: str, profile: dict) -> None:
     t = THEMES[theme_key]
     blog = re.sub(r"^https?://", "", (profile.get("blog") or "saivortex.web.app").strip()).rstrip("/")
@@ -1156,6 +1200,24 @@ def main() -> None:
         render_code_pet(theme_key, user, contrib, top_langs, gh_colors)
         render_repo_table(public_repos, "public-repos", theme_key, gh_colors, is_private=False)
         render_repo_table(private_repos, "private-repos", theme_key, gh_colors, is_private=True)
+        render_summary_bar(
+            "summary-public",
+            theme_key,
+            "Public Repositories",
+            "Open-source repositories synced live from GitHub",
+            f"{len(public_repos)} REPOS",
+            "globe",
+            "teal",
+        )
+        render_summary_bar(
+            "summary-private",
+            theme_key,
+            "Private Repositories",
+            "Private builds & active labs synced from GitHub",
+            f"{len(private_repos)} REPOS",
+            "lock",
+            "purple",
+        )
         render_cta_banner(theme_key, profile)
         render_footer(theme_key, user, profile, synced_at)
 
@@ -1192,18 +1254,24 @@ def main() -> None:
         "<!-- PRIVATE_PROJECTS:END -->"
     )
 
+    pub_sum_pic = picture_tag("summary-public", f"Public Repositories ({len(public_repos)})", indent="    ").replace('width="100%"', 'width="96%" align="middle"')
+    priv_sum_pic = picture_tag("summary-private", f"Private Repositories ({len(private_repos)})", indent="    ").replace('width="100%"', 'width="96%" align="middle"')
     pub_table_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="  ")
     priv_table_pic = picture_tag("private-repos", f"Private Repositories ({len(private_repos)})", indent="  ")
     repo_list_md = (
         "<!-- REPO_LIST:START -->\n"
         "<details>\n"
-        f"  <summary><b>🌐 Public Repositories ({len(public_repos)})</b></summary>\n"
+        "  <summary>\n"
+        f"{pub_sum_pic}\n"
+        "  </summary>\n"
         "  <br />\n"
         f"{pub_table_pic}\n"
         "</details>\n\n"
         "<br />\n\n"
         "<details>\n"
-        f"  <summary><b>🔐 Private Repositories ({len(private_repos)})</b></summary>\n"
+        "  <summary>\n"
+        f"{priv_sum_pic}\n"
+        "  </summary>\n"
         "  <br />\n"
         f"{priv_table_pic}\n"
         "</details>\n"
