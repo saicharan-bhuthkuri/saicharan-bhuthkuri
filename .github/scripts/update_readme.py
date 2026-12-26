@@ -1975,7 +1975,6 @@ def build_header_links_md(user: str, profile: dict) -> str:
         + nav_pill_link("#archive", "nav-archive", "Archive") + "&nbsp;\n"
         + nav_pill_link("#stack", "nav-stack", "Tech Stack") + "&nbsp;\n"
         + nav_pill_link("#connect", "nav-connect", "Connect") + "&nbsp;\n"
-        + nav_pill_link(f"https://github.com/{user}/{user}/blob/main/MOBILE.md", "nav-mobile", "Mobile View") + "&nbsp;\n"
         + nav_pill_link(href, "nav-site", blog_label) + "\n"
         "</p>\n"
         "<!-- HEADER_LINKS:END -->"
