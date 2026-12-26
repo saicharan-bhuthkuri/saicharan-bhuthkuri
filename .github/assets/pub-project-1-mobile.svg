@@ -7,7 +7,9 @@
     .pdate { font: 500 11.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
     .pgo { font: 700 13px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; }
   </style>
-  <defs><radialGradient id="pubm-gl-0-dark" cx="0.92" cy="0.14" r="0.65"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.18"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient></defs>
+  <defs>
+    <radialGradient id="pubm-gl-0-dark" cx="0.92" cy="0.14" r="0.65"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.18"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
   <rect x="1" y="1" width="258" height="162" rx="20" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="21" y1="1.6" x2="239" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <rect x="2" y="2" width="256" height="160" rx="19" fill="url(#pubm-gl-0-dark)"/>

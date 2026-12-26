@@ -7,13 +7,13 @@
     .rt { font: 500 11.4px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
   </style>
   <defs>
-    <linearGradient id="rtm-ln-public-repos-mobile-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
-    <clipPath id="rtm-cl-public-repos-mobile-dark"><rect x="2" y="2" width="416" height="1720" rx="18"/></clipPath>
+    <linearGradient id="rtm-ln-public-repos-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <clipPath id="rtm-cl-public-repos-dark"><rect x="2" y="2" width="416" height="1720" rx="18"/></clipPath>
   </defs>
-  <g clip-path="url(#rtm-cl-public-repos-mobile-dark)">
+  <g clip-path="url(#rtm-cl-public-repos-dark)">
     <rect x="2" y="2" width="416" height="1720" rx="18" fill="#0d1321"/>
     <rect x="2" y="2" width="416" height="40" fill="#090d16"/>
-    <line x1="2" y1="42" x2="418" y2="42" stroke="url(#rtm-ln-public-repos-mobile-dark)" stroke-width="1.5" stroke-opacity="0.7"/>
+    <line x1="2" y1="42" x2="418" y2="42" stroke="url(#rtm-ln-public-repos-dark)" stroke-width="1.5" stroke-opacity="0.7"/>
     <text x="18" y="27" class="th">REPOSITORY</text>
     <text x="402" y="27" text-anchor="end" class="th">STARS  •  ACTIVE</text>
     <line x1="18" y1="104" x2="402" y2="104" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9"/>

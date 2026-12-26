@@ -12,12 +12,12 @@
   <text x="22" y="54" class="sub">21 languages across 30 repositories</text>
   <rect x="22" y="70" width="376" height="12" rx="6" fill="#0b1220"/>
   <rect x="22" y="70" width="145" height="12" rx="6" fill="#f1e05a"/>
-  <rect x="169" y="70" width="62" height="12" rx="6" fill="#3178c6"/>
-  <rect x="233" y="70" width="47" height="12" rx="6" fill="#4F5D95"/>
-  <rect x="282" y="70" width="24" height="12" rx="6" fill="#663399"/>
-  <rect x="308" y="70" width="24" height="12" rx="6" fill="#ff3e00"/>
-  <rect x="334" y="70" width="21" height="12" rx="6" fill="#e34c26"/>
-  <rect x="357" y="70" width="39" height="12" rx="6" fill="#6b7280"/>
+  <rect x="169" y="70" width="60" height="12" rx="6" fill="#3178c6"/>
+  <rect x="231" y="70" width="46" height="12" rx="6" fill="#4F5D95"/>
+  <rect x="279" y="70" width="23" height="12" rx="6" fill="#663399"/>
+  <rect x="304" y="70" width="23" height="12" rx="6" fill="#ff3e00"/>
+  <rect x="329" y="70" width="20" height="12" rx="6" fill="#e34c26"/>
+  <rect x="351" y="70" width="45" height="12" rx="6" fill="#6b7280"/>
   <circle cx="26" cy="100" r="4.5" fill="#f1e05a"/>
   <text x="37" y="104" class="leg">JavaScript <tspan fill="#6b7280">39%</tspan></text>
   <circle cx="218" cy="100" r="4.5" fill="#3178c6"/>
