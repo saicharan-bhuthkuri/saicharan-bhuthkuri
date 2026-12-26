@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 32" width="112" height="32" fill="none">
+  <style>.lbl { font: 600 11.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #e5e7eb; letter-spacing: 0.1px; }</style>
+  <rect x="0.75" y="0.75" width="110.5" height="30.5" rx="16" fill="#111827" stroke="#7c3aed" stroke-opacity="0.38" stroke-width="1.1"/>
+  <rect x="1.5" y="1.5" width="109" height="29" rx="15" fill="#7c3aed" fill-opacity="0.09"/>
+  <g transform="translate(13, 8.5) scale(0.625)" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></g>
+  <text x="34" y="20" class="lbl">Mobile View</text>
+</svg>

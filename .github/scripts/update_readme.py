@@ -990,9 +990,9 @@ def render_summary_bar(
     accent = t["purple"] if accent_key == "purple" else t["teal"]
     accent_txt = t["purple_sec"] if accent_key == "purple" else t["teal_sec"]
     gl_op = "0.14" if t["name"] == "dark" else "0.08"
-    w, h = 868, 54
+    w, h = 900, 54
     badge_w = max(82, int(len(badge_text) * 7.6 + 26))
-    badge_x = w - 48 - badge_w
+    badge_x = w - 18 - badge_w
     shadow = (
         f'<rect x="1" y="4" width="{w - 2}" height="{h - 4}" rx="16" fill="#0f172a" fill-opacity="{t["shadow_op"]}"/>\n  '
         if t["name"] == "light"
@@ -1018,7 +1018,6 @@ def render_summary_bar(
     <text x="64" y="40" class="ss">{esc(subtitle)}</text>
     <rect x="{badge_x}" y="15" width="{badge_w}" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
     <text x="{badge_x + badge_w / 2:.1f}" y="29.5" text-anchor="middle" class="sb">{esc(badge_text)}</text>
-    <path d="M{w - 30} 23 L{w - 24} 29 L{w - 18} 23" fill="none" stroke="{t["text_muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <line x1="18" y1="1.6" x2="{w - 18}" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.8"/>
@@ -1111,13 +1110,47 @@ def render_footer(theme_key: str, user: str, profile: dict, synced_at: str) -> N
 def picture_tag(base: str, alt: str, indent: str = "") -> str:
     return (
         f'{indent}<picture>\n'
-        f'{indent}  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/{base}-mobile.svg" />\n'
-        f'{indent}  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/{base}-mobile-light.svg" />\n'
         f'{indent}  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/{base}.svg" />\n'
         f'{indent}  <source media="(prefers-color-scheme: light)" srcset=".github/assets/{base}-light.svg" />\n'
         f'{indent}  <img src=".github/assets/{base}.svg" width="100%" alt="{esc(alt)}" />\n'
         f'{indent}</picture>'
     )
+
+
+def write_mobile_readme(user: str, desktop_md: str) -> None:
+    mobile_md = desktop_md.replace(
+        f'<a href="https://github.com/{user}/{user}/blob/main/MOBILE.md"><picture>'
+        f'<source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-mobile.svg" />'
+        f'<source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-mobile-light.svg" />'
+        f'<img src=".github/assets/nav-mobile.svg" height="30" alt="Mobile View" />'
+        f'</picture></a>',
+        f'<a href="https://github.com/{user}"><picture>'
+        f'<source media="(prefers-color-scheme: dark)" srcset=".github/assets/nav-desktop.svg" />'
+        f'<source media="(prefers-color-scheme: light)" srcset=".github/assets/nav-desktop-light.svg" />'
+        f'<img src=".github/assets/nav-desktop.svg" height="30" alt="Desktop View" />'
+        f'</picture></a>',
+    )
+
+    def _swap_to_mobile(m):
+        ind1, base, ind2, ind3 = m.group(1), m.group(2), m.group(3), m.group(4)
+        if os.path.exists(os.path.join(ASSETS_DIR, f"{base}-mobile.svg")) and os.path.exists(
+            os.path.join(ASSETS_DIR, f"{base}-mobile-light.svg")
+        ):
+            return (
+                f"<picture>\n"
+                f'{ind1}<source media="(prefers-color-scheme: dark)" srcset=".github/assets/{base}-mobile.svg" />\n'
+                f'{ind2}<source media="(prefers-color-scheme: light)" srcset=".github/assets/{base}-mobile-light.svg" />\n'
+                f'{ind3}<img src=".github/assets/{base}-mobile.svg"'
+            )
+        return m.group(0)
+
+    mobile_md = re.sub(
+        r'<picture>\r?\n([ \t]*)<source media="\(prefers-color-scheme: dark\)" srcset="\.github/assets/([a-z0-9-]+)\.svg" />\r?\n([ \t]*)<source media="\(prefers-color-scheme: light\)" srcset="\.github/assets/\2-light\.svg" />\r?\n([ \t]*)<img src="\.github/assets/\2\.svg"',
+        _swap_to_mobile,
+        mobile_md,
+    )
+    with open("MOBILE.md", "w", encoding="utf-8") as f:
+        f.write(mobile_md)
 
 
 def wrap_text(text: str, max_chars: int, max_lines: int = 2) -> list:
@@ -1730,9 +1763,9 @@ def render_summary_bar_mobile(
     accent = t["purple"] if accent_key == "purple" else t["teal"]
     accent_txt = t["purple_sec"] if accent_key == "purple" else t["teal_sec"]
     gl_op = "0.14" if t["name"] == "dark" else "0.08"
-    w, h = 404, 62
+    w, h = 420, 62
     badge_w = max(78, int(len(badge_text) * 7.6 + 24))
-    badge_x = w - 38 - badge_w
+    badge_x = w - 16 - badge_w
     shadow = (
         f'<rect x="1" y="4" width="{w - 2}" height="{h - 4}" rx="16" fill="#0f172a" fill-opacity="{t["shadow_op"]}"/>\n  '
         if t["name"] == "light"
@@ -1758,7 +1791,6 @@ def render_summary_bar_mobile(
     <text x="64" y="45" class="ss">{esc(trunc(subtitle, 32))}</text>
     <rect x="{badge_x}" y="19" width="{badge_w}" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
     <text x="{badge_x + badge_w / 2:.1f}" y="33.5" text-anchor="middle" class="sb">{esc(badge_text)}</text>
-    <path d="M{w - 26} 27 L{w - 20} 33 L{w - 14} 27" fill="none" stroke="{t["text_muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <line x1="18" y1="1.6" x2="{w - 18}" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.8"/>
@@ -1854,6 +1886,7 @@ def build_header_links_md(user: str, profile: dict) -> str:
         + nav_pill_link("#archive", "nav-archive", "Archive") + "&nbsp;\n"
         + nav_pill_link("#stack", "nav-stack", "Tech Stack") + "&nbsp;\n"
         + nav_pill_link("#connect", "nav-connect", "Connect") + "&nbsp;\n"
+        + nav_pill_link(f"https://github.com/{user}/{user}/blob/main/MOBILE.md", "nav-mobile", "Mobile View") + "&nbsp;\n"
         + nav_pill_link(href, "nav-site", blog_label) + "\n"
         "</p>\n"
         "<!-- HEADER_LINKS:END -->"
@@ -2021,27 +2054,21 @@ def main() -> None:
         "<!-- PRIVATE_PROJECTS:END -->"
     )
 
-    pub_sum_pic = picture_tag("summary-public", f"Public Repositories ({len(public_repos)})", indent="    ").replace('width="100%"', 'width="96%" align="middle"')
-    priv_sum_pic = picture_tag("summary-private", f"Private Repositories ({len(private_repos)})", indent="    ").replace('width="100%"', 'width="96%" align="middle"')
+    pub_sum_pic = picture_tag("summary-public", f"Public Repositories ({len(public_repos)})", indent="  ")
+    priv_sum_pic = picture_tag("summary-private", f"Private Repositories ({len(private_repos)})", indent="  ")
     pub_table_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="  ")
     priv_table_pic = picture_tag("private-repos", f"Private Repositories ({len(private_repos)})", indent="  ")
     repo_list_md = (
         "<!-- REPO_LIST:START -->\n"
-        "<details>\n"
-        "  <summary>\n"
+        '<div align="center">\n'
         f"{pub_sum_pic}\n"
-        "  </summary>\n"
-        "  <br />\n"
         f"{pub_table_pic}\n"
-        "</details>\n\n"
+        "</div>\n\n"
         "<br />\n\n"
-        "<details>\n"
-        "  <summary>\n"
+        '<div align="center">\n'
         f"{priv_sum_pic}\n"
-        "  </summary>\n"
-        "  <br />\n"
         f"{priv_table_pic}\n"
-        "</details>\n"
+        "</div>\n"
         "<!-- REPO_LIST:END -->"
     )
 
@@ -2075,6 +2102,7 @@ def main() -> None:
 
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(content)
+    write_mobile_readme(user, content)
 
 
 if __name__ == "__main__":
