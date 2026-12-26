@@ -377,6 +377,7 @@ def render_header(
     priv_count: int,
     contrib: dict,
     langs_count: int,
+    linkedin_followers: str = "4,461",
 ) -> None:
     t = THEMES[theme_key]
     followers = profile.get("followers", 0)
@@ -445,7 +446,7 @@ def render_header(
   <rect x="262" y="294" width="150" height="40" rx="20" fill="{t["sec_btn_bg"]}" fill-opacity="{t["sec_btn_op"]}" stroke="{t["border"]}" stroke-opacity="{t["border_strong_op"]}" stroke-width="1.2"/>
   <text x="337" y="318.5" text-anchor="middle" class="btn-sec">Explore Repos  ↓</text>
   <circle cx="49" cy="348" r="2.8" fill="{t["teal"]}"/>
-  <text x="58" y="352" class="meta">Hyderabad, India  •  B.Tech AI &amp; ML  •  {followers} followers</text>
+  <text x="58" y="352" class="meta">Hyderabad, India  •  B.Tech AI &amp; ML  •  {esc(linkedin_followers)} LinkedIn  •  {followers} GitHub</text>
   {card_rect(t, 558, 76, 308, 258, 24, True)}
   <rect x="559" y="77" width="306" height="256" rx="23" fill="url(#card-glow-{t["name"]})"/>
   <g class="float">{emblem_svg("hero-em-" + t["name"], 632, 90, 0.67)}</g>
@@ -1025,6 +1026,23 @@ def render_summary_bar(
     write_svg(base, theme_key, svg)
 
 
+def render_social_linkedin_pill(theme_key: str, linkedin_followers: str) -> None:
+    t = THEMES[theme_key]
+    label = f"LinkedIn  •  {linkedin_followers}"
+    w = max(124, int(len(label) * 6.5 + 48))
+    h = 34
+    fill_op = "0.07" if t["name"] == "dark" else "0.05"
+    icon = '<g transform="scale(0.625)" fill="' + t["teal"] + '"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></g>'
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" fill="none">
+  <style>.lbl {{ font: 600 11.5px {FONT_HEAD}; fill: {t["text_main"]}; letter-spacing: 0.1px; }}</style>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="17" fill="{t["card"]}" stroke="{t["teal"]}" stroke-opacity="0.32" stroke-width="1.1"/>
+  <rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="16" fill="{t["teal"]}" fill-opacity="{fill_op}"/>
+  <g transform="translate(13, 9.5)">{icon}</g>
+  <text x="35" y="21" class="lbl">{esc(label)}</text>
+</svg>"""
+    write_svg("social-linkedin", theme_key, svg)
+
+
 def render_cta_banner(theme_key: str, profile: dict) -> None:
     t = THEMES[theme_key]
     blog = re.sub(r"^https?://", "", (profile.get("blog") or "saivortex.web.app").strip()).rstrip("/")
@@ -1185,11 +1203,13 @@ def main() -> None:
             {"name": user, "private": False, "description": "Explore more repositories on GitHub", "language": "Markdown", "stargazers_count": 0, "pushed_at": ""}
         )
 
+    linkedin_followers = (os.environ.get("LINKEDIN_FOLLOWERS") or "4,461").strip()
     synced_at = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
     for theme_key in ("dark", "light"):
         render_header(
-            theme_key, user, profile, len(all_owned), len(public_repos), len(private_repos), contrib, active_langs_count
+            theme_key, user, profile, len(all_owned), len(public_repos), len(private_repos), contrib, active_langs_count, linkedin_followers
         )
+        render_social_linkedin_pill(theme_key, linkedin_followers)
         render_stats_bar(theme_key, len(all_owned), len(public_repos), len(private_repos), total_stars, contrib)
         render_sections(theme_key)
         render_about_bento(theme_key, user, profile)
