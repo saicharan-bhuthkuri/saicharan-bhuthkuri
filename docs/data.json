@@ -2,7 +2,7 @@
   "username": "saicharan-bhuthkuri",
   "displayName": "Saicharan Bhuthkuri",
   "pronouns": "He/Him",
-  "location": "Hyderabad, India",
+  "location": "India",
   "education": "B.Tech AI & ML",
   "blog": "saivortex.web.app",
   "blogUrl": "https://saivortex.web.app",
@@ -12,13 +12,13 @@
   "instagramUrl": "https://www.instagram.com/itz.charan_9",
   "email": "saivortex.dev@gmail.com",
   "githubFollowers": 12,
-  "syncedAt": "Dec 26, 2026 13:04 UTC",
+  "syncedAt": "Dec 26, 2026 13:33 UTC",
   "stats": {
     "totalRepos": 30,
     "publicRepos": 27,
     "privateRepos": 3,
     "totalStars": 0,
-    "contributions": 1026,
+    "contributions": 1028,
     "languagesCount": 21,
     "activeWeeks": 40,
     "totalWeeks": 53,
@@ -99,31 +99,31 @@
       "name": "Rust",
       "color": "#dea584",
       "repos": 1,
-      "pct": 0
+      "pct": 4
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "repos": 1,
-      "pct": 0
+      "pct": 3
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "repos": 8,
-      "pct": 0
+      "pct": 2
     },
     {
       "name": "SCSS",
       "color": "#c6538c",
       "repos": 1,
-      "pct": 0
+      "pct": 1
     },
     {
       "name": "Typst",
       "color": "#239dad",
       "repos": 4,
-      "pct": 0
+      "pct": 1
     },
     {
       "name": "Batchfile",
