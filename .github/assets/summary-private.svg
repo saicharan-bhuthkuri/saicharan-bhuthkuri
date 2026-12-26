@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 54" width="868" height="54" fill="none">
   <style>
     .st { font: 700 13.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.2px; }
     .ss { font: 400 11.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
     .sb { font: 700 9.6px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #a78bfa; letter-spacing: 0.9px; }
   </style>
   <defs>
-    <clipPath id="sm-cl-summary-private-dark"><rect x="1" y="1" width="898" height="50" rx="16"/></clipPath>
+    <clipPath id="sm-cl-summary-private-dark"><rect x="1" y="1" width="866" height="50" rx="16"/></clipPath>
     <radialGradient id="sm-gl-summary-private-dark" cx="0.06" cy="0.5" r="0.34"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.14"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
   </defs>
   <g clip-path="url(#sm-cl-summary-private-dark)">
-    <rect x="1" y="1" width="898" height="50" rx="16" fill="#111827" fill-opacity="0.72"/>
-    <rect x="1" y="1" width="898" height="50" fill="url(#sm-gl-summary-private-dark)"/>
+    <rect x="1" y="1" width="866" height="50" rx="16" fill="#111827" fill-opacity="0.72"/>
+    <rect x="1" y="1" width="866" height="50" fill="url(#sm-gl-summary-private-dark)"/>
     <rect x="7" y="14" width="3" height="24" rx="1.5" fill="#7c3aed"/>
     <rect x="20" y="10" width="32" height="32" rx="10" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-opacity="0.30" stroke-width="1"/>
     <g transform="translate(28, 18) scale(0.6667)" fill="none" stroke="#a78bfa" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>
     <text x="64" y="25" class="st">Private Repositories</text>
-    <text x="64" y="40" class="ss">Private builds &amp; active labs synced from GitHub</text>
-    <rect x="800" y="15" width="82" height="22" rx="11" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-opacity="0.30" stroke-width="1"/>
-    <text x="841.0" y="29.5" text-anchor="middle" class="sb">3 REPOS</text>
+    <text x="64" y="40" class="ss">Click to show or hide • Private builds &amp; active labs</text>
+    <rect x="738" y="15" width="82" height="22" rx="11" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="779.0" y="29.5" text-anchor="middle" class="sb">3 REPOS</text>
+    <path d="M838 23 L844 29 L850 23" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x="1" y="1" width="898" height="50" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
-  <line x1="18" y1="1.6" x2="882" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="1" y="1" width="866" height="50" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="18" y1="1.6" x2="850" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
 </svg>

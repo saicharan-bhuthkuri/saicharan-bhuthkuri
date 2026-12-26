@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saicharan Bhuthkuri — Web Developer, Graphic Designer &amp; Founder @ SaiVortex</title>
+  <meta name="description" content="Saicharan Bhuthkuri — Web Developer, Graphic Designer, Freelancer &amp; AI/ML Student. Live GitHub profile &amp; projects synced automatically." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('sv-theme'); } catch (e) {}
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Blobs -->
+  <div class="ambient" aria-hidden="true">
+    <div class="blob blob-teal"></div>
+    <div class="blob blob-purple"></div>
+    <div class="blob blob-mid"></div>
+  </div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Saicharan Bhuthkuri Home">
+        <svg class="brand-emblem" viewBox="0 0 240 146" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-tl" x1="70" y1="39" x2="120" y2="10" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0d9488"/><stop offset="55%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient>
+            <linearGradient id="nav-tr" x1="120" y1="10" x2="170" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0f766e"/><stop offset="100%" stop-color="#042f2e"/></linearGradient>
+            <linearGradient id="nav-tm" x1="70" y1="42" x2="120" y2="88" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0d9488"/><stop offset="100%" stop-color="#065f5b"/></linearGradient>
+            <linearGradient id="nav-tb" x1="70" y1="90" x2="120" y2="136" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="50%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+            <linearGradient id="nav-pm" x1="120" y1="38" x2="170" y2="86" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333ea"/><stop offset="55%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#4c1d95"/></linearGradient>
+            <linearGradient id="nav-pb" x1="120" y1="136" x2="170" y2="96" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7c3aed"/><stop offset="55%" stop-color="#6d28d9"/><stop offset="100%" stop-color="#4c1d95"/></linearGradient>
+            <linearGradient id="nav-ct" x1="12" y1="73" x2="72" y2="73" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+            <linearGradient id="nav-cp" x1="168" y1="73" x2="228" y2="73" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#nav-ct)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M72 58 L54 44 L28 44"/><path d="M69 68 L42 68 L36 62"/><path d="M72 76 L20 76"/><path d="M72 86 L46 86 L34 98 L24 98"/></g>
+          <g fill="none" stroke="#14b8a6" stroke-width="2.4"><circle cx="24" cy="44" r="3.9"/><circle cx="33" cy="59" r="3.5"/><circle cx="16" cy="76" r="3.9"/><circle cx="20" cy="98" r="3.9"/></g>
+          <g fill="none" stroke="url(#nav-cp)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M168 58 L186 44 L212 44"/><path d="M171 68 L198 68 L204 62"/><path d="M168 76 L220 76"/><path d="M168 86 L194 86 L206 98 L216 98"/></g>
+          <g fill="none" stroke="#7c3aed" stroke-width="2.4"><circle cx="216" cy="44" r="3.9"/><circle cx="207" cy="59" r="3.5"/><circle cx="224" cy="76" r="3.9"/><circle cx="220" cy="98" r="3.9"/></g>
+          <polygon points="70,39 87,49 86.5,63.5 120,83 120,102 70,73" fill="url(#nav-tm)"/>
+          <polygon points="70,40 120,11 120,30 86.5,49.5" fill="url(#nav-tl)"/>
+          <polygon points="120,11 170,40 170,59 120,30" fill="url(#nav-tr)"/>
+          <polygon points="70,87 120,116 120,135 70,106" fill="url(#nav-tb)"/>
+          <polygon points="120,44 103.5,53.5 120,63" fill="#4c1d95"/>
+          <polygon points="120,44 170,73 170,92 153.5,82.5 120,63" fill="url(#nav-pm)"/>
+          <polygon points="120,83 136.5,92.5 120,102" fill="#4c1d95"/>
+          <polygon points="153.5,82.5 170,73 170,106.5 153.5,97" fill="#6d28d9"/>
+          <polygon points="120,116 153.5,96.5 170,106 120,135" fill="url(#nav-pb)"/>
+        </svg>
+        <span class="brand-text" id="nav-handle">@saicharan-bhuthkuri</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Section navigation">
+        <a class="nav-pill" href="#about">About</a>
+        <a class="nav-pill" href="#projects">Projects</a>
+        <a class="nav-pill" href="#archive">Archive</a>
+        <a class="nav-pill" href="#stack">Tech Stack</a>
+        <a class="nav-pill" href="#connect">Connect</a>
+        <a class="nav-pill nav-pill-primary" id="nav-site" href="https://saivortex.web.app" target="_blank" rel="noopener noreferrer">
+          saivortex.web.app
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+        </a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Animated Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#archive">Archive</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#connect">Connect</a>
+        <a class="nav-pill-primary" href="https://saivortex.web.app" target="_blank" rel="noopener noreferrer">saivortex.web.app ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Card (display-only container — only buttons navigate) -->
+    <section class="hero glass glow-border">
+      <div class="hero-top-strip">
+        <div class="hero-id-row">
+          <span class="hero-id" id="hero-handle">@saicharan-bhuthkuri</span>
+          <span class="dot-sep">•</span>
+          <span class="hero-sub">He/Him • Founder @ <strong class="grad-sai">SaiVortex</strong></span>
+        </div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>FREELANCE &amp; INTERNSHIPS</span>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">WEB DEV • GRAPHIC DESIGN • FREELANCER • AI/ML</div>
+          <h1>Hi, I&#39;m Saicharan <span class="grad-hybrid">Bhuthkuri</span></h1>
+          <p class="hero-role">Web Developer • Graphic Designer • Digital Creator</p>
+          <p class="hero-bio">Helping startups &amp; businesses turn ideas into high-performance websites — combining clean development with thoughtful design.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" id="hero-site-btn" href="https://saivortex.web.app" target="_blank" rel="noopener noreferrer">Visit saivortex.web.app ↗</a>
+            <a class="btn btn-secondary" href="#archive">Explore Repos ↓</a>
+          </div>
+          <p class="hero-meta" id="hero-meta">
+            <span class="meta-dot"></span>
+            Hyderabad, India • B.Tech AI &amp; ML • 4500+ LinkedIn • 12 GitHub
+          </p>
+        </div>
+
+        <div class="hero-card glass">
+          <div class="hero-card-glow" aria-hidden="true"></div>
+          <div class="hero-emblem-wrap">
+            <svg class="hero-emblem" viewBox="0 0 240 146" fill="none" aria-label="SaiVortex emblem">
+              <defs>
+                <linearGradient id="hc-tl" x1="70" y1="39" x2="120" y2="10" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0d9488"/><stop offset="55%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient>
+                <linearGradient id="hc-tr" x1="120" y1="10" x2="170" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0f766e"/><stop offset="100%" stop-color="#042f2e"/></linearGradient>
+                <linearGradient id="hc-tm" x1="70" y1="42" x2="120" y2="88" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0d9488"/><stop offset="100%" stop-color="#065f5b"/></linearGradient>
+                <linearGradient id="hc-tb" x1="70" y1="90" x2="120" y2="136" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="50%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+                <linearGradient id="hc-pm" x1="120" y1="38" x2="170" y2="86" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333ea"/><stop offset="55%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#4c1d95"/></linearGradient>
+                <linearGradient id="hc-pb" x1="120" y1="136" x2="170" y2="96" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7c3aed"/><stop offset="55%" stop-color="#6d28d9"/><stop offset="100%" stop-color="#4c1d95"/></linearGradient>
+                <linearGradient id="hc-ct" x1="12" y1="73" x2="72" y2="73" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+                <linearGradient id="hc-cp" x1="168" y1="73" x2="228" y2="73" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+              </defs>
+              <g fill="none" stroke="url(#hc-ct)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M72 58 L54 44 L28 44"/><path d="M69 68 L42 68 L36 62"/><path d="M72 76 L20 76"/><path d="M72 86 L46 86 L34 98 L24 98"/></g>
+              <g fill="none" stroke="#14b8a6" stroke-width="2.4"><circle cx="24" cy="44" r="3.9"/><circle cx="33" cy="59" r="3.5"/><circle cx="16" cy="76" r="3.9"/><circle cx="20" cy="98" r="3.9"/></g>
+              <g fill="none" stroke="url(#hc-cp)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M168 58 L186 44 L212 44"/><path d="M171 68 L198 68 L204 62"/><path d="M168 76 L220 76"/><path d="M168 86 L194 86 L206 98 L216 98"/></g>
+              <g fill="none" stroke="#7c3aed" stroke-width="2.4"><circle cx="216" cy="44" r="3.9"/><circle cx="207" cy="59" r="3.5"/><circle cx="224" cy="76" r="3.9"/><circle cx="220" cy="98" r="3.9"/></g>
+              <polygon points="70,39 87,49 86.5,63.5 120,83 120,102 70,73" fill="url(#hc-tm)"/>
+              <polygon points="70,40 120,11 120,30 86.5,49.5" fill="url(#hc-tl)"/>
+              <polygon points="120,11 170,40 170,59 120,30" fill="url(#hc-tr)"/>
+              <polygon points="70,87 120,116 120,135 70,106" fill="url(#hc-tb)"/>
+              <polygon points="120,44 103.5,53.5 120,63" fill="#4c1d95"/>
+              <polygon points="120,44 170,73 170,92 153.5,82.5 120,63" fill="url(#hc-pm)"/>
+              <polygon points="120,83 136.5,92.5 120,102" fill="#4c1d95"/>
+              <polygon points="153.5,82.5 170,73 170,106.5 153.5,97" fill="#6d28d9"/>
+              <polygon points="120,116 153.5,96.5 170,106 120,135" fill="url(#hc-pb)"/>
+            </svg>
+          </div>
+          <div class="wordmark"><span class="grad-sai">SAI</span><span>VORTEX</span></div>
+          <div class="gc-handle" id="gc-handle">github.com/saicharan-bhuthkuri</div>
+          <div class="gc-divider"></div>
+          <div class="gc-metrics">
+            <div class="gc-metric"><span class="gk">REPOSITORIES</span><span class="gv" id="m-repos">30 <small>(27 pub • 3 priv)</small></span></div>
+            <div class="gc-metric"><span class="gk">CONTRIBUTIONS</span><span class="gv c-teal" id="m-contribs">1,025</span></div>
+            <div class="gc-metric"><span class="gk">LANGUAGES</span><span class="gv c-purple" id="m-langs">21</span></div>
+            <div class="gc-metric"><span class="gk">STREAK</span><span class="gv c-green" id="m-streak">5/13 wks</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Styled Social Pills -->
+    <section class="social-row" aria-label="Social links">
+      <a class="social-pill accent-teal" id="soc-linkedin" href="https://www.linkedin.com/in/saicharan-bhuthkuri/" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <span id="soc-linkedin-txt">LinkedIn • 4500+</span>
+      </a>
+      <a class="social-pill accent-neutral" href="https://github.com/saicharan-bhuthkuri" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        <span>GitHub</span>
+      </a>
+      <a class="social-pill accent-teal" href="https://saivortex.web.app" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="18" viewBox="70 11 100 124" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="sp-tl" x1="70" y1="40" x2="120" y2="11" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0d9488"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient>
+            <linearGradient id="sp-tr" x1="120" y1="11" x2="170" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+            <linearGradient id="sp-tm" x1="70" y1="40" x2="120" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+            <linearGradient id="sp-tb" x1="70" y1="87" x2="120" y2="135" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+            <linearGradient id="sp-pm" x1="120" y1="44" x2="170" y2="88" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+            <linearGradient id="sp-pb" x1="120" y1="135" x2="170" y2="96" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#5b21b6"/></linearGradient>
+          </defs>
+          <polygon points="70,39 87,49 86.5,63.5 120,83 120,102 70,73" fill="url(#sp-tm)"/>
+          <polygon points="70,40 120,11 120,30 86.5,49.5" fill="url(#sp-tl)"/>
+          <polygon points="120,11 170,40 170,59 120,30" fill="url(#sp-tr)"/>
+          <polygon points="70,87 120,116 120,135 70,106" fill="url(#sp-tb)"/>
+          <polygon points="120,44 103.5,53.5 120,63" fill="#5b21b6"/>
+          <polygon points="120,44 170,73 170,92 153.5,82.5 120,63" fill="url(#sp-pm)"/>
+          <polygon points="120,83 136.5,92.5 120,102" fill="#5b21b6"/>
+          <polygon points="153.5,82.5 170,73 170,106.5 153.5,97" fill="#6d28d9"/>
+          <polygon points="120,116 153.5,96.5 170,106 120,135" fill="url(#sp-pb)"/>
+        </svg>
+        <span>SaiVortex</span>
+      </a>
+      <a class="social-pill accent-purple" href="https://saicharan-portfolio-v-2.vercel.app" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>Portfolio</span>
+      </a>
+      <a class="social-pill accent-pink" href="https://www.instagram.com/itz.charan_9" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <span>Instagram</span>
+      </a>
+      <button class="social-pill accent-purple" id="copy-email" type="button" data-email="saivortex.dev@gmail.com">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        <span>saivortex.dev@gmail.com</span>
+      </button>
+    </section>
+
+    <!-- 01 / About Me -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <span class="section-tag">PROFILE &amp; BIO</span>
+        <h2>About Me</h2>
+        <p>Where technology, creativity, and user experience come together.</p>
+      </div>
+
+      <div class="bento">
+        <div class="bento-main glass glow-border">
+          <div class="bio-header">
+            <div class="monogram">SB</div>
+            <div>
+              <div class="bento-eyebrow">DEVELOPER &amp; DESIGNER • HE/HIM</div>
+              <h3>Saicharan Bhuthkuri</h3>
+              <div class="bento-role">Web Dev • Graphic Designer • Freelancer</div>
+              <div class="bento-meta">B.Tech AI &amp; ML • Founder @ SaiVortex</div>
+            </div>
+          </div>
+          <div class="bento-divider"></div>
+          <p class="bento-quote">&ldquo;Most websites look good—or work well. Very few do both.&rdquo;</p>
+          <p class="bento-body">I combine clean development with thoughtful design to turn ideas into fast, scalable, and visually engaging digital products — while pursuing B.Tech in AI &amp; ML and building real projects.</p>
+          <div class="skill-chips">
+            <span>Web Development</span><span>UI/UX Design</span><span>Graphic Design</span><span>Branding</span><span>AI &amp; ML</span><span>Content Creation</span><span>Freelancing</span>
+          </div>
+        </div>
+
+        <div class="focus-grid">
+          <div class="focus-card glass">
+            <div class="icon-box c-teal-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></div>
+            <h4>Web Development</h4>
+            <p>Fast, responsive &amp; scalable sites for startups &amp; brands</p>
+          </div>
+          <div class="focus-card glass">
+            <div class="icon-box c-pink-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".8" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".8" fill="currentColor"/><circle cx="7.5" cy="12" r=".8" fill="currentColor"/></svg></div>
+            <h4>Graphic &amp; Branding</h4>
+            <p>Brand identities, logos &amp; digital content creation</p>
+          </div>
+          <div class="focus-card glass">
+            <div class="icon-box c-purple-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+            <h4>UI/UX Design</h4>
+            <p>User-centered interfaces, Figma systems &amp; clean craft</p>
+          </div>
+          <div class="focus-card glass">
+            <div class="icon-box c-blue-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></svg></div>
+            <h4>AI &amp; ML (B.Tech)</h4>
+            <p>Applying AI/ML foundations to real-world builds</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Accordion: Full Bio (Zero ▸!) -->
+      <div class="accordion" data-accent="teal">
+        <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="panel-bio">
+          <span class="acc-stripe"></span>
+          <span class="acc-icon c-teal-box"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span>
+          <span class="acc-copy">
+            <strong>Read Full Bio</strong>
+            <small>My story, LinkedIn summary &amp; design philosophy</small>
+          </span>
+          <span class="acc-badge">EXPAND</span>
+          <span class="acc-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+        </button>
+        <div class="accordion-panel" id="panel-bio">
+          <div class="accordion-inner">
+            <div class="full-bio-card glass">
+              <div class="quote-bar">
+                <p>&ldquo;Most websites look good—or work well. Very few do both.&rdquo;</p>
+                <span>SAICHARAN BHUTHKURI • HE/HIM</span>
+              </div>
+              <p>I&#39;m <strong>Saicharan Bhuthkuri</strong>, a <strong>Web Developer</strong>, <strong>Graphic Designer</strong>, <strong>Freelancer</strong>, and <strong>Digital Creator</strong> helping startups &amp; businesses turn ideas into high-performance websites by combining clean development with thoughtful design.</p>
+              <p>Currently pursuing a <strong>B.Tech in Artificial Intelligence &amp; Machine Learning (AI &amp; ML)</strong>, I&#39;m building a strong technical foundation while applying what I learn to real projects — spanning modern web development, UI/UX design, branding, graphic design, and digital content creation.</p>
+              <p>I believe the best digital products are created where <strong>technology, creativity, and user experience</strong> come together. I&#39;m constantly learning new technologies, refining my design process, and challenging myself to improve with every project.</p>
+              <div class="collab-row">
+                <span>Open to collaborating on:</span>
+                <span class="collab-pill cp-teal">Freelance Projects</span>
+                <span class="collab-pill cp-purple">Innovative Ideas</span>
+                <span class="collab-pill cp-teal">Internships</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Public & Private Projects + Complete Archive -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <span class="section-tag">PROJECTS</span>
+        <h2>Public &amp; Private Work</h2>
+        <p>Featured open-source repos, private labs, and the complete synced archive.</p>
+      </div>
+
+      <div class="sub-label sub-teal"><span class="sub-dot"></span><span>OPEN SOURCE • PUBLIC</span><span class="sub-line"></span></div>
+      <div class="public-grid" id="featured-public"></div>
+
+      <div class="sub-label sub-purple"><span class="sub-dot"></span><span>PRIVATE LABS • PRIVATE</span><span class="sub-line"></span></div>
+      <div class="private-grid" id="featured-private"></div>
+
+      <div id="archive" class="archive-stack">
+        <!-- Animated Accordion: Public Repositories -->
+        <div class="accordion" data-accent="teal" id="acc-public">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="panel-public">
+            <span class="acc-stripe"></span>
+            <span class="acc-icon c-teal-box"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <span class="acc-copy">
+              <strong>Public Repositories</strong>
+              <small>Open-source repositories synced live from GitHub</small>
+            </span>
+            <span class="acc-badge" id="pub-count-badge">27 REPOS</span>
+            <span class="acc-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="accordion-panel" id="panel-public">
+            <div class="accordion-inner">
+              <div class="table-card">
+                <div class="table-toolbar">
+                  <input type="search" id="pub-search" placeholder="Search public repositories..." aria-label="Search public repositories" />
+                  <select id="pub-lang-filter" aria-label="Filter by language">
+                    <option value="">All languages</option>
+                  </select>
+                </div>
+                <div class="repo-table-head"><span>REPOSITORY</span><span>LANGUAGE</span><span>STARS</span><span>LAST ACTIVE</span></div>
+                <div id="pub-table-body"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Accordion: Private Repositories -->
+        <div class="accordion" data-accent="purple" id="acc-private">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="panel-private">
+            <span class="acc-stripe"></span>
+            <span class="acc-icon c-purple-box"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+            <span class="acc-copy">
+              <strong>Private Repositories</strong>
+              <small>Private builds &amp; active labs synced from GitHub</small>
+            </span>
+            <span class="acc-badge" id="priv-count-badge">3 REPOS</span>
+            <span class="acc-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="accordion-panel" id="panel-private">
+            <div class="accordion-inner">
+              <div class="table-card">
+                <div class="repo-table-head"><span>REPOSITORY</span><span>LANGUAGE</span><span>STARS</span><span>LAST ACTIVE</span></div>
+                <div id="priv-table-body"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Tech Stack & Telemetry -->
+    <section id="stack" class="section">
+      <div class="section-head">
+        <span class="section-tag">STACK &amp; TELEMETRY</span>
+        <h2>Tech Stack &amp; Git Stats</h2>
+        <p>Repository totals, real language breakdown, and live contribution activity.</p>
+      </div>
+
+      <div class="stats-bar glass" id="stats-bar"></div>
+
+      <div class="stack-card glass">
+        <div class="stack-head">
+          <span class="ey">LIVE LANGUAGE DISTRIBUTION</span>
+          <span class="stack-sub" id="stack-sub">21 languages across 30 repositories</span>
+        </div>
+        <div class="lang-bar" id="lang-bar"></div>
+        <div class="lang-legend" id="lang-legend"></div>
+        <div class="bento-divider"></div>
+        <div class="lang-chips" id="lang-chips"></div>
+      </div>
+
+      <div class="pet-card glass glow-border">
+        <div class="pet-sky">
+          <div class="pet-top">
+            <span>SAIVORTEX TELEMETRY • @SAICHARAN-BHUTHKURI</span>
+            <span class="pet-badge" id="pet-badge">STREAK 5/13 WEEKS</span>
+          </div>
+          <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span><span class="star s4"></span>
+          <div class="pet-hill"></div>
+          <div class="pet-wrap">
+            <svg class="pet-svg" viewBox="360 58 180 180" fill="none" aria-label="Contribution companion mascot">
+              <defs><radialGradient id="pet-body" cx="440" cy="154" r="76" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="58%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></radialGradient></defs>
+              <circle cx="450" cy="166" r="64" fill="rgba(20,184,166,0.12)" stroke="rgba(20,184,166,0.28)" stroke-width="1.2"/>
+              <path d="M432 114 Q420 86 406 78" stroke="#14b8a6" stroke-width="3.6" stroke-linecap="round"/><circle cx="404" cy="76" r="6.5" fill="#2dd4bf"/>
+              <path d="M468 114 Q480 86 494 78" stroke="#7c3aed" stroke-width="3.6" stroke-linecap="round"/><circle cx="496" cy="76" r="6.5" fill="#a78bfa"/>
+              <path d="M504 182 Q532 176 530 152" stroke="#0d9488" stroke-width="10" stroke-linecap="round"/>
+              <ellipse cx="414" cy="128" rx="13" ry="18" transform="rotate(-14 414 128)" fill="#0d9488"/>
+              <ellipse cx="486" cy="128" rx="13" ry="18" transform="rotate(14 486 128)" fill="#6d28d9"/>
+              <ellipse cx="450" cy="168" rx="58" ry="50" fill="url(#pet-body)"/>
+              <ellipse cx="450" cy="184" rx="38" ry="26" fill="#ccfbf1" fill-opacity="0.22"/>
+              <ellipse cx="429" cy="218" rx="12" ry="6.5" fill="#0f766e"/><ellipse cx="471" cy="218" rx="12" ry="6.5" fill="#0f766e"/>
+              <ellipse cx="418" cy="172" rx="7.5" ry="4" fill="#ec4899" fill-opacity="0.45"/><ellipse cx="482" cy="172" rx="7.5" ry="4" fill="#ec4899" fill-opacity="0.45"/>
+              <path d="M442 171 Q450 178 458 171" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="435" cy="158" r="8.5" fill="#ffffff"/><circle cx="437" cy="158" r="4.5" fill="#0f172a"/><circle cx="439" cy="156" r="1.6" fill="#ffffff"/>
+              <circle cx="465" cy="158" r="8.5" fill="#ffffff"/><circle cx="467" cy="158" r="4.5" fill="#0f172a"/><circle cx="469" cy="156" r="1.6" fill="#ffffff"/>
+            </svg>
+          </div>
+          <div class="pet-pills" id="pet-pills"></div>
+        </div>
+        <div class="pet-footer">
+          <div>
+            <div class="pet-total"><strong id="pet-contribs">1,025</strong> <span id="pet-stage">contributions this year • active</span></div>
+            <div class="pet-dim" id="pet-meta">40/53 active weeks • 21 languages used</div>
+          </div>
+          <div class="pet-streak-wrap">
+            <div class="pet-streak-lbl" id="pet-streak-lbl">STREAK 5/13 WEEKS</div>
+            <div class="streak-blocks" id="streak-blocks"></div>
+            <div class="pet-dim right">Auto-synced via GitHub Actions</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect CTA -->
+    <section id="connect" class="cta glass glow-border">
+      <div class="icon-box c-teal-box cta-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div>
+      <h2>Open to Freelance, Ideas &amp; Internships</h2>
+      <p>Always excited to collaborate and build something meaningful together — let&#39;s connect.</p>
+      <div class="hero-ctas center">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/saicharan-bhuthkuri/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+        <a class="btn btn-secondary" href="https://saivortex.web.app" target="_blank" rel="noopener noreferrer">saivortex.web.app ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div class="footer-card">
+      <div class="footer-bar"></div>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="brand-emblem" viewBox="0 0 240 146" fill="none" aria-hidden="true">
+            <g fill="none" stroke="#14b8a6" stroke-width="2.5" stroke-linecap="round"><path d="M72 58 L54 44 L28 44"/><path d="M72 76 L20 76"/><path d="M72 86 L46 86 L34 98 L24 98"/><circle cx="24" cy="44" r="3.9"/><circle cx="16" cy="76" r="3.9"/><circle cx="20" cy="98" r="3.9"/></g>
+            <g fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"><path d="M168 58 L186 44 L212 44"/><path d="M168 76 L220 76"/><path d="M168 86 L194 86 L206 98 L216 98"/><circle cx="216" cy="44" r="3.9"/><circle cx="224" cy="76" r="3.9"/><circle cx="220" cy="98" r="3.9"/></g>
+            <polygon points="70,39 87,49 86.5,63.5 120,83 120,102 70,73" fill="#0d9488"/>
+            <polygon points="70,40 120,11 120,30 86.5,49.5" fill="#14b8a6"/>
+            <polygon points="120,11 170,40 170,59 120,30" fill="#0f766e"/>
+            <polygon points="70,87 120,116 120,135 70,106" fill="#2dd4bf"/>
+            <polygon points="120,44 103.5,53.5 120,63" fill="#4c1d95"/>
+            <polygon points="120,44 170,73 170,92 153.5,82.5 120,63" fill="#7c3aed"/>
+            <polygon points="120,83 136.5,92.5 120,102" fill="#4c1d95"/>
+            <polygon points="153.5,82.5 170,73 170,106.5 153.5,97" fill="#6d28d9"/>
+            <polygon points="120,116 153.5,96.5 170,106 120,135" fill="#5b21b6"/>
+          </svg>
+          <div>
+            <strong>Saicharan Bhuthkuri <span class="muted">(He/Him • @saicharan-bhuthkuri)</span></strong>
+            <div class="footer-sub">Web Developer • Graphic Designer • Freelancer • Founder @ <span class="grad-sai">SaiVortex</span></div>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <div>Hyderabad, IN • saivortex.dev@gmail.com</div>
+          <div id="footer-synced">Auto-synced via GitHub Actions</div>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <span>Innovate • Build • Design • Elevate</span>
+        <a href="https://github.com/saicharan-bhuthkuri" target="_blank" rel="noopener noreferrer">github.com/saicharan-bhuthkuri</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

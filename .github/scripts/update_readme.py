@@ -990,9 +990,9 @@ def render_summary_bar(
     accent = t["purple"] if accent_key == "purple" else t["teal"]
     accent_txt = t["purple_sec"] if accent_key == "purple" else t["teal_sec"]
     gl_op = "0.14" if t["name"] == "dark" else "0.08"
-    w, h = 900, 54
+    w, h = 868, 54
     badge_w = max(82, int(len(badge_text) * 7.6 + 26))
-    badge_x = w - 18 - badge_w
+    badge_x = w - 48 - badge_w
     shadow = (
         f'<rect x="1" y="4" width="{w - 2}" height="{h - 4}" rx="16" fill="#0f172a" fill-opacity="{t["shadow_op"]}"/>\n  '
         if t["name"] == "light"
@@ -1018,6 +1018,7 @@ def render_summary_bar(
     <text x="64" y="40" class="ss">{esc(subtitle)}</text>
     <rect x="{badge_x}" y="15" width="{badge_w}" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
     <text x="{badge_x + badge_w / 2:.1f}" y="29.5" text-anchor="middle" class="sb">{esc(badge_text)}</text>
+    <path d="M{w - 30} 23 L{w - 24} 29 L{w - 18} 23" fill="none" stroke="{t["text_muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <line x1="18" y1="1.6" x2="{w - 18}" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.8"/>
@@ -1763,9 +1764,9 @@ def render_summary_bar_mobile(
     accent = t["purple"] if accent_key == "purple" else t["teal"]
     accent_txt = t["purple_sec"] if accent_key == "purple" else t["teal_sec"]
     gl_op = "0.14" if t["name"] == "dark" else "0.08"
-    w, h = 420, 62
+    w, h = 404, 62
     badge_w = max(78, int(len(badge_text) * 7.6 + 24))
-    badge_x = w - 16 - badge_w
+    badge_x = w - 38 - badge_w
     shadow = (
         f'<rect x="1" y="4" width="{w - 2}" height="{h - 4}" rx="16" fill="#0f172a" fill-opacity="{t["shadow_op"]}"/>\n  '
         if t["name"] == "light"
@@ -1791,6 +1792,7 @@ def render_summary_bar_mobile(
     <text x="64" y="45" class="ss">{esc(trunc(subtitle, 32))}</text>
     <rect x="{badge_x}" y="19" width="{badge_w}" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
     <text x="{badge_x + badge_w / 2:.1f}" y="33.5" text-anchor="middle" class="sb">{esc(badge_text)}</text>
+    <path d="M{w - 26} 27 L{w - 20} 33 L{w - 14} 27" fill="none" stroke="{t["text_muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.2"/>
   <line x1="18" y1="1.6" x2="{w - 18}" y2="1.6" stroke="#ffffff" stroke-opacity="{t["specular_op"]}" stroke-width="0.8"/>
@@ -1893,6 +1895,98 @@ def build_header_links_md(user: str, profile: dict) -> str:
     )
 
 
+def write_pages_data(
+    user: str,
+    profile: dict,
+    all_owned: list,
+    public_repos: list,
+    private_repos: list,
+    total_stars: int,
+    all_langs: list,
+    lang_repo_counts: Counter,
+    gh_colors: dict,
+    contrib: dict,
+    linkedin_followers: str,
+    synced_at: str,
+) -> None:
+    os.makedirs("docs", exist_ok=True)
+    items = [(n, w) for n, w in all_langs if n not in ("Other", "Code")]
+    total_weight = sum(w for _, w in items) or 1
+    pct_map = {n: round((w / total_weight) * 100) for n, w in items}
+    top_languages = [
+        {"name": n, "color": lang_color(n, gh_colors), "pct": pct_map[n]}
+        for n, _ in items[:6]
+    ]
+    languages = [
+        {
+            "name": n,
+            "color": lang_color(n, gh_colors),
+            "repos": lang_repo_counts.get(n, 0),
+            "pct": pct_map[n],
+        }
+        for n, _ in items
+    ]
+    fmt_repo = lambda r, is_priv: {
+        "name": r.get("name") or "repo",
+        "language": r.get("language") or ("Code" if is_priv else "Markdown"),
+        "color": lang_color(r.get("language") or ("Code" if is_priv else "Markdown"), gh_colors),
+        "stars": r.get("stargazers_count", 0),
+        "updated": format_date_plain(r.get("pushed_at", "")),
+        "url": "" if is_priv else f"https://github.com/{user}/{r.get('name', '')}",
+        "private": is_priv,
+    }
+    pub_list = [fmt_repo(r, False) for r in public_repos]
+    priv_list = [fmt_repo(r, True) for r in private_repos]
+    quiet = contrib["quiet_days"]
+    active_w = contrib["active_weeks"]
+    streak = min(13, contrib["streak_weeks"])
+    stage = "sleeping" if quiet >= 14 else ("vivid" if active_w >= 52 else ("energized" if streak >= 13 else "active"))
+    blog_url = (profile.get("blog") or "https://saivortex.web.app").strip()
+    if not blog_url.startswith(("http://", "https://")):
+        blog_url = "https://" + blog_url
+    blog_host = re.sub(r"^https?://", "", blog_url).rstrip("/")
+    data = {
+        "username": user,
+        "displayName": profile.get("name") or "Saicharan Bhuthkuri",
+        "pronouns": "He/Him",
+        "location": profile.get("location") or "Hyderabad, India",
+        "education": "B.Tech AI & ML",
+        "blog": blog_host,
+        "blogUrl": blog_url,
+        "linkedinUrl": "https://www.linkedin.com/in/saicharan-bhuthkuri/",
+        "linkedinFollowers": linkedin_followers,
+        "portfolioUrl": "https://saicharan-portfolio-v-2.vercel.app",
+        "instagramUrl": "https://www.instagram.com/itz.charan_9",
+        "email": "saivortex.dev@gmail.com",
+        "githubFollowers": profile.get("followers", 0),
+        "syncedAt": synced_at,
+        "stats": {
+            "totalRepos": len(all_owned),
+            "publicRepos": len(public_repos),
+            "privateRepos": len(private_repos),
+            "totalStars": total_stars,
+            "contributions": contrib["total"],
+            "languagesCount": len(items),
+            "activeWeeks": active_w,
+            "totalWeeks": contrib["total_weeks"] or 52,
+            "streakWeeks": streak,
+            "quietDays": quiet,
+            "stage": stage,
+        },
+        "topLanguages": top_languages,
+        "languages": languages,
+        "featuredPublic": pub_list[:4],
+        "featuredPrivate": priv_list[:4],
+        "publicRepos": pub_list,
+        "privateRepos": priv_list,
+    }
+    raw = json.dumps(data, indent=2)
+    with open(os.path.join("docs", "data.json"), "w", encoding="utf-8") as f:
+        f.write(raw + "\n")
+    with open(os.path.join("docs", "data.js"), "w", encoding="utf-8") as f:
+        f.write("window.__PROFILE_DATA__ = " + json.dumps(data) + ";\n")
+
+
 def main() -> None:
     token = os.environ["GH_TOKEN"]
     user = os.environ["USERNAME"]
@@ -1971,7 +2065,7 @@ def main() -> None:
             "summary-public",
             theme_key,
             "Public Repositories",
-            "Open-source repositories synced live from GitHub",
+            "Click to show or hide • Open-source repos synced live",
             f"{len(public_repos)} REPOS",
             "globe",
             "teal",
@@ -1980,7 +2074,7 @@ def main() -> None:
             "summary-private",
             theme_key,
             "Private Repositories",
-            "Private builds & active labs synced from GitHub",
+            "Click to show or hide • Private builds & active labs",
             f"{len(private_repos)} REPOS",
             "lock",
             "purple",
@@ -2004,7 +2098,7 @@ def main() -> None:
             "summary-public",
             theme_key,
             "Public Repositories",
-            "Open-source repos synced live",
+            "Tap to show or hide",
             f"{len(public_repos)} REPOS",
             "globe",
             "teal",
@@ -2013,7 +2107,7 @@ def main() -> None:
             "summary-private",
             theme_key,
             "Private Repositories",
-            "Private builds & active labs",
+            "Tap to show or hide",
             f"{len(private_repos)} REPOS",
             "lock",
             "purple",
@@ -2054,21 +2148,27 @@ def main() -> None:
         "<!-- PRIVATE_PROJECTS:END -->"
     )
 
-    pub_sum_pic = picture_tag("summary-public", f"Public Repositories ({len(public_repos)})", indent="  ")
-    priv_sum_pic = picture_tag("summary-private", f"Private Repositories ({len(private_repos)})", indent="  ")
+    pub_sum_pic = picture_tag("summary-public", f"Public Repositories ({len(public_repos)})", indent="    ").replace('width="100%"', 'width="96%" align="middle"')
+    priv_sum_pic = picture_tag("summary-private", f"Private Repositories ({len(private_repos)})", indent="    ").replace('width="100%"', 'width="96%" align="middle"')
     pub_table_pic = picture_tag("public-repos", f"Public Repositories ({len(public_repos)})", indent="  ")
     priv_table_pic = picture_tag("private-repos", f"Private Repositories ({len(private_repos)})", indent="  ")
     repo_list_md = (
         "<!-- REPO_LIST:START -->\n"
-        '<div align="center">\n'
+        "<details>\n"
+        "  <summary>\n"
         f"{pub_sum_pic}\n"
+        "  </summary>\n"
+        "  <br />\n"
         f"{pub_table_pic}\n"
-        "</div>\n\n"
+        "</details>\n\n"
         "<br />\n\n"
-        '<div align="center">\n'
+        "<details>\n"
+        "  <summary>\n"
         f"{priv_sum_pic}\n"
+        "  </summary>\n"
+        "  <br />\n"
         f"{priv_table_pic}\n"
-        "</div>\n"
+        "</details>\n"
         "<!-- REPO_LIST:END -->"
     )
 
@@ -2103,6 +2203,20 @@ def main() -> None:
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(content)
     write_mobile_readme(user, content)
+    write_pages_data(
+        user,
+        profile,
+        all_owned,
+        public_repos,
+        private_repos,
+        total_stars,
+        top_langs,
+        lang_repo_counts,
+        gh_colors,
+        contrib,
+        linkedin_followers,
+        synced_at,
+    )
 
 
 if __name__ == "__main__":

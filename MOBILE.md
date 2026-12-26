@@ -49,6 +49,15 @@
   </picture>
 </div>
 
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-bio-mobile.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-bio-mobile-light.svg" />
+      <img src=".github/assets/summary-bio-mobile.svg" width="96%" align="middle" alt="Read Full Bio" />
+    </picture>
+  </summary>
+  <br />
   <div align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/full-bio-mobile.svg" />
@@ -56,6 +65,7 @@
       <img src=".github/assets/full-bio-mobile.svg" width="100%" alt="Saicharan Bhuthkuri — Full Bio" />
     </picture>
   </div>
+</details>
 
 <br />
 
@@ -140,33 +150,39 @@
 <br />
 
 <!-- REPO_LIST:START -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-public-mobile.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-public-mobile-light.svg" />
-    <img src=".github/assets/summary-public-mobile.svg" width="100%" alt="Public Repositories (27)" />
-  </picture>
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-public-mobile.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-public-mobile-light.svg" />
+      <img src=".github/assets/summary-public-mobile.svg" width="96%" align="middle" alt="Public Repositories (27)" />
+    </picture>
+  </summary>
+  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos-mobile.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-mobile-light.svg" />
     <img src=".github/assets/public-repos-mobile.svg" width="100%" alt="Public Repositories (27)" />
   </picture>
-</div>
+</details>
 
 <br />
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-private-mobile.svg" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-private-mobile-light.svg" />
-    <img src=".github/assets/summary-private-mobile.svg" width="100%" alt="Private Repositories (3)" />
-  </picture>
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-private-mobile.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-private-mobile-light.svg" />
+      <img src=".github/assets/summary-private-mobile.svg" width="96%" align="middle" alt="Private Repositories (3)" />
+    </picture>
+  </summary>
+  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/private-repos-mobile.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/private-repos-mobile-light.svg" />
     <img src=".github/assets/private-repos-mobile.svg" width="100%" alt="Private Repositories (3)" />
   </picture>
-</div>
+</details>
 <!-- REPO_LIST:END -->
 
 <br />
