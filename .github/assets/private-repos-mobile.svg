@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 236" width="420" height="236" fill="none">
+  <style>
+    .th { font: 700 10.6px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; letter-spacing: 1px; }
+    .rn { font: 700 14px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
+    .rl { font: 600 10.8px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
+    .rs { font: 600 12px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #fbbf24; }
+    .rt { font: 500 11.4px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
+  </style>
+  <defs>
+    <linearGradient id="rtm-ln-private-repos-mobile-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <clipPath id="rtm-cl-private-repos-mobile-dark"><rect x="2" y="2" width="416" height="232" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#rtm-cl-private-repos-mobile-dark)">
+    <rect x="2" y="2" width="416" height="232" rx="18" fill="#0d1321"/>
+    <rect x="2" y="2" width="416" height="40" fill="#090d16"/>
+    <line x1="2" y1="42" x2="418" y2="42" stroke="url(#rtm-ln-private-repos-mobile-dark)" stroke-width="1.5" stroke-opacity="0.7"/>
+    <text x="18" y="27" class="th">REPOSITORY</text>
+    <text x="402" y="27" text-anchor="end" class="th">STARS  •  ACTIVE</text>
+    <line x1="18" y1="104" x2="402" y2="104" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="18" y="66" class="rn">🔒 riddlenote-labs</text>
+    <text x="402" y="66" text-anchor="end" class="rs">★ 0</text>
+    <rect x="18" y="75" width="84" height="21" rx="10.5" fill="#111827" fill-opacity="0.85" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="31" cy="85.5" r="3.5" fill="#14B8A6"/>
+    <text x="41" y="89" class="rl">Code</text>
+    <text x="402" y="89" text-anchor="end" class="rt">Dec 25, 2026</text>
+    <rect x="4" y="104" width="412" height="62" fill="#111827" fill-opacity="0.52"/>
+    <line x1="18" y1="166" x2="402" y2="166" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9"/>
+    <text x="18" y="128" class="rn">🔒 Brain_Storm</text>
+    <text x="402" y="128" text-anchor="end" class="rs">★ 0</text>
+    <rect x="18" y="137" width="84" height="21" rx="10.5" fill="#111827" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="31" cy="147.5" r="3.5" fill="#3572A5"/>
+    <text x="41" y="151" class="rl">Python</text>
+    <text x="402" y="151" text-anchor="end" class="rt">Dec 18, 2026</text>
+    <text x="18" y="190" class="rn">🔒 JNTUH-Result-Incident-Story</text>
+    <text x="402" y="190" text-anchor="end" class="rs">★ 0</text>
+    <rect x="18" y="199" width="84" height="21" rx="10.5" fill="#111827" fill-opacity="0.85" stroke="#3572A5" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="31" cy="209.5" r="3.5" fill="#3572A5"/>
+    <text x="41" y="213" class="rl">Python</text>
+    <text x="402" y="213" text-anchor="end" class="rt">Jun 09, 2026</text>
+  </g>
+  <rect x="2" y="2" width="416" height="232" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+</svg>

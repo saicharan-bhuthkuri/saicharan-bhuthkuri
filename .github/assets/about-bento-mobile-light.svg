@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 564" width="420" height="564" fill="none">
+  <style>
+    .eyebrow { font: 700 10.2px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6d28d9; letter-spacing: 1.1px; }
+    .fname { font: 800 19.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; letter-spacing: -0.3px; }
+    .frole { font: 600 11.8px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; }
+    .fmeta { font: 500 11.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+    .quote { font: 700 12.8px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .body { font: 400 12.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .mono { font: 800 19px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #ffffff; letter-spacing: -0.5px; }
+    .sk { font: 600 10.4px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    .ct { font: 700 13.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .cb { font: 400 11.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+  </style>
+  <defs>
+    <linearGradient id="abm-ring-light" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <radialGradient id="abm-gl-light" cx="0.14" cy="0.12" r="0.55"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.09"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="6" width="416" height="282" rx="22" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="2" y="2" width="416" height="282" rx="22" fill="#ffffff" fill-opacity="0.88" stroke="#14b8a6" stroke-opacity="0.38" stroke-width="1.2"/>
+  <line x1="24" y1="2.6" x2="396" y2="2.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="3" y="3" width="414" height="280" rx="21" fill="url(#abm-gl-light)"/>
+  <circle cx="52" cy="54" r="28" fill="url(#abm-ring-light)"/>
+  <circle cx="52" cy="54" r="25" fill="#ffffff"/>
+  <circle cx="52" cy="54" r="21.5" fill="url(#abm-ring-light)" fill-opacity="0.92"/>
+  <text x="52" y="60.5" text-anchor="middle" class="mono">SB</text>
+  <text x="94" y="34" class="eyebrow">DEV &amp; DESIGNER  •  HE/HIM</text>
+  <text x="94" y="56" class="fname">Saicharan Bhuthkuri</text>
+  <text x="94" y="74" class="frole">Web Dev  •  Graphic Designer  •  Freelancer</text>
+  <text x="94" y="90" class="fmeta">B.Tech AI &amp; ML  •  Founder @ SaiVortex</text>
+  <line x1="24" y1="104" x2="396" y2="104" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
+  <text x="24" y="126" class="quote">&quot;Most websites look good—or work well.</text>
+  <text x="24" y="143" class="quote">Very few do both.&quot;</text>
+  <text x="24" y="166" class="body">I combine clean code with thoughtful design to turn</text>
+  <text x="24" y="183" class="body">ideas into fast, scalable, engaging digital products</text>
+  <text x="24" y="200" class="body">while pursuing B.Tech in AI &amp; ML.</text>
+  <rect x="24" y="212" width="64" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="56.0" y="227.8" text-anchor="middle" class="sk">Web Dev</text>
+  <rect x="95" y="212" width="86" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="138.0" y="227.8" text-anchor="middle" class="sk">UI/UX Design</text>
+  <rect x="188" y="212" width="96" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="236.0" y="227.8" text-anchor="middle" class="sk">Graphic Design</text>
+  <rect x="291" y="212" width="68" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="325.0" y="227.8" text-anchor="middle" class="sk">Branding</text>
+  <rect x="24" y="243" width="60" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="54.0" y="258.8" text-anchor="middle" class="sk">AI &amp; ML</text>
+  <rect x="91" y="243" width="104" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="143.0" y="258.8" text-anchor="middle" class="sk">Content Creation</text>
+  <rect x="202" y="243" width="80" height="24" rx="12" fill="#f8fafc" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="242.0" y="258.8" text-anchor="middle" class="sk">Freelancing</text>
+  <rect x="2" y="302" width="202" height="124" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="2" y="298" width="202" height="124" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="22" y1="298.6" x2="184" y2="298.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="18" y="314" width="36" height="36" rx="11" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(27, 323)"><g transform="scale(0.7500)" fill="none" stroke="#14b8a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></g></g>
+  <text x="64" y="337" class="ct">Web Dev</text>
+  <text x="18" y="380" class="cb">Fast &amp; responsive sites</text>
+  <text x="18" y="398" class="cb">for startups &amp; brands</text>
+  <rect x="216" y="302" width="202" height="124" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="216" y="298" width="202" height="124" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="236" y1="298.6" x2="398" y2="298.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="232" y="314" width="36" height="36" rx="11" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(241, 323)"><g transform="scale(0.7500)" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r="0.8" fill="currentColor"/><circle cx="17.5" cy="10.5" r="0.8" fill="currentColor"/><circle cx="7.5" cy="12" r="0.8" fill="currentColor"/></g></g>
+  <text x="278" y="337" class="ct">Branding</text>
+  <text x="232" y="380" class="cb">Identities, logos &amp;</text>
+  <text x="232" y="398" class="cb">digital content</text>
+  <rect x="2" y="438" width="202" height="124" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="2" y="434" width="202" height="124" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="22" y1="434.6" x2="184" y2="434.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="18" y="450" width="36" height="36" rx="11" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(27, 459)"><g transform="scale(0.7500)" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></g></g>
+  <text x="64" y="473" class="ct">UI/UX Design</text>
+  <text x="18" y="516" class="cb">User-centered UI,</text>
+  <text x="18" y="534" class="cb">systems &amp; craft</text>
+  <rect x="216" y="438" width="202" height="124" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="216" y="434" width="202" height="124" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="236" y1="434.6" x2="398" y2="434.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="232" y="450" width="36" height="36" rx="11" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(241, 459)"><g transform="scale(0.7500)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></g></g>
+  <text x="278" y="473" class="ct">AI &amp; ML</text>
+  <text x="232" y="516" class="cb">B.Tech foundations &amp;</text>
+  <text x="232" y="534" class="cb">real-world builds</text>
+</svg>

@@ -13,6 +13,8 @@
 <!-- Hero Intro (display-only — clicking does not navigate away) -->
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/header-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/header-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/header-light.svg" />
     <img src=".github/assets/header.svg" width="100%" alt="Saicharan Bhuthkuri — Web Developer, Graphic Designer, Freelancer &amp; Founder of SaiVortex" />
@@ -37,11 +39,15 @@
 <a id="about"></a>
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/section-01-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/section-01-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-01.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-01-light.svg" />
     <img src=".github/assets/section-01.svg" width="100%" alt="Profile &amp; Bio — About Me" />
   </picture>
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/about-bento-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/about-bento-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/about-bento.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/about-bento-light.svg" />
     <img src=".github/assets/about-bento.svg" width="100%" alt="Saicharan Bhuthkuri — Web Developer, Graphic Designer, Freelancer &amp; AI/ML Student" />
@@ -51,6 +57,8 @@
 <details>
   <summary>
     <picture>
+      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/summary-bio-mobile.svg" />
+      <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/summary-bio-mobile-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-bio.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-bio-light.svg" />
       <img src=".github/assets/summary-bio.svg" width="96%" align="middle" alt="Read Full Bio" />
@@ -59,6 +67,8 @@
   <br />
   <div align="center">
     <picture>
+      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/full-bio-mobile.svg" />
+      <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/full-bio-mobile-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/full-bio.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/full-bio-light.svg" />
       <img src=".github/assets/full-bio.svg" width="100%" alt="Saicharan Bhuthkuri — Full Bio" />
@@ -72,6 +82,8 @@
 <a id="projects"></a>
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/section-02-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/section-02-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-02.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-02-light.svg" />
     <img src=".github/assets/section-02.svg" width="100%" alt="Projects — Public &amp; Private Work" />
@@ -79,6 +91,8 @@
 </div>
 
 <picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/label-public-mobile.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/label-public-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/label-public.svg" />
   <source media="(prefers-color-scheme: light)" srcset=".github/assets/label-public-light.svg" />
   <img src=".github/assets/label-public.svg" width="100%" alt="Open Source • Public" />
@@ -90,6 +104,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
         <picture>
+          <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/pub-project-1-mobile.svg" />
+          <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/pub-project-1-mobile-light.svg" />
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-1.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-1-light.svg" />
           <img src=".github/assets/pub-project-1.svg" width="100%" alt="RiddleNote" />
@@ -99,6 +115,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
         <picture>
+          <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/pub-project-2-mobile.svg" />
+          <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/pub-project-2-mobile-light.svg" />
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-2.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-2-light.svg" />
           <img src=".github/assets/pub-project-2.svg" width="100%" alt="DMA-Mini-Project" />
@@ -110,6 +128,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
         <picture>
+          <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/pub-project-3-mobile.svg" />
+          <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/pub-project-3-mobile-light.svg" />
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-3.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-3-light.svg" />
           <img src=".github/assets/pub-project-3.svg" width="100%" alt="LightPhishAI" />
@@ -119,6 +139,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/saicharan-bhuthkuri/MedPhishGuard">
         <picture>
+          <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/pub-project-4-mobile.svg" />
+          <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/pub-project-4-mobile-light.svg" />
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-4.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-4-light.svg" />
           <img src=".github/assets/pub-project-4.svg" width="100%" alt="MedPhishGuard" />
@@ -130,6 +152,8 @@
 <!-- PUBLIC_PROJECTS:END -->
 
 <picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/label-private-mobile.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/label-private-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/label-private.svg" />
   <source media="(prefers-color-scheme: light)" srcset=".github/assets/label-private-light.svg" />
   <img src=".github/assets/label-private.svg" width="100%" alt="Private Labs • Private" />
@@ -138,6 +162,8 @@
 <!-- PRIVATE_PROJECTS:START -->
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/private-projects-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/private-projects-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/private-projects.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/private-projects-light.svg" />
     <img src=".github/assets/private-projects.svg" width="100%" alt="Private Projects (3)" />
@@ -152,6 +178,8 @@
 <details>
   <summary>
     <picture>
+      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/summary-public-mobile.svg" />
+      <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/summary-public-mobile-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-public.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-public-light.svg" />
       <img src=".github/assets/summary-public.svg" width="96%" align="middle" alt="Public Repositories (27)" />
@@ -159,6 +187,8 @@
   </summary>
   <br />
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/public-repos-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/public-repos-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-light.svg" />
     <img src=".github/assets/public-repos.svg" width="100%" alt="Public Repositories (27)" />
@@ -170,6 +200,8 @@
 <details>
   <summary>
     <picture>
+      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/summary-private-mobile.svg" />
+      <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/summary-private-mobile-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-private.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-private-light.svg" />
       <img src=".github/assets/summary-private.svg" width="96%" align="middle" alt="Private Repositories (3)" />
@@ -177,6 +209,8 @@
   </summary>
   <br />
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/private-repos-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/private-repos-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/private-repos.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/private-repos-light.svg" />
     <img src=".github/assets/private-repos.svg" width="100%" alt="Private Repositories (3)" />
@@ -190,23 +224,31 @@
 <a id="stack"></a>
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/section-03-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/section-03-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/section-03.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/section-03-light.svg" />
     <img src=".github/assets/section-03.svg" width="100%" alt="Stack &amp; Telemetry — Tech Stack &amp; Git Stats" />
   </picture>
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/stats-bar-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/stats-bar-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/stats-bar.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/stats-bar-light.svg" />
     <img src=".github/assets/stats-bar.svg" width="100%" alt="Total Repos, Contributions, Public Repos, Private Repos &amp; Active Weeks" />
   </picture>
   <br />
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/tech-stack-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/tech-stack-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/tech-stack.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/tech-stack-light.svg" />
     <img src=".github/assets/tech-stack.svg" width="100%" alt="Live Language Distribution Across All Repositories" />
   </picture>
   <br />
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/code-pet-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/code-pet-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/code-pet.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/code-pet-light.svg" />
     <img src=".github/assets/code-pet.svg" width="100%" alt="Live Contribution Companion &amp; Streak Telemetry" />
@@ -219,6 +261,8 @@
 <a id="connect"></a>
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/cta-banner-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/cta-banner-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/cta-banner.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/cta-banner-light.svg" />
     <img src=".github/assets/cta-banner.svg" width="100%" alt="Open to Freelance, Ideas &amp; Internships" />
@@ -229,6 +273,8 @@
 
 <div align="center">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/assets/footer-mobile.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset=".github/assets/footer-mobile-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/footer.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/footer-light.svg" />
     <img src=".github/assets/footer.svg" width="100%" alt="Saicharan Bhuthkuri (He/Him · @saicharan-bhuthkuri) — Founder @ SaiVortex" />
