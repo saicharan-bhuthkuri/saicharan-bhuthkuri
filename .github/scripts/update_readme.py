@@ -189,6 +189,89 @@ def write_svg(base: str, theme_key: str, svg: str) -> None:
         f.write(svg.strip() + "\n")
 
 
+def _parse_svg_parts(raw: str) -> tuple:
+    m = re.search(r"<svg[^>]*>", raw)
+    tag = m.group(0)
+    vb = re.search(r'viewBox="([^"]+)"', tag)
+    w = re.search(r'width="([^"]+)"', tag)
+    h = re.search(r'height="([^"]+)"', tag)
+    inner = raw[m.end() :]
+    inner = re.sub(r"</svg>\s*$", "", inner)
+    styles = []
+
+    def _grab_style(sm):
+        styles.append(sm.group(1))
+        return ""
+
+    inner = re.sub(r"<style>([\s\S]*?)</style>", _grab_style, inner)
+    return (
+        vb.group(1) if vb else "0 0 900 100",
+        w.group(1) if w else "900",
+        h.group(1) if h else "100",
+        "\n".join(styles),
+        inner.strip(),
+    )
+
+
+def _scope_css(css: str, scope_cls: str) -> str:
+    out = []
+    for line in css.splitlines():
+        t = line.strip()
+        if not t or t.startswith("@keyframes"):
+            out.append(line)
+        elif t.startswith("."):
+            out.append(re.sub(r"(^|[\s,])(\.[a-zA-Z][a-zA-Z0-9_-]*)", rf"\1.{scope_cls} \2", line))
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
+def build_auto_svgs(bases: list) -> None:
+    for base in bases:
+        for suf in ("", "-mobile"):
+            dk_path = os.path.join(ASSETS_DIR, f"{base}{suf}.svg")
+            lt_path = os.path.join(ASSETS_DIR, f"{base}{suf}-light.svg")
+            if not (os.path.exists(dk_path) and os.path.exists(lt_path)):
+                continue
+            with open(dk_path, "r", encoding="utf-8") as f:
+                dk_raw = f.read()
+            with open(lt_path, "r", encoding="utf-8") as f:
+                lt_raw = f.read()
+            vb, w, h, d_css, d_body = _parse_svg_parts(dk_raw)
+            _, _, _, l_css, l_body = _parse_svg_parts(lt_raw)
+            seen = set()
+            lines = []
+            for line in (_scope_css(d_css, "sv-dark") + "\n" + _scope_css(l_css, "sv-light")).splitlines():
+                tr = line.strip()
+                if not tr:
+                    continue
+                if tr.startswith("@keyframes"):
+                    if tr in seen:
+                        continue
+                    seen.add(tr)
+                lines.append(line)
+            merged = (
+                f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{w}" height="{h}" fill="none">\n'
+                f"  <style>\n"
+                f"    .sv-dark {{ display: none; }}\n"
+                f"    .sv-light {{ display: inline; }}\n"
+                f"    @media (prefers-color-scheme: dark) {{\n"
+                f"      .sv-dark {{ display: inline; }}\n"
+                f"      .sv-light {{ display: none; }}\n"
+                f"    }}\n"
+                + "\n".join(lines)
+                + "\n  </style>\n"
+                + '  <g class="sv-light">\n'
+                + l_body
+                + "\n  </g>\n"
+                + '  <g class="sv-dark">\n'
+                + d_body
+                + "\n  </g>\n</svg>\n"
+            )
+            with open(os.path.join(ASSETS_DIR, f"{base}-auto{suf}.svg"), "w", encoding="utf-8") as f:
+                f.write(merged)
+
+
 def card_rect(t: dict, x: int, y: int, w: int, h: int, rx: int = 20, glow: bool = False) -> str:
     shadow = ""
     if t["name"] == "light":
@@ -1111,9 +1194,8 @@ def render_footer(theme_key: str, user: str, profile: dict, synced_at: str) -> N
 def picture_tag(base: str, alt: str, indent: str = "") -> str:
     return (
         f'{indent}<picture>\n'
-        f'{indent}  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/{base}.svg" />\n'
-        f'{indent}  <source media="(prefers-color-scheme: light)" srcset=".github/assets/{base}-light.svg" />\n'
-        f'{indent}  <img src=".github/assets/{base}.svg" width="100%" alt="{esc(alt)}" />\n'
+        f'{indent}  <source media="(max-width: 640px)" srcset=".github/assets/{base}-auto-mobile.svg" />\n'
+        f'{indent}  <img src=".github/assets/{base}-auto.svg" width="100%" alt="{esc(alt)}" />\n'
         f'{indent}</picture>'
     )
 
@@ -1146,8 +1228,13 @@ def write_mobile_readme(user: str, desktop_md: str) -> None:
         return m.group(0)
 
     mobile_md = re.sub(
-        r'<picture>\r?\n([ \t]*)<source media="\(prefers-color-scheme: dark\)" srcset="\.github/assets/([a-z0-9-]+)\.svg" />\r?\n([ \t]*)<source media="\(prefers-color-scheme: light\)" srcset="\.github/assets/\2-light\.svg" />\r?\n([ \t]*)<img src="\.github/assets/\2\.svg"',
-        _swap_to_mobile,
+        r'<picture>\r?\n([ \t]*)<source media="\(max-width: 640px\)" srcset="\.github/assets/([a-z0-9-]+)-auto-mobile\.svg" />\r?\n([ \t]*)<img src="\.github/assets/\2-auto\.svg"',
+        lambda m: (
+            f"<picture>\n"
+            f'{m.group(1)}<source media="(prefers-color-scheme: dark)" srcset=".github/assets/{m.group(2)}-mobile.svg" />\n'
+            f'{m.group(1)}<source media="(prefers-color-scheme: light)" srcset=".github/assets/{m.group(2)}-mobile-light.svg" />\n'
+            f'{m.group(3)}<img src=".github/assets/{m.group(2)}-mobile.svg"'
+        ),
         mobile_md,
     )
     with open("MOBILE.md", "w", encoding="utf-8") as f:
@@ -2114,6 +2201,19 @@ def main() -> None:
         )
         render_cta_banner_mobile(theme_key, profile)
         render_footer_mobile(theme_key, user, profile, synced_at)
+
+    build_auto_svgs([
+        "header",
+        "section-01", "section-02", "section-03",
+        "about-bento", "summary-bio", "full-bio",
+        "label-public", "label-private",
+        "pub-project-1", "pub-project-2", "pub-project-3", "pub-project-4",
+        "private-projects",
+        "summary-public", "public-repos",
+        "summary-private", "private-repos",
+        "stats-bar", "tech-stack", "code-pet",
+        "cta-banner", "footer",
+    ])
 
     header_links_md = build_header_links_md(user, profile)
 

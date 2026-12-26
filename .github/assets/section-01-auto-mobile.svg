@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 112" width="420" height="112" fill="none">
+  <style>
+    .sv-dark { display: none; }
+    .sv-light { display: inline; }
+    @media (prefers-color-scheme: dark) {
+      .sv-dark { display: inline; }
+      .sv-light { display: none; }
+    }
+    .sv-dark .stag { font: 700 10.6px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 1.4px; }
+    .sv-dark .stitle { font: 800 26px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.5px; }
+    .sv-dark .sdesc { font: 400 12.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9ca3af; }
+    .sv-light .stag { font: 700 10.6px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 1.4px; }
+    .sv-light .stitle { font: 800 26px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; letter-spacing: -0.5px; }
+    .sv-light .sdesc { font: 400 12.6px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+  </style>
+  <g class="sv-light">
+<defs>
+    <linearGradient id="sgm-0-light" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <radialGradient id="sglm-0-light" cx="0.5" cy="0.5" r="0.45"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.06"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="420" height="112" fill="url(#sglm-0-light)"/>
+  <rect x="137" y="8" width="145" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="210" y="24.5" text-anchor="middle" class="stag" fill="url(#sgm-0-light)">PROFILE &amp; BIO</text>
+  <text x="210" y="62" text-anchor="middle" class="stitle">About Me</text>
+  <text x="210" y="86" text-anchor="middle" class="sdesc">Where technology, creativity, and user</text>
+  <text x="210" y="102" text-anchor="middle" class="sdesc">experience come together.</text>
+  </g>
+  <g class="sv-dark">
+<defs>
+    <linearGradient id="sgm-0-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <radialGradient id="sglm-0-dark" cx="0.5" cy="0.5" r="0.45"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.10"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="420" height="112" fill="url(#sglm-0-dark)"/>
+  <rect x="137" y="8" width="145" height="25" rx="12.5" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="210" y="24.5" text-anchor="middle" class="stag" fill="url(#sgm-0-dark)">PROFILE &amp; BIO</text>
+  <text x="210" y="62" text-anchor="middle" class="stitle">About Me</text>
+  <text x="210" y="86" text-anchor="middle" class="sdesc">Where technology, creativity, and user</text>
+  <text x="210" y="102" text-anchor="middle" class="sdesc">experience come together.</text>
+  </g>
+</svg>

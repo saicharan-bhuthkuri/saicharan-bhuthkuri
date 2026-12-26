@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 272" width="420" height="272" fill="none">
+  <style>
+    .sv-dark { display: none; }
+    .sv-light { display: inline; }
+    @media (prefers-color-scheme: dark) {
+      .sv-dark { display: inline; }
+      .sv-light { display: none; }
+    }
+    .sv-dark .sv { font: 800 22px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.4px; }
+    .sv-dark .sl { font: 500 12.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
+    .sv-light .sv { font: 800 22px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; letter-spacing: -0.4px; }
+    .sv-light .sl { font: 500 12.2px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+  </style>
+  <g class="sv-light">
+<rect x="2" y="6" width="202" height="84" rx="18" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="2" y="2" width="202" height="84" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="20" y1="2.6" x2="186" y2="2.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="16" y="22" width="44" height="44" rx="13" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(28, 34)"><g transform="scale(0.8333)" fill="none" stroke="#14b8a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></g></g>
+  <text x="72" y="42" class="sv">30</text>
+  <text x="72" y="60" class="sl">Total Repos</text>
+  <rect x="216" y="6" width="202" height="84" rx="18" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="216" y="2" width="202" height="84" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="234" y1="2.6" x2="400" y2="2.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="230" y="22" width="44" height="44" rx="13" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(242, 34)"><g transform="scale(0.8333)" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></g></g>
+  <text x="286" y="42" class="sv">1,027</text>
+  <text x="286" y="60" class="sl">Contributions</text>
+  <rect x="2" y="100" width="202" height="84" rx="18" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="2" y="96" width="202" height="84" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="20" y1="96.6" x2="186" y2="96.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="16" y="116" width="44" height="44" rx="13" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(28, 128)"><g transform="scale(0.8333)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></g></g>
+  <text x="72" y="136" class="sv">27</text>
+  <text x="72" y="154" class="sl">Public Repos</text>
+  <rect x="216" y="100" width="202" height="84" rx="18" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="216" y="96" width="202" height="84" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="234" y1="96.6" x2="400" y2="96.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="230" y="116" width="44" height="44" rx="13" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(242, 128)"><g transform="scale(0.8333)" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></g>
+  <text x="286" y="136" class="sv">3</text>
+  <text x="286" y="154" class="sl">Private Repos</text>
+  <rect x="2" y="194" width="416" height="76" rx="18" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="2" y="190" width="416" height="76" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="20" y1="190.6" x2="400" y2="190.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="118" y="206" width="44" height="44" rx="13" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(130, 218)"><g transform="scale(0.8333)" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></g></g>
+  <text x="176" y="226" class="sv">40/53</text>
+  <text x="176" y="244" class="sl">Active Weeks</text>
+  </g>
+  <g class="sv-dark">
+<rect x="2" y="2" width="202" height="84" rx="18" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="20" y1="2.6" x2="186" y2="2.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="16" y="22" width="44" height="44" rx="13" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(28, 34)"><g transform="scale(0.8333)" fill="none" stroke="#14b8a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></g></g>
+  <text x="72" y="42" class="sv">30</text>
+  <text x="72" y="60" class="sl">Total Repos</text>
+  <rect x="216" y="2" width="202" height="84" rx="18" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="234" y1="2.6" x2="400" y2="2.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="230" y="22" width="44" height="44" rx="13" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(242, 34)"><g transform="scale(0.8333)" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></g></g>
+  <text x="286" y="42" class="sv">1,027</text>
+  <text x="286" y="60" class="sl">Contributions</text>
+  <rect x="2" y="96" width="202" height="84" rx="18" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="20" y1="96.6" x2="186" y2="96.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="16" y="116" width="44" height="44" rx="13" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(28, 128)"><g transform="scale(0.8333)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></g></g>
+  <text x="72" y="136" class="sv">27</text>
+  <text x="72" y="154" class="sl">Public Repos</text>
+  <rect x="216" y="96" width="202" height="84" rx="18" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="234" y1="96.6" x2="400" y2="96.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="230" y="116" width="44" height="44" rx="13" fill="#ec4899" fill-opacity="0.12" stroke="#ec4899" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(242, 128)"><g transform="scale(0.8333)" fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></g>
+  <text x="286" y="136" class="sv">3</text>
+  <text x="286" y="154" class="sl">Private Repos</text>
+  <rect x="2" y="190" width="416" height="76" rx="18" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="20" y1="190.6" x2="400" y2="190.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="118" y="206" width="44" height="44" rx="13" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.28" stroke-width="1"/>
+  <g transform="translate(130, 218)"><g transform="scale(0.8333)" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></g></g>
+  <text x="176" y="226" class="sv">40/53</text>
+  <text x="176" y="244" class="sl">Active Weeks</text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 168" width="260" height="168" fill="none">
+  <style>
+    .sv-dark { display: none; }
+    .sv-light { display: inline; }
+    @media (prefers-color-scheme: dark) {
+      .sv-dark { display: inline; }
+      .sv-light { display: none; }
+    }
+    .sv-dark .pname { font: 800 18.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; letter-spacing: -0.3px; }
+    .sv-dark .pbadge { font: 700 10.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #2dd4bf; letter-spacing: 0.9px; }
+    .sv-dark .pstar { font: 600 12.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #fbbf24; }
+    .sv-dark .plang { font: 600 12.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f9fafb; }
+    .sv-dark .pdate { font: 500 11.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #6b7280; }
+    .sv-dark .pgo { font: 700 13px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; }
+    .sv-light .pname { font: 800 18.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; letter-spacing: -0.3px; }
+    .sv-light .pbadge { font: 700 10.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0d9488; letter-spacing: 0.9px; }
+    .sv-light .pstar { font: 600 12.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f59e0b; }
+    .sv-light .plang { font: 600 12.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    .sv-light .pdate { font: 500 11.5px "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+    .sv-light .pgo { font: 700 13px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #14b8a6; }
+  </style>
+  <g class="sv-light">
+<defs>
+    <radialGradient id="pubm-gl-1-light" cx="0.92" cy="0.14" r="0.65"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.09"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="5" width="258" height="162" rx="20" fill="#0f172a" fill-opacity="0.045"/>
+  <rect x="1" y="1" width="258" height="162" rx="20" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="21" y1="1.6" x2="239" y2="1.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
+  <rect x="2" y="2" width="256" height="160" rx="19" fill="url(#pubm-gl-1-light)"/>
+  <rect x="18" y="16" width="70" height="24" rx="12" fill="#14b8a6" fill-opacity="0.13" stroke="#14b8a6" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="53" y="32" text-anchor="middle" class="pbadge">PUBLIC</text>
+  <text x="220" y="33" text-anchor="end" class="pstar">★ 0</text>
+  <text x="242" y="33" text-anchor="end" class="pgo">↗</text>
+  <text x="18" y="80" class="pname">DMA-Mini-Project</text>
+  <line x1="18" y1="102" x2="242" y2="102" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
+  <circle cx="24" cy="121" r="4.5" fill="#ff3e00"/>
+  <text x="36" y="125" class="plang">Svelte</text>
+  <text x="18" y="146" class="pdate">Dec 24, 2026</text>
+  </g>
+  <g class="sv-dark">
+<defs>
+    <radialGradient id="pubm-gl-1-dark" cx="0.92" cy="0.14" r="0.65"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.18"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="258" height="162" rx="20" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
+  <line x1="21" y1="1.6" x2="239" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
+  <rect x="2" y="2" width="256" height="160" rx="19" fill="url(#pubm-gl-1-dark)"/>
+  <rect x="18" y="16" width="70" height="24" rx="12" fill="#14b8a6" fill-opacity="0.13" stroke="#14b8a6" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="53" y="32" text-anchor="middle" class="pbadge">PUBLIC</text>
+  <text x="220" y="33" text-anchor="end" class="pstar">★ 0</text>
+  <text x="242" y="33" text-anchor="end" class="pgo">↗</text>
+  <text x="18" y="80" class="pname">DMA-Mini-Project</text>
+  <line x1="18" y1="102" x2="242" y2="102" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <circle cx="24" cy="121" r="4.5" fill="#ff3e00"/>
+  <text x="36" y="125" class="plang">Svelte</text>
+  <text x="18" y="146" class="pdate">Dec 24, 2026</text>
+  </g>
+</svg>
