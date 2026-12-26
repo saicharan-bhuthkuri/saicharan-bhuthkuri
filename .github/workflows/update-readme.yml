@@ -20,7 +20,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          LINKEDIN_FOLLOWERS: ${{ vars.LINKEDIN_FOLLOWERS || '4500+' }}
+          LINKEDIN_FOLLOWERS: '4500+'
         run: python3 .github/scripts/update_readme.py
 
       - name: Commit & Push Updated README

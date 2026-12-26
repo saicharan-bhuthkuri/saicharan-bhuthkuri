@@ -1,7 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 34" width="106" height="34" fill="none">
   <style>.lbl { font: 600 11.5px "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #e5e7eb; letter-spacing: 0.1px; }</style>
+  <defs>
+    <linearGradient id="sv-dark-tl" x1="70" y1="40" x2="120" y2="11" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0d9488"/><stop offset="55%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#2dd4bf"/></linearGradient>
+    <linearGradient id="sv-dark-tr" x1="120" y1="11" x2="170" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="sv-dark-tm" x1="70" y1="40" x2="120" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#14b8a6"/><stop offset="52%" stop-color="#0d9488"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="sv-dark-tb" x1="70" y1="87" x2="120" y2="135" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2dd4bf"/><stop offset="52%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+    <linearGradient id="sv-dark-pm" x1="120" y1="44" x2="170" y2="88" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a78bfa"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="sv-dark-pr" x1="153.5" y1="73" x2="170" y2="106" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#5b21b6"/></linearGradient>
+    <linearGradient id="sv-dark-pb" x1="120" y1="135" x2="170" y2="96" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="55%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#5b21b6"/></linearGradient>
+  </defs>
   <rect x="0.75" y="0.75" width="104.5" height="32.5" rx="17" fill="#111827" stroke="#14b8a6" stroke-opacity="0.32" stroke-width="1.1"/>
   <rect x="1.5" y="1.5" width="103" height="31" rx="16" fill="#14b8a6" fill-opacity="0.07"/>
-  <g transform="translate(13, 9.5)"><g transform="scale(0.625)" fill="none" stroke="#14b8a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 21,7 21,17 12,22 3,17 3,7"/><path d="M8 9.5L12 7l4 2.5L8 14.5l4 2.5 4-2.5"/></g></g>
+  <g transform="translate(2.78, 6.34) scale(0.146)">
+    <polygon points="70,39 87,49 86.5,63.5 120,83 120,102 70,73" fill="url(#sv-dark-tm)"/>
+    <polygon points="70,40 120,11 120,30 86.5,49.5" fill="url(#sv-dark-tl)"/>
+    <polygon points="120,11 170,40 170,59 120,30" fill="url(#sv-dark-tr)"/>
+    <polygon points="70,87 120,116 120,135 70,106" fill="url(#sv-dark-tb)"/>
+    <polygon points="120,44 103.5,53.5 120,63" fill="#5b21b6"/>
+    <polygon points="120,44 170,73 170,92 153.5,82.5 120,63" fill="url(#sv-dark-pm)"/>
+    <polygon points="120,83 136.5,92.5 120,102" fill="#5b21b6"/>
+    <polygon points="153.5,82.5 170,73 170,106.5 153.5,97" fill="url(#sv-dark-pr)"/>
+    <polygon points="120,116 153.5,96.5 170,106 120,135" fill="url(#sv-dark-pb)"/>
+  </g>
   <text x="35" y="21" class="lbl">SaiVortex</text>
 </svg>
