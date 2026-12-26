@@ -1010,11 +1010,11 @@ def render_summary_bar(
   {shadow}<g clip-path="url(#sm-cl-{base}-{t["name"]})">
     <rect x="1" y="1" width="{w - 2}" height="{h - 4}" rx="16" fill="{t["card"]}" fill-opacity="{t["card_op"]}"/>
     <rect x="1" y="1" width="{w - 2}" height="{h - 4}" fill="url(#sm-gl-{base}-{t["name"]})"/>
-    <rect x="1" y="12" width="3.5" height="{h - 26}" rx="1.75" fill="{accent}"/>
-    <rect x="18" y="10" width="32" height="32" rx="10" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
-    <g transform="translate(26, 18) scale(0.6667)" fill="none" stroke="{accent_txt}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">{ICON_PATHS.get(icon_name, "")}</g>
-    <text x="62" y="25" class="st">{esc(title)}</text>
-    <text x="62" y="40" class="ss">{esc(subtitle)}</text>
+    <rect x="7" y="14" width="3" height="24" rx="1.5" fill="{accent}"/>
+    <rect x="20" y="10" width="32" height="32" rx="10" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
+    <g transform="translate(28, 18) scale(0.6667)" fill="none" stroke="{accent_txt}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">{ICON_PATHS.get(icon_name, "")}</g>
+    <text x="64" y="25" class="st">{esc(title)}</text>
+    <text x="64" y="40" class="ss">{esc(subtitle)}</text>
     <rect x="{badge_x}" y="15" width="{badge_w}" height="22" rx="11" fill="{accent}" fill-opacity="0.13" stroke="{accent}" stroke-opacity="0.30" stroke-width="1"/>
     <text x="{badge_x + badge_w / 2:.1f}" y="29.5" text-anchor="middle" class="sb">{esc(badge_text)}</text>
     <path d="M{w - 30} 23 L{w - 24} 29 L{w - 18} 23" fill="none" stroke="{t["text_muted"]}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
