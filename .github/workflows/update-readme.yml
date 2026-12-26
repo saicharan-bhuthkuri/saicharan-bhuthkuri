@@ -2,7 +2,7 @@ name: Dynamic README Updater
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # Runs automatically every 6 hours
+    - cron: '0 * * * *'    # Runs automatically every hour
   workflow_dispatch:       # Allows manual run from the Actions tab
   push:
     branches: [ main ]
