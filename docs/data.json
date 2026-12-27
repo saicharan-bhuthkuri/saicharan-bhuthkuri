@@ -12,18 +12,18 @@
   "instagramUrl": "https://www.instagram.com/itz.charan_9",
   "email": "saivortex.dev@gmail.com",
   "githubFollowers": 12,
-  "syncedAt": "Dec 27, 2026 15:13 UTC",
+  "syncedAt": "Dec 27, 2026 19:57 UTC",
   "stats": {
-    "totalRepos": 30,
-    "publicRepos": 27,
+    "totalRepos": 31,
+    "publicRepos": 28,
     "privateRepos": 3,
     "totalStars": 0,
-    "contributions": 1031,
+    "contributions": 1032,
     "languagesCount": 21,
-    "activeWeeks": 39,
+    "activeWeeks": 40,
     "totalWeeks": 53,
-    "streakWeeks": 0,
-    "quietDays": 1,
+    "streakWeeks": 6,
+    "quietDays": 0,
     "stage": "active"
   },
   "topLanguages": [
@@ -188,6 +188,15 @@
   ],
   "featuredPublic": [
     {
+      "name": "Q3-2026-Report",
+      "language": "Markdown",
+      "color": "#14B8A6",
+      "stars": 0,
+      "updated": "Dec 27, 2026",
+      "url": "https://github.com/saicharan-bhuthkuri/Q3-2026-Report",
+      "private": false
+    },
+    {
       "name": "RiddleNote",
       "language": "JavaScript",
       "color": "#f1e05a",
@@ -212,15 +221,6 @@
       "stars": 0,
       "updated": "Dec 23, 2026",
       "url": "https://github.com/saicharan-bhuthkuri/LightPhishAI",
-      "private": false
-    },
-    {
-      "name": "MedPhishGuard",
-      "language": "Jupyter Notebook",
-      "color": "#DA5B0B",
-      "stars": 0,
-      "updated": "Dec 21, 2026",
-      "url": "https://github.com/saicharan-bhuthkuri/MedPhishGuard",
       "private": false
     }
   ],
@@ -254,6 +254,15 @@
     }
   ],
   "publicRepos": [
+    {
+      "name": "Q3-2026-Report",
+      "language": "Markdown",
+      "color": "#14B8A6",
+      "stars": 0,
+      "updated": "Dec 27, 2026",
+      "url": "https://github.com/saicharan-bhuthkuri/Q3-2026-Report",
+      "private": false
+    },
     {
       "name": "RiddleNote",
       "language": "JavaScript",

@@ -88,40 +88,40 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
+      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-1-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-1-mobile-light.svg" />
-          <img src=".github/assets/pub-project-1-mobile.svg" width="100%" alt="RiddleNote" />
+          <img src=".github/assets/pub-project-1-mobile.svg" width="100%" alt="Q3-2026-Report" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
+      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-2-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-2-mobile-light.svg" />
-          <img src=".github/assets/pub-project-2-mobile.svg" width="100%" alt="DMA-Mini-Project" />
+          <img src=".github/assets/pub-project-2-mobile.svg" width="100%" alt="RiddleNote" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
+      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-3-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-3-mobile-light.svg" />
-          <img src=".github/assets/pub-project-3-mobile.svg" width="100%" alt="LightPhishAI" />
+          <img src=".github/assets/pub-project-3-mobile.svg" width="100%" alt="DMA-Mini-Project" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/MedPhishGuard">
+      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-4-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-4-mobile-light.svg" />
-          <img src=".github/assets/pub-project-4-mobile.svg" width="100%" alt="MedPhishGuard" />
+          <img src=".github/assets/pub-project-4-mobile.svg" width="100%" alt="LightPhishAI" />
         </picture>
       </a>
     </td>
@@ -154,14 +154,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-public-mobile.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-public-mobile-light.svg" />
-      <img src=".github/assets/summary-public-mobile.svg" width="96%" align="middle" alt="Public Repositories (27)" />
+      <img src=".github/assets/summary-public-mobile.svg" width="96%" align="middle" alt="Public Repositories (28)" />
     </picture>
   </summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos-mobile.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-mobile-light.svg" />
-    <img src=".github/assets/public-repos-mobile.svg" width="100%" alt="Public Repositories (27)" />
+    <img src=".github/assets/public-repos-mobile.svg" width="100%" alt="Public Repositories (28)" />
   </picture>
 </details>
 

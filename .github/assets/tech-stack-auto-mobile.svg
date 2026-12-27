@@ -22,7 +22,7 @@
   <rect x="2" y="2" width="416" height="434" rx="22" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="24" y1="2.6" x2="396" y2="2.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
   <text x="22" y="34" class="ey">LIVE LANGUAGE DISTRIBUTION</text>
-  <text x="22" y="54" class="sub">21 languages across 30 repositories</text>
+  <text x="22" y="54" class="sub">21 languages across 31 repositories</text>
   <rect x="22" y="70" width="376" height="12" rx="6" fill="#f8fafc"/>
   <rect x="22" y="70" width="145" height="12" rx="6" fill="#f1e05a"/>
   <rect x="169" y="70" width="60" height="12" rx="6" fill="#3178c6"/>
@@ -133,7 +133,7 @@
 <rect x="2" y="2" width="416" height="434" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="24" y1="2.6" x2="396" y2="2.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <text x="22" y="34" class="ey">LIVE LANGUAGE DISTRIBUTION</text>
-  <text x="22" y="54" class="sub">21 languages across 30 repositories</text>
+  <text x="22" y="54" class="sub">21 languages across 31 repositories</text>
   <rect x="22" y="70" width="376" height="12" rx="6" fill="#0b1220"/>
   <rect x="22" y="70" width="145" height="12" rx="6" fill="#f1e05a"/>
   <rect x="169" y="70" width="60" height="12" rx="6" fill="#3178c6"/>
