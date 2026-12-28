@@ -35,7 +35,7 @@
   <line x1="22" y1="88" x2="418" y2="88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
   <circle cx="29" cy="107" r="4.5" fill="#14B8A6"/>
   <text x="41" y="111" class="plang">Markdown</text>
-  <text x="418" y="111" text-anchor="end" class="pdate">Dec 27, 2026</text>
+  <text x="418" y="111" text-anchor="end" class="pdate">Dec 28, 2026</text>
   </g>
   <g class="sv-dark">
 <defs>
@@ -52,6 +52,6 @@
   <line x1="22" y1="88" x2="418" y2="88" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
   <circle cx="29" cy="107" r="4.5" fill="#14B8A6"/>
   <text x="41" y="111" class="plang">Markdown</text>
-  <text x="418" y="111" text-anchor="end" class="pdate">Dec 27, 2026</text>
+  <text x="418" y="111" text-anchor="end" class="pdate">Dec 28, 2026</text>
   </g>
 </svg>
