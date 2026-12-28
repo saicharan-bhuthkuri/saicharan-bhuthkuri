@@ -12,13 +12,13 @@
   "instagramUrl": "https://www.instagram.com/itz.charan_9",
   "email": "saivortex.dev@gmail.com",
   "githubFollowers": 12,
-  "syncedAt": "Dec 28, 2026 05:42 UTC",
+  "syncedAt": "Dec 28, 2026 16:00 UTC",
   "stats": {
-    "totalRepos": 31,
-    "publicRepos": 28,
+    "totalRepos": 32,
+    "publicRepos": 29,
     "privateRepos": 3,
     "totalStars": 0,
-    "contributions": 1033,
+    "contributions": 1037,
     "languagesCount": 21,
     "activeWeeks": 40,
     "totalWeeks": 53,
@@ -188,6 +188,15 @@
   ],
   "featuredPublic": [
     {
+      "name": "SkillHub",
+      "language": "Markdown",
+      "color": "#14B8A6",
+      "stars": 0,
+      "updated": "Dec 28, 2026",
+      "url": "https://github.com/saicharan-bhuthkuri/SkillHub",
+      "private": false
+    },
+    {
       "name": "Q3-2026-Report",
       "language": "Markdown",
       "color": "#14B8A6",
@@ -212,15 +221,6 @@
       "stars": 0,
       "updated": "Dec 24, 2026",
       "url": "https://github.com/saicharan-bhuthkuri/DMA-Mini-Project",
-      "private": false
-    },
-    {
-      "name": "LightPhishAI",
-      "language": "Python",
-      "color": "#3572A5",
-      "stars": 0,
-      "updated": "Dec 23, 2026",
-      "url": "https://github.com/saicharan-bhuthkuri/LightPhishAI",
       "private": false
     }
   ],
@@ -254,6 +254,15 @@
     }
   ],
   "publicRepos": [
+    {
+      "name": "SkillHub",
+      "language": "Markdown",
+      "color": "#14B8A6",
+      "stars": 0,
+      "updated": "Dec 28, 2026",
+      "url": "https://github.com/saicharan-bhuthkuri/SkillHub",
+      "private": false
+    },
     {
       "name": "Q3-2026-Report",
       "language": "Markdown",

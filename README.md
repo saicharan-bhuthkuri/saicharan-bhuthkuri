@@ -81,36 +81,36 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
+      <a href="https://github.com/saicharan-bhuthkuri/SkillHub">
         <picture>
           <source media="(max-width: 640px)" srcset=".github/assets/pub-project-1-auto-mobile.svg" />
-          <img src=".github/assets/pub-project-1-auto.svg" width="100%" alt="Q3-2026-Report" />
+          <img src=".github/assets/pub-project-1-auto.svg" width="100%" alt="SkillHub" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
+      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
         <picture>
           <source media="(max-width: 640px)" srcset=".github/assets/pub-project-2-auto-mobile.svg" />
-          <img src=".github/assets/pub-project-2-auto.svg" width="100%" alt="RiddleNote" />
+          <img src=".github/assets/pub-project-2-auto.svg" width="100%" alt="Q3-2026-Report" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
+      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
         <picture>
           <source media="(max-width: 640px)" srcset=".github/assets/pub-project-3-auto-mobile.svg" />
-          <img src=".github/assets/pub-project-3-auto.svg" width="100%" alt="DMA-Mini-Project" />
+          <img src=".github/assets/pub-project-3-auto.svg" width="100%" alt="RiddleNote" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/LightPhishAI">
+      <a href="https://github.com/saicharan-bhuthkuri/DMA-Mini-Project">
         <picture>
           <source media="(max-width: 640px)" srcset=".github/assets/pub-project-4-auto-mobile.svg" />
-          <img src=".github/assets/pub-project-4-auto.svg" width="100%" alt="LightPhishAI" />
+          <img src=".github/assets/pub-project-4-auto.svg" width="100%" alt="DMA-Mini-Project" />
         </picture>
       </a>
     </td>
@@ -140,13 +140,13 @@
   <summary>
     <picture>
       <source media="(max-width: 640px)" srcset=".github/assets/summary-public-auto-mobile.svg" />
-      <img src=".github/assets/summary-public-auto.svg" width="96%" align="middle" alt="Public Repositories (28)" />
+      <img src=".github/assets/summary-public-auto.svg" width="96%" align="middle" alt="Public Repositories (29)" />
     </picture>
   </summary>
   <br />
   <picture>
     <source media="(max-width: 640px)" srcset=".github/assets/public-repos-auto-mobile.svg" />
-    <img src=".github/assets/public-repos-auto.svg" width="100%" alt="Public Repositories (28)" />
+    <img src=".github/assets/public-repos-auto.svg" width="100%" alt="Public Repositories (29)" />
   </picture>
 </details>
 
