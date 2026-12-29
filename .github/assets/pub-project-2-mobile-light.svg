@@ -18,7 +18,7 @@
   <text x="53" y="32" text-anchor="middle" class="pbadge">PUBLIC</text>
   <text x="220" y="33" text-anchor="end" class="pstar">★ 0</text>
   <text x="242" y="33" text-anchor="end" class="pgo">↗</text>
-  <text x="18" y="80" class="pname">Q3-2026-Report</text>
+  <text x="18" y="80" class="pname">SkillHub</text>
   <line x1="18" y1="102" x2="242" y2="102" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
   <circle cx="24" cy="121" r="4.5" fill="#14B8A6"/>
   <text x="36" y="125" class="plang">Markdown</text>

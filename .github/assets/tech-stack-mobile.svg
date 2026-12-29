@@ -11,17 +11,17 @@
   <text x="22" y="34" class="ey">LIVE LANGUAGE DISTRIBUTION</text>
   <text x="22" y="54" class="sub">21 languages across 32 repositories</text>
   <rect x="22" y="70" width="376" height="12" rx="6" fill="#0b1220"/>
-  <rect x="22" y="70" width="145" height="12" rx="6" fill="#f1e05a"/>
-  <rect x="169" y="70" width="60" height="12" rx="6" fill="#3178c6"/>
-  <rect x="231" y="70" width="46" height="12" rx="6" fill="#4F5D95"/>
-  <rect x="279" y="70" width="23" height="12" rx="6" fill="#663399"/>
-  <rect x="304" y="70" width="23" height="12" rx="6" fill="#ff3e00"/>
-  <rect x="329" y="70" width="20" height="12" rx="6" fill="#e34c26"/>
+  <rect x="22" y="70" width="144" height="12" rx="6" fill="#f1e05a"/>
+  <rect x="168" y="70" width="60" height="12" rx="6" fill="#3178c6"/>
+  <rect x="230" y="70" width="46" height="12" rx="6" fill="#4F5D95"/>
+  <rect x="278" y="70" width="23" height="12" rx="6" fill="#663399"/>
+  <rect x="303" y="70" width="22" height="12" rx="6" fill="#ff3e00"/>
+  <rect x="327" y="70" width="22" height="12" rx="6" fill="#e34c26"/>
   <rect x="351" y="70" width="45" height="12" rx="6" fill="#6b7280"/>
   <circle cx="26" cy="100" r="4.5" fill="#f1e05a"/>
   <text x="37" y="104" class="leg">JavaScript <tspan fill="#6b7280">39%</tspan></text>
   <circle cx="218" cy="100" r="4.5" fill="#3178c6"/>
-  <text x="229" y="104" class="leg">TypeScript <tspan fill="#6b7280">17%</tspan></text>
+  <text x="229" y="104" class="leg">TypeScript <tspan fill="#6b7280">16%</tspan></text>
   <circle cx="26" cy="122" r="4.5" fill="#4F5D95"/>
   <text x="37" y="126" class="leg">PHP <tspan fill="#6b7280">13%</tspan></text>
   <circle cx="218" cy="122" r="4.5" fill="#663399"/>
@@ -54,7 +54,7 @@
   <rect x="219" y="210" width="90" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="233" cy="224" r="4" fill="#e34c26"/>
   <text x="244" y="228" class="pl">HTML</text>
-  <text x="298" y="228" text-anchor="end" class="pc">18</text>
+  <text x="298" y="228" text-anchor="end" class="pc">19</text>
   <rect x="22" y="246" width="84" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="36" cy="260" r="4" fill="#dea584"/>
   <text x="47" y="264" class="pl">Rust</text>

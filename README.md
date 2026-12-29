@@ -81,18 +81,18 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/SkillHub">
+      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
         <picture>
           <source media="(max-width: 640px)" srcset=".github/assets/pub-project-1-auto-mobile.svg" />
-          <img src=".github/assets/pub-project-1-auto.svg" width="100%" alt="SkillHub" />
+          <img src=".github/assets/pub-project-1-auto.svg" width="100%" alt="Q3-2026-Report" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
+      <a href="https://github.com/saicharan-bhuthkuri/SkillHub">
         <picture>
           <source media="(max-width: 640px)" srcset=".github/assets/pub-project-2-auto-mobile.svg" />
-          <img src=".github/assets/pub-project-2-auto.svg" width="100%" alt="Q3-2026-Report" />
+          <img src=".github/assets/pub-project-2-auto.svg" width="100%" alt="SkillHub" />
         </picture>
       </a>
     </td>
