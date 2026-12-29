@@ -12,13 +12,13 @@
   "instagramUrl": "https://www.instagram.com/itz.charan_9",
   "email": "saivortex.dev@gmail.com",
   "githubFollowers": 12,
-  "syncedAt": "Dec 29, 2026 07:59 UTC",
+  "syncedAt": "Dec 29, 2026 16:27 UTC",
   "stats": {
     "totalRepos": 32,
     "publicRepos": 29,
     "privateRepos": 3,
     "totalStars": 0,
-    "contributions": 1043,
+    "contributions": 1049,
     "languagesCount": 21,
     "activeWeeks": 40,
     "totalWeeks": 53,
@@ -43,18 +43,18 @@
       "pct": 13
     },
     {
+      "name": "HTML",
+      "color": "#e34c26",
+      "pct": 7
+    },
+    {
       "name": "CSS",
       "color": "#663399",
-      "pct": 7
+      "pct": 6
     },
     {
       "name": "Svelte",
       "color": "#ff3e00",
-      "pct": 7
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
       "pct": 6
     }
   ],
@@ -62,7 +62,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "repos": 16,
+      "repos": 18,
       "pct": 39
     },
     {
@@ -78,21 +78,21 @@
       "pct": 13
     },
     {
+      "name": "HTML",
+      "color": "#e34c26",
+      "repos": 20,
+      "pct": 7
+    },
+    {
       "name": "CSS",
       "color": "#663399",
       "repos": 17,
-      "pct": 7
+      "pct": 6
     },
     {
       "name": "Svelte",
       "color": "#ff3e00",
       "repos": 3,
-      "pct": 7
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "repos": 19,
       "pct": 6
     },
     {
@@ -198,10 +198,10 @@
     },
     {
       "name": "SkillHub",
-      "language": "Markdown",
-      "color": "#14B8A6",
+      "language": "HTML",
+      "color": "#e34c26",
       "stars": 0,
-      "updated": "Dec 28, 2026",
+      "updated": "Dec 29, 2026",
       "url": "https://github.com/saicharan-bhuthkuri/SkillHub",
       "private": false
     },
@@ -265,10 +265,10 @@
     },
     {
       "name": "SkillHub",
-      "language": "Markdown",
-      "color": "#14B8A6",
+      "language": "HTML",
+      "color": "#e34c26",
       "stars": 0,
-      "updated": "Dec 28, 2026",
+      "updated": "Dec 29, 2026",
       "url": "https://github.com/saicharan-bhuthkuri/SkillHub",
       "private": false
     },

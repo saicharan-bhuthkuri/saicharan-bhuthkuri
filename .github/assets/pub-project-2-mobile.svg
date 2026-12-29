@@ -19,7 +19,7 @@
   <text x="242" y="33" text-anchor="end" class="pgo">↗</text>
   <text x="18" y="80" class="pname">SkillHub</text>
   <line x1="18" y1="102" x2="242" y2="102" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
-  <circle cx="24" cy="121" r="4.5" fill="#14B8A6"/>
-  <text x="36" y="125" class="plang">Markdown</text>
-  <text x="18" y="146" class="pdate">Dec 28, 2026</text>
+  <circle cx="24" cy="121" r="4.5" fill="#e34c26"/>
+  <text x="36" y="125" class="plang">HTML</text>
+  <text x="18" y="146" class="pdate">Dec 29, 2026</text>
 </svg>
