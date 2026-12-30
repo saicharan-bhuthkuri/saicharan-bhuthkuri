@@ -9,36 +9,36 @@
   <rect x="1" y="1" width="898" height="226" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="23" y1="1.6" x2="877" y2="1.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <text x="28" y="34" class="ey">LIVE LANGUAGE DISTRIBUTION</text>
-  <text x="872" y="34" text-anchor="end" class="sub">21 languages across 32 repositories</text>
+  <text x="872" y="34" text-anchor="end" class="sub">21 languages across 33 repositories</text>
   <rect x="28" y="58" width="844" height="10" rx="5" fill="#0b1220"/>
-  <rect x="28" y="58" width="325" height="10" rx="5" fill="#f1e05a"/>
-  <rect x="355" y="58" width="136" height="10" rx="5" fill="#3178c6"/>
-  <rect x="493" y="58" width="104" height="10" rx="5" fill="#4F5D95"/>
-  <rect x="599" y="58" width="56" height="10" rx="5" fill="#e34c26"/>
-  <rect x="657" y="58" width="53" height="10" rx="5" fill="#663399"/>
-  <rect x="712" y="58" width="53" height="10" rx="5" fill="#ff3e00"/>
-  <rect x="767" y="58" width="103" height="10" rx="5" fill="#6b7280"/>
+  <rect x="28" y="58" width="319" height="10" rx="5" fill="#f1e05a"/>
+  <rect x="349" y="58" width="149" height="10" rx="5" fill="#3178c6"/>
+  <rect x="500" y="58" width="102" height="10" rx="5" fill="#4F5D95"/>
+  <rect x="604" y="58" width="55" height="10" rx="5" fill="#e34c26"/>
+  <rect x="661" y="58" width="52" height="10" rx="5" fill="#663399"/>
+  <rect x="715" y="58" width="52" height="10" rx="5" fill="#ff3e00"/>
+  <rect x="769" y="58" width="101" height="10" rx="5" fill="#6b7280"/>
   <circle cx="32" cy="86" r="4" fill="#f1e05a"/>
-  <text x="42" y="90" class="leg">JavaScript <tspan fill="#6b7280">39%</tspan></text>
+  <text x="42" y="90" class="leg">JavaScript <tspan fill="#6b7280">38%</tspan></text>
   <circle cx="173" cy="86" r="4" fill="#3178c6"/>
-  <text x="183" y="90" class="leg">TypeScript <tspan fill="#6b7280">16%</tspan></text>
+  <text x="183" y="90" class="leg">TypeScript <tspan fill="#6b7280">18%</tspan></text>
   <circle cx="314" cy="86" r="4" fill="#4F5D95"/>
-  <text x="324" y="90" class="leg">PHP <tspan fill="#6b7280">13%</tspan></text>
+  <text x="324" y="90" class="leg">PHP <tspan fill="#6b7280">12%</tspan></text>
   <circle cx="455" cy="86" r="4" fill="#e34c26"/>
   <text x="465" y="90" class="leg">HTML <tspan fill="#6b7280">7%</tspan></text>
   <circle cx="596" cy="86" r="4" fill="#663399"/>
-  <text x="606" y="90" class="leg">CSS <tspan fill="#6b7280">7%</tspan></text>
+  <text x="606" y="90" class="leg">CSS <tspan fill="#6b7280">6%</tspan></text>
   <circle cx="737" cy="86" r="4" fill="#ff3e00"/>
   <text x="747" y="90" class="leg">Svelte <tspan fill="#6b7280">6%</tspan></text>
   <line x1="28" y1="102" x2="872" y2="102" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
   <rect x="28" y="114" width="126" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="41" cy="127" r="4" fill="#f1e05a"/>
   <text x="52" y="131" class="pl">JavaScript</text>
-  <text x="143" y="131" text-anchor="end" class="pc">17</text>
+  <text x="143" y="131" text-anchor="end" class="pc">18</text>
   <rect x="162" y="114" width="119" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="175" cy="127" r="4" fill="#3178c6"/>
   <text x="186" y="131" class="pl">TypeScript</text>
-  <text x="270" y="131" text-anchor="end" class="pc">8</text>
+  <text x="270" y="131" text-anchor="end" class="pc">9</text>
   <rect x="289" y="114" width="82" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="302" cy="127" r="4" fill="#4F5D95"/>
   <text x="313" y="131" class="pl">PHP</text>
@@ -46,11 +46,11 @@
   <rect x="379" y="114" width="85" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="392" cy="127" r="4" fill="#e34c26"/>
   <text x="403" y="131" class="pl">HTML</text>
-  <text x="453" y="131" text-anchor="end" class="pc">20</text>
+  <text x="453" y="131" text-anchor="end" class="pc">21</text>
   <rect x="472" y="114" width="82" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="485" cy="127" r="4" fill="#663399"/>
   <text x="496" y="131" class="pl">CSS</text>
-  <text x="543" y="131" text-anchor="end" class="pc">17</text>
+  <text x="543" y="131" text-anchor="end" class="pc">18</text>
   <rect x="562" y="114" width="91" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="575" cy="127" r="4" fill="#ff3e00"/>
   <text x="586" y="131" class="pl">Svelte</text>
@@ -78,7 +78,7 @@
   <rect x="477" y="148" width="112" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="490" cy="161" r="4" fill="#C1F12E"/>
   <text x="501" y="165" class="pl">Batchfile</text>
-  <text x="578" y="165" text-anchor="end" class="pc">6</text>
+  <text x="578" y="165" text-anchor="end" class="pc">7</text>
   <rect x="597" y="148" width="82" height="26" rx="13" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="610" cy="161" r="4" fill="#b07219"/>
   <text x="621" y="165" class="pl">Java</text>
