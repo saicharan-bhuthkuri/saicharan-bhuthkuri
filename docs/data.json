@@ -12,25 +12,25 @@
   "instagramUrl": "https://www.instagram.com/itz.charan_9",
   "email": "saivortex.dev@gmail.com",
   "githubFollowers": 12,
-  "syncedAt": "Dec 31, 2026 14:11 UTC",
+  "syncedAt": "Dec 31, 2026 20:59 UTC",
   "stats": {
-    "totalRepos": 33,
-    "publicRepos": 30,
+    "totalRepos": 34,
+    "publicRepos": 31,
     "privateRepos": 3,
     "totalStars": 0,
-    "contributions": 1055,
+    "contributions": 1059,
     "languagesCount": 21,
     "activeWeeks": 40,
     "totalWeeks": 53,
     "streakWeeks": 6,
-    "quietDays": 1,
+    "quietDays": 0,
     "stage": "active"
   },
   "topLanguages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 38
+      "pct": 37
     },
     {
       "name": "TypeScript",
@@ -63,7 +63,7 @@
       "name": "JavaScript",
       "color": "#f1e05a",
       "repos": 18,
-      "pct": 38
+      "pct": 37
     },
     {
       "name": "TypeScript",
@@ -80,7 +80,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "repos": 21,
+      "repos": 22,
       "pct": 7
     },
     {
@@ -114,15 +114,15 @@
       "pct": 2
     },
     {
+      "name": "Typst",
+      "color": "#239dad",
+      "repos": 5,
+      "pct": 2
+    },
+    {
       "name": "SCSS",
       "color": "#c6538c",
       "repos": 1,
-      "pct": 1
-    },
-    {
-      "name": "Typst",
-      "color": "#239dad",
-      "repos": 4,
       "pct": 1
     },
     {
@@ -188,6 +188,15 @@
   ],
   "featuredPublic": [
     {
+      "name": "Aiml-magazine",
+      "language": "Typst",
+      "color": "#239dad",
+      "stars": 0,
+      "updated": "Dec 31, 2026",
+      "url": "https://github.com/saicharan-bhuthkuri/Aiml-magazine",
+      "private": false
+    },
+    {
       "name": "event-desk",
       "language": "TypeScript",
       "color": "#3178c6",
@@ -212,15 +221,6 @@
       "stars": 0,
       "updated": "Dec 29, 2026",
       "url": "https://github.com/saicharan-bhuthkuri/SkillHub",
-      "private": false
-    },
-    {
-      "name": "RiddleNote",
-      "language": "JavaScript",
-      "color": "#f1e05a",
-      "stars": 0,
-      "updated": "Dec 25, 2026",
-      "url": "https://github.com/saicharan-bhuthkuri/RiddleNote",
       "private": false
     }
   ],
@@ -254,6 +254,15 @@
     }
   ],
   "publicRepos": [
+    {
+      "name": "Aiml-magazine",
+      "language": "Typst",
+      "color": "#239dad",
+      "stars": 0,
+      "updated": "Dec 31, 2026",
+      "url": "https://github.com/saicharan-bhuthkuri/Aiml-magazine",
+      "private": false
+    },
     {
       "name": "event-desk",
       "language": "TypeScript",

@@ -88,40 +88,40 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/event-desk">
+      <a href="https://github.com/saicharan-bhuthkuri/Aiml-magazine">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-1-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-1-mobile-light.svg" />
-          <img src=".github/assets/pub-project-1-mobile.svg" width="100%" alt="event-desk" />
+          <img src=".github/assets/pub-project-1-mobile.svg" width="100%" alt="Aiml-magazine" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
+      <a href="https://github.com/saicharan-bhuthkuri/event-desk">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-2-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-2-mobile-light.svg" />
-          <img src=".github/assets/pub-project-2-mobile.svg" width="100%" alt="Q3-2026-Report" />
+          <img src=".github/assets/pub-project-2-mobile.svg" width="100%" alt="event-desk" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/SkillHub">
+      <a href="https://github.com/saicharan-bhuthkuri/Q3-2026-Report">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-3-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-3-mobile-light.svg" />
-          <img src=".github/assets/pub-project-3-mobile.svg" width="100%" alt="SkillHub" />
+          <img src=".github/assets/pub-project-3-mobile.svg" width="100%" alt="Q3-2026-Report" />
         </picture>
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/saicharan-bhuthkuri/RiddleNote">
+      <a href="https://github.com/saicharan-bhuthkuri/SkillHub">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset=".github/assets/pub-project-4-mobile.svg" />
           <source media="(prefers-color-scheme: light)" srcset=".github/assets/pub-project-4-mobile-light.svg" />
-          <img src=".github/assets/pub-project-4-mobile.svg" width="100%" alt="RiddleNote" />
+          <img src=".github/assets/pub-project-4-mobile.svg" width="100%" alt="SkillHub" />
         </picture>
       </a>
     </td>
@@ -154,14 +154,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/summary-public-mobile.svg" />
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/summary-public-mobile-light.svg" />
-      <img src=".github/assets/summary-public-mobile.svg" width="96%" align="middle" alt="Public Repositories (30)" />
+      <img src=".github/assets/summary-public-mobile.svg" width="96%" align="middle" alt="Public Repositories (31)" />
     </picture>
   </summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/public-repos-mobile.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/public-repos-mobile-light.svg" />
-    <img src=".github/assets/public-repos-mobile.svg" width="100%" alt="Public Repositories (30)" />
+    <img src=".github/assets/public-repos-mobile.svg" width="100%" alt="Public Repositories (31)" />
   </picture>
 </details>
 

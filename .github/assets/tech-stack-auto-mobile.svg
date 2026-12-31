@@ -22,17 +22,17 @@
   <rect x="2" y="2" width="416" height="434" rx="22" fill="#ffffff" fill-opacity="0.88" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="24" y1="2.6" x2="396" y2="2.6" stroke="#ffffff" stroke-opacity="0.85" stroke-width="0.8"/>
   <text x="22" y="34" class="ey">LIVE LANGUAGE DISTRIBUTION</text>
-  <text x="22" y="54" class="sub">21 languages across 33 repositories</text>
+  <text x="22" y="54" class="sub">21 languages across 34 repositories</text>
   <rect x="22" y="70" width="376" height="12" rx="6" fill="#f8fafc"/>
-  <rect x="22" y="70" width="141" height="12" rx="6" fill="#f1e05a"/>
-  <rect x="165" y="70" width="65" height="12" rx="6" fill="#3178c6"/>
-  <rect x="232" y="70" width="44" height="12" rx="6" fill="#4F5D95"/>
-  <rect x="278" y="70" width="24" height="12" rx="6" fill="#e34c26"/>
-  <rect x="304" y="70" width="22" height="12" rx="6" fill="#663399"/>
-  <rect x="328" y="70" width="22" height="12" rx="6" fill="#ff3e00"/>
-  <rect x="352" y="70" width="44" height="12" rx="6" fill="#64748b"/>
+  <rect x="22" y="70" width="139" height="12" rx="6" fill="#f1e05a"/>
+  <rect x="163" y="70" width="64" height="12" rx="6" fill="#3178c6"/>
+  <rect x="229" y="70" width="44" height="12" rx="6" fill="#4F5D95"/>
+  <rect x="275" y="70" width="24" height="12" rx="6" fill="#e34c26"/>
+  <rect x="301" y="70" width="22" height="12" rx="6" fill="#663399"/>
+  <rect x="325" y="70" width="22" height="12" rx="6" fill="#ff3e00"/>
+  <rect x="349" y="70" width="47" height="12" rx="6" fill="#64748b"/>
   <circle cx="26" cy="100" r="4.5" fill="#f1e05a"/>
-  <text x="37" y="104" class="leg">JavaScript <tspan fill="#64748b">38%</tspan></text>
+  <text x="37" y="104" class="leg">JavaScript <tspan fill="#64748b">37%</tspan></text>
   <circle cx="218" cy="100" r="4.5" fill="#3178c6"/>
   <text x="229" y="104" class="leg">TypeScript <tspan fill="#64748b">18%</tspan></text>
   <circle cx="26" cy="122" r="4.5" fill="#4F5D95"/>
@@ -59,7 +59,7 @@
   <rect x="22" y="210" width="90" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="36" cy="224" r="4" fill="#e34c26"/>
   <text x="47" y="228" class="pl">HTML</text>
-  <text x="101" y="228" text-anchor="end" class="pc">21</text>
+  <text x="101" y="228" text-anchor="end" class="pc">22</text>
   <rect x="120" y="210" width="84" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="134" cy="224" r="4" fill="#663399"/>
   <text x="145" y="228" class="pl">CSS</text>
@@ -80,14 +80,14 @@
   <circle cx="307" cy="260" r="4" fill="#3572A5"/>
   <text x="318" y="264" class="pl">Python</text>
   <text x="379" y="264" text-anchor="end" class="pc">8</text>
-  <rect x="22" y="282" width="84" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <circle cx="36" cy="296" r="4" fill="#c6538c"/>
-  <text x="47" y="300" class="pl">SCSS</text>
-  <text x="95" y="300" text-anchor="end" class="pc">1</text>
-  <rect x="114" y="282" width="90" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
-  <circle cx="128" cy="296" r="4" fill="#239dad"/>
-  <text x="139" y="300" class="pl">Typst</text>
-  <text x="193" y="300" text-anchor="end" class="pc">4</text>
+  <rect x="22" y="282" width="90" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="36" cy="296" r="4" fill="#239dad"/>
+  <text x="47" y="300" class="pl">Typst</text>
+  <text x="101" y="300" text-anchor="end" class="pc">5</text>
+  <rect x="120" y="282" width="84" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="134" cy="296" r="4" fill="#c6538c"/>
+  <text x="145" y="300" class="pl">SCSS</text>
+  <text x="193" y="300" text-anchor="end" class="pc">1</text>
   <rect x="212" y="282" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#0f172a" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="226" cy="296" r="4" fill="#C1F12E"/>
   <text x="237" y="300" class="pl">Batchfile</text>
@@ -133,17 +133,17 @@
 <rect x="2" y="2" width="416" height="434" rx="22" fill="#111827" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.2"/>
   <line x1="24" y1="2.6" x2="396" y2="2.6" stroke="#ffffff" stroke-opacity="0.10" stroke-width="0.8"/>
   <text x="22" y="34" class="ey">LIVE LANGUAGE DISTRIBUTION</text>
-  <text x="22" y="54" class="sub">21 languages across 33 repositories</text>
+  <text x="22" y="54" class="sub">21 languages across 34 repositories</text>
   <rect x="22" y="70" width="376" height="12" rx="6" fill="#0b1220"/>
-  <rect x="22" y="70" width="141" height="12" rx="6" fill="#f1e05a"/>
-  <rect x="165" y="70" width="65" height="12" rx="6" fill="#3178c6"/>
-  <rect x="232" y="70" width="44" height="12" rx="6" fill="#4F5D95"/>
-  <rect x="278" y="70" width="24" height="12" rx="6" fill="#e34c26"/>
-  <rect x="304" y="70" width="22" height="12" rx="6" fill="#663399"/>
-  <rect x="328" y="70" width="22" height="12" rx="6" fill="#ff3e00"/>
-  <rect x="352" y="70" width="44" height="12" rx="6" fill="#6b7280"/>
+  <rect x="22" y="70" width="139" height="12" rx="6" fill="#f1e05a"/>
+  <rect x="163" y="70" width="64" height="12" rx="6" fill="#3178c6"/>
+  <rect x="229" y="70" width="44" height="12" rx="6" fill="#4F5D95"/>
+  <rect x="275" y="70" width="24" height="12" rx="6" fill="#e34c26"/>
+  <rect x="301" y="70" width="22" height="12" rx="6" fill="#663399"/>
+  <rect x="325" y="70" width="22" height="12" rx="6" fill="#ff3e00"/>
+  <rect x="349" y="70" width="47" height="12" rx="6" fill="#6b7280"/>
   <circle cx="26" cy="100" r="4.5" fill="#f1e05a"/>
-  <text x="37" y="104" class="leg">JavaScript <tspan fill="#6b7280">38%</tspan></text>
+  <text x="37" y="104" class="leg">JavaScript <tspan fill="#6b7280">37%</tspan></text>
   <circle cx="218" cy="100" r="4.5" fill="#3178c6"/>
   <text x="229" y="104" class="leg">TypeScript <tspan fill="#6b7280">18%</tspan></text>
   <circle cx="26" cy="122" r="4.5" fill="#4F5D95"/>
@@ -170,7 +170,7 @@
   <rect x="22" y="210" width="90" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="36" cy="224" r="4" fill="#e34c26"/>
   <text x="47" y="228" class="pl">HTML</text>
-  <text x="101" y="228" text-anchor="end" class="pc">21</text>
+  <text x="101" y="228" text-anchor="end" class="pc">22</text>
   <rect x="120" y="210" width="84" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="134" cy="224" r="4" fill="#663399"/>
   <text x="145" y="228" class="pl">CSS</text>
@@ -191,14 +191,14 @@
   <circle cx="307" cy="260" r="4" fill="#3572A5"/>
   <text x="318" y="264" class="pl">Python</text>
   <text x="379" y="264" text-anchor="end" class="pc">8</text>
-  <rect x="22" y="282" width="84" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
-  <circle cx="36" cy="296" r="4" fill="#c6538c"/>
-  <text x="47" y="300" class="pl">SCSS</text>
-  <text x="95" y="300" text-anchor="end" class="pc">1</text>
-  <rect x="114" y="282" width="90" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
-  <circle cx="128" cy="296" r="4" fill="#239dad"/>
-  <text x="139" y="300" class="pl">Typst</text>
-  <text x="193" y="300" text-anchor="end" class="pc">4</text>
+  <rect x="22" y="282" width="90" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="36" cy="296" r="4" fill="#239dad"/>
+  <text x="47" y="300" class="pl">Typst</text>
+  <text x="101" y="300" text-anchor="end" class="pc">5</text>
+  <rect x="120" y="282" width="84" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="134" cy="296" r="4" fill="#c6538c"/>
+  <text x="145" y="300" class="pl">SCSS</text>
+  <text x="193" y="300" text-anchor="end" class="pc">1</text>
   <rect x="212" y="282" width="120" height="28" rx="14" fill="#111827" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <circle cx="226" cy="296" r="4" fill="#C1F12E"/>
   <text x="237" y="300" class="pl">Batchfile</text>
